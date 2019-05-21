@@ -14,6 +14,8 @@ Welcome to the youtube wiki!
 * [Have you participated in ICPC?](#have-you-participated-in-icpc)
 * [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
 * [How to practice topic X? How to be good in competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-in-competitive-programming-how-to-train)
+* [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
+* [What is your IDE setup / Geany setup?](#what-is-your-ide-setup--geany-setup)
 
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
@@ -56,3 +58,17 @@ Yes. I know all competitive programmers from Poland and many from abroad.
 
 ## What is your IDE setup / Geany setup?
 TODO later, when I’m on Linux.
+
+## How can I support the stream?
+Tell your friends (other programmers) about it.
+
+## Social platforms? How can I reach you?
+Youtube: https://www.youtube.com/errichto
+Youtube 2: https://www.youtube.com/errichto2
+Twitch: https://www.twitch.tv/errichto
+Discord: https://discordapp.com/invite/UzaURu7
+Facebook: https://www.facebook.com/errichto
+Twitter: https://twitter.com/errichto
+
+## What is your Git / Github repository?
+[https://github.com/Errichto/youtube](https://github.com/Errichto/youtube)
