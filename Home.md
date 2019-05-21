@@ -12,3 +12,9 @@ I’m Kamil Dębowski, better known as Errichto. I compete in and organize progr
 It’s a mind sport about coming up with solutions to programming problems and doing it faster than others. Easy example: find the second biggest number in the given array. It’s a sport that some people devote a lot of time to, and usually best competitors are good in maths and board games too. Read more [here](https://en.wikipedia.org/wiki/Competitive_programming).
 ## Why two Youtube channels, Errichto and Errichto 2?
 The first channel has short well-prepared educational videos for casual programmers. The second one has streams, problem solving, and is mainly for the competitive programming community. Not everybody would enjoy a 5-hour boring stream where I write editorials.
+## What language do you prefer?
+C++. It is very efficient and thus most popular in competitive programming. I also know some Java and Python.
+## How old are you? What’s your age? When did you start coding?
+I’m 24. I was 13 when I wrote my first code, and 15 when I started doing competitive programming.
+## Where do you live? Where are you from?
+Warsaw, Poland.
