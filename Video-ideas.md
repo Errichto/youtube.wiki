@@ -7,7 +7,7 @@
 * Hashcode
 * Randomized algorithms (lecture)
 
-### Series
+### Playlists
 * Coding Problem (~div1-b)
 * Hard Coding Problem (~div1-d)
 * Coding Interview Question ← trivial
