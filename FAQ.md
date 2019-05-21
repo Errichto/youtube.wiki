@@ -17,7 +17,7 @@
 * [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
 * [What is your IDE setup / Geany setup?](#what-is-your-ide-setup--geany-setup)
 * [How can I support the stream?](#how-can-i-support-the-stream)
-* [Social platforms? How can I write to you?](#social-platforms-how-can-i-write-to-you)
+* [Social platforms? How can I contact you?](#social-platforms-how-can-i-contact-you)
 * [What is your Git / Github repository?](#what-is-your-git--github-repository)
 
 ## Who are you?
@@ -65,7 +65,7 @@ TODO later, when I’m on Linux.
 ## How can I support the stream?
 Tell your friends (other programmers) about it.
 
-## Social platforms? How can I write to you?
+## Social platforms? How can I contact you?
 Youtube: https://www.youtube.com/errichto  
 Youtube 2: https://www.youtube.com/errichto2  
 Twitch: https://www.twitch.tv/errichto  
