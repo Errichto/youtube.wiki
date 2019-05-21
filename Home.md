@@ -3,6 +3,8 @@ Welcome to the youtube wiki!
 ***
 
 * [Who are you?](https://github.com/Errichto/youtube/wiki#who-are-you)
+* [What is competitive programming (CP)?](https://github.com/Errichto/youtube/wiki#what-is-competitive-programming-cp)
+* [Why two Youtube channels, Errichto and Errichto 2?](https://github.com/Errichto/youtube/wiki#why-two-youtube-channels-errichto-and-errichto-2)
 * [Question 1?](https://github.com/Errichto/youtube/wiki#question-1)
 * [Question 2?](https://github.com/Errichto/youtube/wiki#question-2)
 * [Question 3?](https://github.com/Errichto/youtube/wiki#question-3)
