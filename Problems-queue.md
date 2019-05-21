@@ -7,3 +7,16 @@ A queue of problems I want to make videos on.
 * Given in FB, solved in BPS #1: Given a sequence of numbers, change the minimum possible number of elements, in order to get a sequence where no two adjacent numbers are equal. New values must be positive integers. Find the lexicographically smallest answer. For {5, 5, 5, 3, 3}, you should get {5, 1, 5, 1, 3}.
 * https://codeforces.com/problemset/problem/1098/B - think about it
 * https://cses.fi/problemset/ - check out
+
+### Youtube
+* https://leetcode.com/problems/maximum-gap/ - hard problem
+
+### Facebook
+* https://codeforces.com/contest/574/problem/B - count triangles, N, M ≤ 4000
+  * Youtube video in O(X * sqrt(X))
+* https://leetcode.com/problems/maximum-product-subarray/ - max product subarray
+  * Youtube video on Kadane’s algo
+* https://leetcode.com/problems/move-zeroes/ - easy
+  * Youtube video on in-place merge sort
+* https://leetcode.com/problems/arithmetic-slices/ - mention “two pointers” but solve by changing to the array of differences
+* https://codeforces.com/contest/1088/problem/B
