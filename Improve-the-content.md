@@ -1,4 +1,4 @@
-I need to remember this to improve my content.
+I need to remember this to improve my videos and streams.
 
 ### Videos
 * Avoid starting sentences with "so".
