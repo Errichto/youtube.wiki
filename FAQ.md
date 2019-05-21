@@ -39,7 +39,7 @@ I’m 24. I was 13 when I wrote my first code, and 15 when I started doing compe
 Warsaw, Poland.
 
 ## Computer configuration (OS, IDE, keyboard, etc.)
-I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). The best keyboard ever is Logitech UltraX Premium. Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet.
+I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, plus random mouse, keyboard and two monitors. The best keyboard ever is Logitech UltraX Premium.
 
 ## What is your job?
 I teach programming. I’m interested in competitive programming, camps and workshops. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
