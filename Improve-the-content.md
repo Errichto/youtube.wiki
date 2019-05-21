@@ -1,5 +1,8 @@
 I need to remember this to improve my videos and streams.
 
+### General
+* Don't promise. Just do something.
+
 ### Videos
 * Avoid starting sentences with "so".
 
