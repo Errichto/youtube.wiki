@@ -1,5 +1,6 @@
 A queue of problems I want to make videos on.
 
+### Consider
 * https://codeforces.com/problemset/problem/1105/C - easy standard dp
 * https://www.spoj.com/submit/ONEZERO/ - solved in BPS, surprisingly dp or BFS
   * Similar problem: https://codeforces.com/contest/1070/problem/A
