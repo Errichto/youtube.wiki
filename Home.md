@@ -16,6 +16,9 @@ Welcome to the youtube wiki!
 * [How to practice topic X? How to be good in competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-in-competitive-programming-how-to-train)
 * [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
 * [What is your IDE setup / Geany setup?](#what-is-your-ide-setup--geany-setup)
+* [How can I support the stream?](#how-can-i-support-the-stream)
+* [Social platforms? How can I reach you?](#social-platforms-how-can-i-reach-you)
+* [What is your Git / Github repository?](#what-is-your-git--github-repository)
 
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
