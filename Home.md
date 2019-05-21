@@ -1,1 +1,1 @@
-Welcome to the youtube wiki!
+This is wiki for Errichto streams and videos.
