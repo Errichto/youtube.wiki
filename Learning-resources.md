@@ -13,3 +13,7 @@ I want to read various resources on the Internet and compare them. The goal is t
 * Don’t start with “this topic is easy”
 * Try to make code easy to understand instead of one-liners
 * Upload images to the website (e.g. to CF) instead of other hosts
+
+### Things I want to check out
+* https://comscigate.com/Books/contests/icpc.pdf, The Hitchhiker’s Guide
+* Competitive Programming 3, not free!
