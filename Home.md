@@ -1,3 +1,3 @@
-This is wiki for Errichto streams and videos.
+This is wiki for my streams and videos.
 
 Choose a page from the menu on the right.
