@@ -6,6 +6,7 @@
 * AI and marathon contests.
 
 ## Plans
+* Do more lectures!
 * Schedule regular streams: Mon 12-16, Tue 9-16, Fri 12-18.
 * Move videos from Errichto to Errichto2
   * Maybe https://ddownr.com/
