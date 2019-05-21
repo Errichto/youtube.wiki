@@ -6,7 +6,7 @@
 * How I cheated in Google Kickstart?
 * Hashcode
 * Randomized algorithms (lecture)
-* 5 Simplest/Main Mistakes ...
+* 5 simplest/main mistakes in competitive programming
 * Convex hull of lines
 * CHT
 * Sqrt decomposition on trees
