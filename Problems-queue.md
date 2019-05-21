@@ -20,3 +20,6 @@ A queue of problems I want to make videos on.
   * Youtube video on in-place merge sort
 * https://leetcode.com/problems/arithmetic-slices/ - mention “two pointers” but solve by changing to the array of differences
 * https://codeforces.com/contest/1088/problem/B
+
+### Shitty problem
+* https://leetcode.com/problems/magical-string/ - so hard to understand the statement
