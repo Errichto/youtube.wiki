@@ -1,5 +1,8 @@
 I need to remember this to improve my content.
 
+### Videos
+* Avoid starting sentences with "so".
+
 ### Before a stream
 * Make sure the Yeti microphone is on.
 * Change Twitch description.
@@ -13,6 +16,3 @@ I need to remember this to improve my content.
 * Keep problem name on the screen while solving a problem, or put a small text box at the bottom.
 * Remember about removing "BRB".
 * Outsource creating captions and timestamps.
-
-### Videos
-* Avoid starting sentences with "so".
