@@ -8,8 +8,8 @@ I want to read various resources on the Internet and compare them. The goal is t
 * https://cp-algorithms.com/linear_algebra/linear-system-gauss.html (programming, precision, modulo 2 version)
 
 ### General advice for authors
-Drawings
-Starting from the most basic examples and versions
-Don’t start with “this topic is easy”
-Try to make code easy to understand instead of one-liners
-Upload images to the website (e.g. to CF) instead of other hosts
+* Drawings
+* Starting from the most basic examples and versions
+* Don’t start with “this topic is easy”
+* Try to make code easy to understand instead of one-liners
+* Upload images to the website (e.g. to CF) instead of other hosts
