@@ -6,9 +6,20 @@
 * How I cheated in Google Kickstart?
 * Hashcode
 * Randomized algorithms (lecture)
+* 5 Simplest/Main Mistakes ...
+* Convex hull of lines
+* CHT
+* Sqrt decomposition on trees
+* Mo’s algorithm on tree
 
 ### Playlists
-* Coding Problem (~div1-b)
+* Coding Problem (~div1-b, mainly recent problems)
 * Hard Coding Problem (~div1-d)
 * Coding Interview Question ← trivial
 * Hard Coding Interview Question
+* Lectures
+
+### Facebook and Twitter
+* Short/easy problems
+* Mentioning coming contests
+* One-minute solutions
