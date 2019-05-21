@@ -2,17 +2,17 @@ Welcome to the youtube wiki!
 
 ***
 
-* [Who are you?](https://github.com/Errichto/youtube/wiki#who-are-you)
-* [What is competitive programming (CP)?](https://github.com/Errichto/youtube/wiki#what-is-competitive-programming-cp)
-* [Why two Youtube channels, Errichto and Errichto 2?](https://github.com/Errichto/youtube/wiki#why-two-youtube-channels-errichto-and-errichto-2)
-* [What language do you prefer?](https://github.com/Errichto/youtube/wiki#what-language-do-you-prefer)
-* [How old are you? What’s your age? When did you start coding?](https://github.com/Errichto/youtube/wiki#how-old-are-you-whats-your-age-when-did-you-start-coding)
-* [Where do you live? Where are you from?](https://github.com/Errichto/youtube/wiki#where-do-you-live-where-are-you-from)
-* [Computer configuration (OS, IDE, keyboard, etc.)](https://github.com/Errichto/youtube/wiki#computer-configuration-os-ide-keyboard-etc)
-* [What is your job?](https://github.com/Errichto/youtube/wiki#what-is-your-job)
-* [Why not Google, Facebook, etc.? Why don’t you work for big companies?](https://github.com/Errichto/youtube/wiki#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
-* [Have you participated in ICPC?](https://github.com/Errichto/youtube/wiki#have-you-participated-in-icpc)
-* [How did you start with competitive programming? How old were you?](https://github.com/Errichto/youtube/wiki#how-did-you-start-with-competitive-programming-how-old-were-you)
+* [Who are you?](#who-are-you)
+* [What is competitive programming (CP)?](#what-is-competitive-programming-cp)
+* [Why two Youtube channels, Errichto and Errichto 2?](#why-two-youtube-channels-errichto-and-errichto-2)
+* [What language do you prefer?](#what-language-do-you-prefer)
+* [How old are you? What’s your age? When did you start coding?](#how-old-are-you-whats-your-age-when-did-you-start-coding)
+* [Where do you live? Where are you from?](#where-do-you-live-where-are-you-from)
+* [Computer configuration (OS, IDE, keyboard, etc.)](#computer-configuration-os-ide-keyboard-etc)
+* [What is your job?](#what-is-your-job)
+* [Why not Google, Facebook, etc.? Why don’t you work for big companies?](#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
+* [Have you participated in ICPC?](#have-you-participated-in-icpc)
+* [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
 * [How to practice topic X? How to be good in competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-in-competitive-programming-how-to-train)
 
 ## Who are you?
