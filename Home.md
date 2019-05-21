@@ -8,6 +8,9 @@ Welcome to the youtube wiki!
 * [What language do you prefer?](https://github.com/Errichto/youtube/wiki#what-language-do-you-prefer)
 * [How old are you? What’s your age? When did you start coding?](https://github.com/Errichto/youtube/wiki#how-old-are-you-whats-your-age-when-did-you-start-coding)
 * [Where do you live? Where are you from?](https://github.com/Errichto/youtube/wiki#where-do-you-live-where-are-you-from)
+* [Computer configuration (OS, IDE, keyboard, etc.)](https://github.com/Errichto/youtube/wiki#computer-configuration-os-ide-keyboard-etc)
+* [What is your job?](https://github.com/Errichto/youtube/wiki#what-is-your-job)
+* [Why not Google, Facebook, etc.? Why don’t you work for big companies?](Why not Google, Facebook, etc.? Why don’t you work for big companies?)
 
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
@@ -25,5 +28,9 @@ Warsaw, Poland.
 I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). The best keyboard ever is Logitech UltraX Premium. Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet.
 ## What is your job?
 I teach programming. I’m interested in competitive programming, camps and workshops. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
+
 ## Why not Google, Facebook, etc.? Why don’t you work for big companies?
 Why should I? I do something I like and I’m happy with that.
+
+## Have you participated in ICPC?
+Yes. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
