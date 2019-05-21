@@ -1,3 +1,12 @@
+## The current state of the channel
+* Short Youtube videos on problems from contests and from coding interviews.
+* Lectures.
+* Problem solving streams.
+* Boring streams.
+* AI and marathon contests.
+
+## Plans
+* Schedule regular streams: Mon 12-16, Tue 9-16, Fri 12-18.
 * Move videos from Errichto to Errichto2
   * Maybe https://ddownr.com/
   * Install xdman plug-in
@@ -12,15 +21,17 @@
 * Read about the graceful tree conjecture.
 * Write a Codeforces FAQ.
 * Ask in Discord for timestamps in lectures (1 and 2 are done).
-* Make important bookmarks (chat, twitch, youtube, discord, ?).
+* Make important bookmarks (chat, twitch, youtube, discord, etc.).
 * Write old editorials.
 
-### Boring streams
+## Boring streams
 * Answer CF comments.
 * Find good problems for Youtube videos.
 * Reading various tutorials/materials and see what is nicely explained.
+* Working on French IOI materials.
+* Read/prepare materials on coding interviews.
 
-### Consider
+## Consider
 * A new account in Polygon?
 * Stop history instead of clearing?
 * Find a mod?
