@@ -10,7 +10,8 @@ Welcome to the youtube wiki!
 * [Where do you live? Where are you from?](https://github.com/Errichto/youtube/wiki#where-do-you-live-where-are-you-from)
 * [Computer configuration (OS, IDE, keyboard, etc.)](https://github.com/Errichto/youtube/wiki#computer-configuration-os-ide-keyboard-etc)
 * [What is your job?](https://github.com/Errichto/youtube/wiki#what-is-your-job)
-* [Why not Google, Facebook, etc.? Why don’t you work for big companies?](Why not Google, Facebook, etc.? Why don’t you work for big companies?)
+* [Why not Google, Facebook, etc.? Why don’t you work for big companies?](https://github.com/Errichto/youtube/wiki#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
+* [Have you participated in ICPC?](https://github.com/Errichto/youtube/wiki#have-you-participated-in-icpc)
 
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
