@@ -63,12 +63,12 @@ TODO later, when I’m on Linux.
 Tell your friends (other programmers) about it.
 
 ## Social platforms? How can I reach you?
-Youtube: https://www.youtube.com/errichto
-Youtube 2: https://www.youtube.com/errichto2
-Twitch: https://www.twitch.tv/errichto
-Discord: https://discordapp.com/invite/UzaURu7
-Facebook: https://www.facebook.com/errichto
+Youtube: https://www.youtube.com/errichto  
+Youtube 2: https://www.youtube.com/errichto2  
+Twitch: https://www.twitch.tv/errichto  
+Discord: https://discordapp.com/invite/UzaURu7  
+Facebook: https://www.facebook.com/errichto  
 Twitter: https://twitter.com/errichto
 
 ## What is your Git / Github repository?
-[https://github.com/Errichto/youtube](https://github.com/Errichto/youtube)
+https://github.com/Errichto/youtube
