@@ -12,6 +12,7 @@ A queue of problems I want to make videos on.
 
 ### Youtube
 * https://leetcode.com/problems/maximum-gap/ - hard problem
+  * similar: Gap from http://apio-olympiad.org/2016/
 
 ### Facebook
 * https://codeforces.com/contest/574/problem/B - count triangles, N, M ≤ 4000
