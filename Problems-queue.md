@@ -2,6 +2,7 @@ A queue of problems I want to make videos on.
 
 ### Consider
 * https://codeforces.com/problemset/problem/1105/C - easy standard dp
+  * Create a lecture on matrix exponentiation?
 * https://www.spoj.com/submit/ONEZERO/ - solved in BPS, surprisingly dp or BFS
   * Similar problem: https://codeforces.com/contest/1070/problem/A
 * http://www.boi2007.de/tasks/book.pdf - Sorting, maybe TODO in the future
