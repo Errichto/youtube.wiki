@@ -75,3 +75,6 @@ Twitter: https://twitter.com/errichto
 
 ## What is your Git / Github repository?
 https://github.com/Errichto/youtube
+
+## TODO, adding more questions
+* Are you still in the university?
