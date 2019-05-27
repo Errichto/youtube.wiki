@@ -1,3 +1,8 @@
+### The next few videos
+* div1-C "And Reachability" (https://codeforces.com/contest/1168/problem/C)
+* div2-B "Pairs" (https://codeforces.com/contest/1169/problem/B)
+
+### Video ideas
 * Debugging
 * How to make FFT fast
 * Segment tree beats (lecture)
