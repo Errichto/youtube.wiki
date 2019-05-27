@@ -2,7 +2,7 @@
 * div1-C "And Reachability" (https://codeforces.com/contest/1168/problem/C)
 * div2-B "Pairs" (https://codeforces.com/contest/1169/problem/B)
 * Binary search lecture (recorded).
-* some coding interview problem
+* some easy coding interview problem
 * What is competitive programming? / sports programming
 
 ### Video ideas
