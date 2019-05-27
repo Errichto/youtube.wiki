@@ -3,6 +3,7 @@
 * div2-B "Pairs" (https://codeforces.com/contest/1169/problem/B)
 * some lecture
 * some coding interview problem
+* What is competitive programming? / sports programming
 
 ### Video ideas
 * Debugging
