@@ -1,6 +1,6 @@
-## Should I stream or record my lectures?
+### Should I stream or record my lectures?
 
-## Pros and cons of moving problem-solving streams to the secondary channel.
+### Pros and cons of moving problem-solving streams to the secondary channel.
 
 Pros of moving:
 * Keep the first channel clean, mainly with 10-minute videos.
@@ -10,9 +10,9 @@ Cons:
 * It's still solving problems, just in a slightly different format.
 * More content -> more views and subscribers.
 
-## How do I see my channel in a year?
+### How do I see my channel in a year?
 
-## About for-loops
+### About for-loops
 
 for(int x : {5, 7, 10}) cout << x << " "; // will print: 5 7 10
 
