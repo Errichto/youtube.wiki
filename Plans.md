@@ -24,6 +24,7 @@
 * Make important bookmarks (chat, twitch, youtube, discord, etc.).
 * Write old editorials.
 * Finish CP's Handbook.
+* Answer some questions on Quora and StackOverflow to advertise the channel.
 
 ## Boring streams
 * Answer CF comments.
