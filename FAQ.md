@@ -44,7 +44,7 @@ Warsaw, Poland.
 I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, plus random mouse, keyboard and two monitors. The best keyboard ever is Logitech UltraX Premium.
 
 ## What is your job?
-I teach programming. I’m interested in competitive programming, camps and workshops. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
+I teach programming. I’m interested in competitive programming, camps and workshops. I give lessons to high school in Warsaw. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
 
 ## Why not Google, Facebook, etc.? Why don’t you work for big companies?
 Why should I? I do something I like and I’m happy with that.
@@ -83,3 +83,6 @@ https://github.com/Errichto/youtube
 
 ## Why don't you record contest screencasts like Petr?
 I'm not that good and my performance would tank if I did commentary in English during the contest. I would often be stuck for a long time. And I don't think it makes much sense to record anything without the commentary unless you are extremely good and it's just cool to watch it. I will keep making some problem-solving streams where I don't have time pressure, and let's leave screencasts to the very top competitors like Petr and Um_nik.
+
+## How much time do you spend on programming? How much should I practice?
+If you are in school/university, it shouldn't be hard to find more than 10 hours per week to practice competitive programming. Perfectly, you should do 20 hours per week IMO. It's much harder when you have a job and/or a family. Then you are simply limited by your free time and that's fine - you don't have to hit some numbers. I currently spend a lot of time on competitive programming because it's my job.
