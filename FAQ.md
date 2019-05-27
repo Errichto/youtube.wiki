@@ -48,7 +48,7 @@ I mainly use Linux (Ubuntu) and sometimes Windows because it has better software
 I teach programming. I’m interested in competitive programming, camps and workshops. I give lessons to high school in Warsaw. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
 
 ## Why not Google, Facebook, etc.? Why don’t you work for big companies?
-Why should I? I do something I like and I’m happy with that.
+Why should I? I do something I like and I’m happy with that. Working for them is a dream for some people but not for everybody. The bigger the company, the smaller the impact you have. You are partially limited in what you can do - especially if you are not willing to relocate to another country. I have friends and family in Poland.
 
 ## Are you still at the university? Do you have a degree?
 No, but I tried a few fields: maths, CS and economics. Each time I hated some subjects. I eventually decided to just pursue a career without graduating. I still visit maths&informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
