@@ -11,6 +11,7 @@
 * [Computer configuration (OS, IDE, keyboard, etc.)](#computer-configuration-os-ide-keyboard-etc)
 * [What is your job?](#what-is-your-job)
 * [Why not Google, Facebook, etc.? Why don’t you work for big companies?](#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
+* [Are you still at the university? Do you have a degree?](#blabla)
 * [Have you participated in ICPC?](#have-you-participated-in-icpc)
 * [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
 * [How to practice topic X? How to be good in competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-in-competitive-programming-how-to-train)
@@ -47,8 +48,8 @@ I teach programming. I’m interested in competitive programming, camps and work
 ## Why not Google, Facebook, etc.? Why don’t you work for big companies?
 Why should I? I do something I like and I’m happy with that.
 
-## Are you still in the university? Do you have a degree?
-No, but I tried a few fields: maths, CS and economics. I eventually got tired of it and decided to just pursue a career. I still visit maths+informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
+## Are you still at the university? Do you have a degree?
+No, but I tried a few fields: maths, CS and economics. Each time I hated some subjects. I eventually decided to just pursue a career without graduating. I still visit maths&informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
 
 ## Have you participated in ICPC?
 Yes. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
