@@ -5,5 +5,7 @@ Pros of moving:
 * It's easier to stream to one place all the time.
 
 Cons:
-* It's still solving problems, just in a slightly format.
+* It's still solving problems, just in a slightly different format.
 * More content -> more views and subscribers.
+
+How do I see my channel in a year?
