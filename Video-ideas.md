@@ -1,6 +1,8 @@
 ### The next few videos
 * div1-C "And Reachability" (https://codeforces.com/contest/1168/problem/C)
 * div2-B "Pairs" (https://codeforces.com/contest/1169/problem/B)
+* some lecture
+* some coding interview problem
 
 ### Video ideas
 * Debugging
