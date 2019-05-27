@@ -20,6 +20,7 @@
 * [How can I support the stream?](#how-can-i-support-the-stream)
 * [Social platforms? How can I contact you?](#social-platforms-how-can-i-contact-you)
 * [What is your Git / Github repository?](#what-is-your-git--github-repository)
+* [Why don't you record contest screencasts like Petr?](#why-dont-you-record-contest-screencasts-like-petr)
 
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
@@ -81,7 +82,7 @@ Twitter: https://twitter.com/errichto
 https://github.com/Errichto/youtube
 
 ## Why don't you record contest screencasts like Petr?
-I'm not that good and my performance would tank if I did commentary in English during the contest. I would often be stuck for a long time, and it would generally be boring. I will keep making some problem-solving streams where I don't have time pressure, and let's leave screencasts to the very top competitors like Petr.
+I'm not that good and my performance would tank if I did commentary in English during the contest. I would often be stuck for a long time. And I don't think it makes much sense to record anything without the commentary unless you are extremely good and it's just cool to watch it. I will keep making some problem-solving streams where I don't have time pressure, and let's leave screencasts to the very top competitors like Petr.
 
 ## TODO, adding more questions
 * ...
