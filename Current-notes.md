@@ -1,12 +1,19 @@
 ### Should I stream or record my lectures?
 
+Pros of recording
+* Better content, ability to remake some part or cut something out.
+
+Cons
+* Recording requires more time.
+* Live stream allows viewers to ask questions if something is unclear.
+
 ### Pros and cons of moving problem-solving streams to the secondary channel.
 
-Pros of moving:
+Pros of moving
 * Keep the first channel clean, mainly with 10-minute videos.
 * It's easier to stream to one place all the time.
 
-Cons:
+Cons
 * It's still solving problems, just in a slightly different format.
 * More content -> more views and subscribers.
 
