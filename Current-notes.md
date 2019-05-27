@@ -1,4 +1,6 @@
-Pros and cons of moving problem-solving streams to the secondary channel.
+# Should I stream or record my lectures?
+
+# Pros and cons of moving problem-solving streams to the secondary channel.
 
 Pros of moving:
 * Keep the first channel clean, mainly with 10-minute videos.
