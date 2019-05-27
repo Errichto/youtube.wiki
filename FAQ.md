@@ -69,7 +69,7 @@ Yes. I know all competitive programmers from Poland and many from abroad.
 TODO later, when I’m on Linux.
 
 ## How can I support the stream?
-Tell your friends (other programmers) about it. Also, please do give me suggestions about videos, streams, or generally how I should something better. I read all the comments under my Youtube videos (or you can write to me on Facebook or Discord).
+Tell your friends (other programmers) about it. Also, please do give me suggestions about videos, streams, or generally how I should do something better. I read all the comments under my Youtube videos (or you can write to me on Facebook or Discord).
 
 ## Social platforms? How can I contact you?
 Youtube: https://www.youtube.com/errichto  
