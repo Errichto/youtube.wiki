@@ -34,8 +34,6 @@
 
 ## Consider
 * A new account in Polygon?
-* Stop history instead of clearing?
 * Find a mod?
-* Night mode in IDE?
-* Switch to Windows? Maybe emulate one in the other?
+* Check out new Windows terminal.
 
