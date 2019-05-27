@@ -1,7 +1,3 @@
-Switch to black background in OneNote?
-
-Check out https://www.youtube.com/results?search_query=organic+chemistry+tutor+equipments for software + hardware tips.
-
 ### Should I stream or record my lectures?
 
 Pros of recording
