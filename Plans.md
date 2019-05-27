@@ -14,14 +14,13 @@
   * Try youtube-dl CLI
   * Leave: short videos, atcoder, AI and lectures
   * Move: BPS and problem solving
-* Codingame "A code of ice & fire" game till the 27th of May (https://www.codingame.com/contests/a-code-of-ice-and-fire).
-* Hire someone to make subtitles for short videos, 10$ for 15 minutes.
+* Make Discord subchannel for people that do subtitles.
+* Ask in Discord for timestamps in lectures (1 and 2 are done). Or combine that with subtitles subchannel?
 * Make a CF round and record making it.
 * Write to Restream about Youtube restart.
 * Change Twitch background pic.
 * Read about the graceful tree conjecture.
 * Write a Codeforces FAQ.
-* Ask in Discord for timestamps in lectures (1 and 2 are done).
 * Make important bookmarks (chat, twitch, youtube, discord, etc.).
 * Write old editorials.
 * Finish CP's Handbook.
