@@ -81,7 +81,7 @@ Twitter: https://twitter.com/errichto
 https://github.com/Errichto/youtube
 
 ## Why don't you record contest screencasts like Petr?
-I'm not that good and my performance would tank if I did commentary in English during the contest. I would often be stuck for a long time, and it would generally be boring. I will keep making some problem-solving streams where I don't have a pressure of time, and I leave screencasts to the very top competitors like Petr.
+I'm not that good and my performance would tank if I did commentary in English during the contest. I would often be stuck for a long time, and it would generally be boring. I will keep making some problem-solving streams where I don't have time pressure, and let's leave screencasts to the very top competitors like Petr.
 
 ## TODO, adding more questions
 * ...
