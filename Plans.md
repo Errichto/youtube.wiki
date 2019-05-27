@@ -37,4 +37,4 @@
 * A new account in Polygon?
 * Find a mod?
 * Check out new Windows terminal.
-
+* Switch to the black background in OneNote? Then maybe same for IDE.
