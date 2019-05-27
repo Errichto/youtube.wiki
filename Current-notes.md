@@ -11,3 +11,5 @@ Cons:
 How do I see my channel in a year?
 
 for(int x : {5, 7, 10}) cout << x << " "; // will print: 5 7 10
+
+for(int b : {2*a, 2*a+1}) ...
