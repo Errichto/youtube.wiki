@@ -11,6 +11,7 @@
 * CHT
 * Sqrt decomposition on trees
 * Mo’s algorithm on tree
+* Kickstart problems
 
 ### Playlists
 * Coding Problem (~div1-b, mainly recent problems)
