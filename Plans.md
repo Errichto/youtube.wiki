@@ -24,6 +24,7 @@
 * Ask in Discord for timestamps in lectures (1 and 2 are done).
 * Make important bookmarks (chat, twitch, youtube, discord, etc.).
 * Write old editorials.
+* Finish CP's Handbook.
 
 ## Boring streams
 * Answer CF comments.
