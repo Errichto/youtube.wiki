@@ -47,6 +47,9 @@ I teach programming. I’m interested in competitive programming, camps and work
 ## Why not Google, Facebook, etc.? Why don’t you work for big companies?
 Why should I? I do something I like and I’m happy with that.
 
+## Are you still in the university? Do you have a degree?
+No, but I tried a few fields: maths, CS and economics. I eventually got tired of it and decided to just pursue a career. I still visit maths+informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
+
 ## Have you participated in ICPC?
 Yes. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
 
@@ -63,7 +66,7 @@ Yes. I know all competitive programmers from Poland and many from abroad.
 TODO later, when I’m on Linux.
 
 ## How can I support the stream?
-Tell your friends (other programmers) about it. Please do give me suggestions about videos, streams, or generally how I should something better. I read all the comments under my Youtube videos (or you can write to me on Facebook or Discord).
+Tell your friends (other programmers) about it. Also, please do give me suggestions about videos, streams, or generally how I should something better. I read all the comments under my Youtube videos (or you can write to me on Facebook or Discord).
 
 ## Social platforms? How can I contact you?
 Youtube: https://www.youtube.com/errichto  
@@ -77,4 +80,4 @@ Twitter: https://twitter.com/errichto
 https://github.com/Errichto/youtube
 
 ## TODO, adding more questions
-* Are you still in the university?
+* ...
