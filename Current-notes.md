@@ -1,3 +1,9 @@
+### Plans for binary search lecture.
+
+* Look for a number in a sorted array (or a word in a dictionary).
+* Find the first number that is at least that value.
+* Find sqrt(x).
+
 ### Should I stream or record my lectures?
 
 Pros of recording
