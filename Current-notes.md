@@ -1,8 +1,9 @@
 ### Plans for binary search lecture.
 
 * Look for a number in a sorted array (or a word in a dictionary).
+* Find floor(sqrt(x)).
 * Find the first number that is at least that value.
-* Find sqrt(x).
+* Find sqrt(x) with some precision.
 
 ### Should I stream or record my lectures?
 
