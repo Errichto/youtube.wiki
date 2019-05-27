@@ -11,6 +11,7 @@ I need to remember this to improve my videos and streams.
 * Change Twitch description.
 * Log out from Facebook.
 * CF/TW/FB ping about a stream.
+* Stop or remove Youtube history?
 * Linux: Mute desktop audio to avoid echo.
 * Linux: Disable flipping in OpenGL to avoid glitches.
 
