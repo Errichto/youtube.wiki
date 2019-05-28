@@ -5,6 +5,11 @@
 * Lower bound: find the first element not smaller than X.
 * Find sqrt(x) with some precision.
 
+Types of binary search:
+* Look for one exact element.
+* Look for the first element with some property.
+* Look for the last element with some property.
+
 ### Should I stream or record my lectures?
 
 Pros of recording
