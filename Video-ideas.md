@@ -3,7 +3,7 @@
 * div2-B "Pairs" (https://codeforces.com/contest/1169/problem/B)
 * Binary search lecture (recorded).
 * some easy coding interview problem
-* What is competitive programming? / sports programming
+* What is competitive programming?
 
 ### Video ideas
 * Debugging
