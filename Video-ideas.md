@@ -4,6 +4,7 @@
 * Binary search lecture (recorded).
 * some easy coding interview problem
 * What is competitive programming?
+* Iterative segment trees.
 
 ### Video ideas
 * Debugging
