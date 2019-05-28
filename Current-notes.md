@@ -1,3 +1,5 @@
+TODO, Answer about KMR here: https://www.youtube.com/watch?v=T5I-mp1ihl0
+
 ### Plans for binary search lecture.
 
 * Look for a number in a sorted array (or a word in a dictionary).
