@@ -1,7 +1,7 @@
 I want to read various resources on the Internet and compare them. The goal is to know what to recommend to people, e.g. what is the best blog about segment trees.
 
 ### Binary search
-* https://leetcode.com/explore/learn/card/binary-search/
+* https://leetcode.com/explore/learn/card/binary-search/ (this is not perfect, TODO: finding something better)
 
 ### Segment trees
 * https://codeforces.com/blog/entry/18051 (but no drawings and code hard to read)
