@@ -2,7 +2,7 @@
 
 * Look for a number in a sorted array (or a word in a dictionary).
 * Find floor(sqrt(x)).
-* Find the first number that is at least that value.
+* Lower bound: find the first element not smaller than X.
 * Find sqrt(x) with some precision.
 
 ### Should I stream or record my lectures?
