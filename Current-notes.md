@@ -4,6 +4,7 @@
 * Find floor(sqrt(x)).
 * Lower bound: find the first element not smaller than X.
 * Find sqrt(x) with some precision.
+* Find peak element in the array that first increases and then decreases.
 
 Types of binary search:
 * Look for one exact element.
