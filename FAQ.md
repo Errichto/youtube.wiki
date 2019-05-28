@@ -22,6 +22,7 @@
 * [What is your Git / Github repository?](#what-is-your-git--github-repository)
 * [Why don't you record contest screencasts like Petr?](#why-dont-you-record-contest-screencasts-like-petr)
 * [How much time do you spend on programming? How much should I practice?](#how-much-time-do-you-spend-on-programming-how-much-should-i-practice)
+* [Why do you stream? Why did you decide to start streaming?](...)
 
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
@@ -89,4 +90,4 @@ I'm not that good and my performance would tank if I did commentary in English d
 If you are in school or university, it shouldn't be hard to find more than 10 hours per week to practice competitive programming. Perfectly, you should do 20 hours per week IMO. It's much harder when you have a job and/or a family. Then you are simply limited by your free time and that's fine - you don't have to hit some numbers. I currently spend a lot of time on competitive programming because it's my job.
 
 ## Why do you stream? Why did you decide to start streaming?
-I like teaching and I think I'm quite good at explaining stuff. There isn't a lot of video content on algorithms and competitive programming, so I can fill the niche. I don't earn money from Youtube and Twitch currently, but maybe eventually it will be a source of income.
+I like teaching and I think I'm quite good at explaining stuff. There isn't a lot of video content on algorithms and competitive programming, so I can fill the niche. I don't earn money from Youtube and Twitch currently, but maybe eventually it will be my source of income.
