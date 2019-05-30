@@ -91,3 +91,9 @@ If you are in school or university, it shouldn't be hard to find more than 10 ho
 
 ## Why do you stream? Why did you decide to start streaming?
 I like teaching and I think I'm quite good at explaining stuff. There isn't a lot of video content on algorithms and competitive programming, so I can fill the niche. I don't earn money from Youtube and Twitch currently, but maybe eventually it will be my source of income.
+
+## What is BPS?
+TODO
+
+## What languages do you speak?
+TODO
