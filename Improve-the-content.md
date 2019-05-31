@@ -22,4 +22,4 @@ I need to remember this to improve my videos and streams.
 * Outsource creating captions and timestamps.
 
 ### GitHub wiki
-* Use [this](https://pandao.github.io/editor.md/) online editor.
+* Use [this](https://pandao.github.io/editor.md/) online editor (or [something else](https://www.google.com/search?q=online+github+readme+editor)).
