@@ -21,3 +21,6 @@ I need to remember this to improve my videos and streams.
 * Keep problem name on the screen while solving a problem, or put a small text box at the bottom.
 * Remember about removing "BRB".
 * Outsource creating captions and timestamps.
+
+### GitHub wiki
+* Use [this](https://pandao.github.io/editor.md/) online editor.
