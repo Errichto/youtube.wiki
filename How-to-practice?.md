@@ -1,9 +1,19 @@
 ## tl;dr
 Just practice. Solve problems, learn new algorithms and techniques.
 
-## How to practice topic X? How to be good in competitive programming? How to train?
+## How to practice?
 
-Solve problems on topic X, google and read tutorials. To be good in competitive programming, practice a lot. Solve problems slightly above your level. When you can’t come up with a solution, read an editorial and make sure you understand (implement it too). Upsolve problems you didn’t solve during a contest. The platform doesn’t matter much but it’s better to solve problems with available editorials.
+Solve problems slightly above your level - those that aren't easy for you but you can usually solve them. If you are stuck for 20-30 minutes (more in case of harder problems), read an editorial and make sure you understand it. Implement a solution and if you struggled then go read other people's codes - see how they did it easier.
+
+Upsolve problems you didn't solve during a contest. Not all of them, but at least one-two more. Don't try something very hard because you only waste time. There will be time when you can solve those problems from the next level.
+
+The platform doesn’t matter much but it's good to practice on platforms that have editorials and it's possible to read others' codes.
+
+## How to practice a particular topic?
+
+Use Google to find some tutorials and read them. Solve problems on that topic. After a while, go back to solving random problems. You should now be able to recognize similar problems and apply the new algorithm/technique you learnt.
+
+How to be good in competitive programming? How to train?
 
 ## Read more
 * [A Way to Practice Competitive Programming: From rating 1000 to 2000](https://codeforces.com/blog/entry/53341)
