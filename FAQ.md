@@ -98,6 +98,8 @@ I like teaching and I think I'm quite good at explaining stuff. There isn't a lo
 ## What is Boring Programming Stream (BPS)?
 My not-well-organized streams where I do random things, including reading articles on algorithms and also maintaining my Youtube channel, e.g. answering comments. Basically, boring stuff.
 
+In particular, BPS is not meant to be a lecture. If I read or talk about some topic, it's because I'm doing some research or I'm curious how it's explained by others on the Internet. Maybe I'm preparing a Youtube lecture myself. Anyway, I won't necessarily explain everything.
+
 ## What languages do you speak?
 Only Polish and English. I know the Russian alphabet (Cyrillic) and some words - mainly those that are the same in Polish. These two languages are quite similar.
 
