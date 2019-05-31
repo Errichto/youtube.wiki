@@ -2,30 +2,35 @@
 
 ***
 
-* [Who are you?](#who-are-you)
+## 1) Programming, YT channel
+
 * [What is competitive programming (CP)?](#what-is-competitive-programming-cp)
 * [Why two Youtube channels, Errichto and Errichto 2?](#why-two-youtube-channels-errichto-and-errichto-2)
-* [What language do you prefer?](#what-language-do-you-prefer)
-* [How old are you? What’s your age? When did you start coding?](#how-old-are-you-whats-your-age-when-did-you-start-coding)
-* [Where do you live? Where are you from?](#where-do-you-live-where-are-you-from)
 * [Computer configuration (OS, IDE, keyboard, etc.)](#computer-configuration-os-ide-keyboard-etc)
-* [What is your job?](#what-is-your-job)
-* [Why not Google, Facebook, etc.? Why don’t you work for big companies?](#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
-* [Are you still at the university? Do you have a degree?](#are-you-still-at-the-university-do-you-have-a-degree)
-* [Have you participated in ICPC?](#have-you-participated-in-icpc)
-* [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
 * [How to practice topic X? How to be good in competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-in-competitive-programming-how-to-train)
-* [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
 * [What is your IDE setup / Geany setup?](#what-is-your-ide-setup--geany-setup)
 * [How can I support the stream?](#how-can-i-support-the-stream)
 * [Social platforms? How can I contact you?](#social-platforms-how-can-i-contact-you)
 * [What is your Git / Github repository?](#what-is-your-git--github-repository)
 * [Why don't you record contest screencasts like Petr?](#why-dont-you-record-contest-screencasts-like-petr)
 * [How much time do you spend on programming? How much should I practice?](#how-much-time-do-you-spend-on-programming-how-much-should-i-practice)
-* [Why do you stream? Why did you decide to start streaming?](#why-do-you-stream-why-did-you-decide-to-start-streaming)
 * [What is Boring Programming Stream (BPS)?](#what-is-boring-programming-stream-bps)
-* [What languages do you speak?](#what-languages-do-you-speak)
 * [Can you help me with a problem? How to solve this?](#can-you-help-me-with-a-problem-how-to-solve-this)
+
+## 2) About me
+
+* [Who are you?](#who-are-you)
+* [What language do you prefer?](#what-language-do-you-prefer)
+* [How old are you? What’s your age? When did you start coding?](#how-old-are-you-whats-your-age-when-did-you-start-coding)
+* [Where do you live? Where are you from?](#where-do-you-live-where-are-you-from)
+* [What is your job?](#what-is-your-job)
+* [Why not Google, Facebook, etc.? Why don’t you work for big companies?](#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
+* [Are you still at the university? Do you have a degree?](#are-you-still-at-the-university-do-you-have-a-degree)
+* [Have you participated in ICPC?](#have-you-participated-in-icpc)
+* [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
+* [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
+* [Why do you stream? Why did you decide to start streaming?](#why-do-you-stream-why-did-you-decide-to-start-streaming)
+* [What languages do you speak?](#what-languages-do-you-speak)
 
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
