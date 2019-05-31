@@ -32,6 +32,8 @@
 * [Why do you stream? Why did you decide to start streaming?](#why-do-you-stream-why-did-you-decide-to-start-streaming)
 * [What languages do you speak?](#what-languages-do-you-speak)
 
+***
+
 ## What is competitive programming (CP)?
 It’s a mind sport about coming up with solutions to programming problems and doing it faster than others. Easy example: find the second biggest number in the given array. It’s a sport that some people devote a lot of time to, and usually best competitors are good in maths and board games too. Read more [here](https://en.wikipedia.org/wiki/Competitive_programming).
 
