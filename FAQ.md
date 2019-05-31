@@ -32,47 +32,17 @@
 * [Why do you stream? Why did you decide to start streaming?](#why-do-you-stream-why-did-you-decide-to-start-streaming)
 * [What languages do you speak?](#what-languages-do-you-speak)
 
-## Who are you?
-I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
-
 ## What is competitive programming (CP)?
 It’s a mind sport about coming up with solutions to programming problems and doing it faster than others. Easy example: find the second biggest number in the given array. It’s a sport that some people devote a lot of time to, and usually best competitors are good in maths and board games too. Read more [here](https://en.wikipedia.org/wiki/Competitive_programming).
 
 ## Why two Youtube channels, Errichto and Errichto 2?
 The first channel has short well-prepared educational videos for casual programmers. The second one has streams, problem solving, and is mainly for the competitive programming community. Not everybody would enjoy a 5-hour boring stream where I write editorials.
 
-## What language do you prefer?
-C++. It is very efficient and thus most popular in competitive programming. I also know some Java and Python.
-
-## How old are you? What’s your age? When did you start coding?
-I’m 24. I was 13 when I wrote my first code, and 15 when I started doing competitive programming.
-
-## Where do you live? Where are you from?
-I live in Warsaw, Poland. I'm originally from Przerośl/Suwałki.
-
 ## Computer configuration (OS, IDE, keyboard, etc.)
 I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, plus random mouse, keyboard and two monitors. The best keyboard ever is Logitech UltraX Premium.
 
-## What is your job?
-I teach programming. I’m interested in competitive programming, camps and workshops. I give lessons to high school in Warsaw. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
-
-## Why not Google, Facebook, etc.? Why don’t you work for big companies?
-Why should I? I do something I like and I’m happy with that. Working for Google is a dream for some people but not for everybody. The bigger the company, smaller is the impact you have yourself (you are a tiny cog in a huge machine). You are partially limited in what you can do - especially if you are not willing to be relocated to another country. I have friends and family in Poland, so at least for now I want to stay here. There aren't a lot of possibilities in Warsaw office of Google.
-
-## Are you still at the university? Do you have a degree?
-No, but I tried a few fields: maths, CS and economics. Each time I hated some subjects. I eventually decided to just pursue a career without graduating. I still visit maths&informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
-
-## Have you participated in ICPC?
-Yes. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
-
-## How did you start with competitive programming? How old were you?
-I was good in maths and a friend told about POI (Polish olympiad) so I checked the problems out and was able to solve some in a few days (the first stage lasts for a month). I was 15. I learnt from Polish websites because I didn’t know English well. My skills greatly improved by reading Cormen’s Introduction to Algo but I don’t recommend it. It’s outdated and there are better resources. If you want a book, read [Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf).
-
 ## How to practice topic X? How to be good in competitive programming? How to train?
 See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
-
-## Do you personally know Radewoosh, mnbvmar, tourist, etc.?
-Yes. I know all competitive programmers from Poland and many from abroad.
 
 ## What is your IDE setup / Geany setup?
 TODO later, when I’m on Linux.
@@ -97,16 +67,46 @@ I'm not that good and my performance would tank if I did commentary in English d
 ## How much time do you spend on programming? How much should I practice?
 If you are in school or university, it shouldn't be hard to find more than 10 hours per week to practice competitive programming. Perfectly, you should do 20 hours per week IMO. It's much harder when you have a job and/or a family. Then you are simply limited by your free time and that's fine - you don't have to hit some numbers. I currently spend a lot of time on competitive programming because it's my job.
 
-## Why do you stream? Why did you decide to start streaming?
-I like teaching and I think I'm quite good at explaining stuff. There isn't a lot of video content on algorithms and competitive programming, so I can fill the niche. I don't earn money from Youtube and Twitch currently, but maybe eventually it will be my source of income.
-
 ## What is Boring Programming Stream (BPS)?
 My not-well-organized streams where I do random things, including reading articles on algorithms and also maintaining my Youtube channel, e.g. answering comments. Basically, boring stuff.
 
 In particular, BPS is not meant to be a lecture. If I read or talk about some topic, it's because I'm doing some research or I'm curious how it's explained by others on the Internet. Maybe I'm preparing a Youtube lecture myself. Anyway, I won't necessarily explain everything.
 
-## What languages do you speak?
-Only Polish and English. I know the Russian alphabet (Cyrillic) and some words - mainly those that are the same in Polish. These two languages are quite similar.
-
 ## Can you help me with a problem? How to solve this?
 Read [Asking for help FAQ](https://codeforces.com/blog/entry/64993).
+
+## Who are you?
+I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
+
+## What language do you prefer?
+C++. It is very efficient and thus most popular in competitive programming. I also know some Java and Python.
+
+## How old are you? What’s your age? When did you start coding?
+I’m 24. I was 13 when I wrote my first code, and 15 when I started doing competitive programming.
+
+## Where do you live? Where are you from?
+I live in Warsaw, Poland. I'm originally from Przerośl/Suwałki.
+
+## What is your job?
+I teach programming. I’m interested in competitive programming, camps and workshops. I give lessons to high school in Warsaw. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
+
+## Why not Google, Facebook, etc.? Why don’t you work for big companies?
+Why should I? I do something I like and I’m happy with that. Working for Google is a dream for some people but not for everybody. The bigger the company, smaller is the impact you have yourself (you are a tiny cog in a huge machine). You are partially limited in what you can do - especially if you are not willing to be relocated to another country. I have friends and family in Poland, so at least for now I want to stay here. There aren't a lot of possibilities in Warsaw office of Google.
+
+## Are you still at the university? Do you have a degree?
+No, but I tried a few fields: maths, CS and economics. Each time I hated some subjects. I eventually decided to just pursue a career without graduating. I still visit maths&informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
+
+## Have you participated in ICPC?
+Yes. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
+
+## How did you start with competitive programming? How old were you?
+I was good in maths and a friend told about POI (Polish olympiad) so I checked the problems out and was able to solve some in a few days (the first stage lasts for a month). I was 15. I learnt from Polish websites because I didn’t know English well. My skills greatly improved by reading Cormen’s Introduction to Algo but I don’t recommend it. It’s outdated and there are better resources. If you want a book, read [Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf).
+
+## Do you personally know Radewoosh, mnbvmar, tourist, etc.?
+Yes. I know all competitive programmers from Poland and many from abroad.
+
+## Why do you stream? Why did you decide to start streaming?
+I like teaching and I think I'm quite good at explaining stuff. There isn't a lot of video content on algorithms and competitive programming, so I can fill the niche. I don't earn money from Youtube and Twitch currently, but maybe eventually it will be my source of income.
+
+## What languages do you speak?
+Only Polish and English. I know the Russian alphabet (Cyrillic) and some words - mainly those that are the same in Polish. These two languages are quite similar.
