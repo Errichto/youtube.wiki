@@ -7,11 +7,11 @@ Solve problems slightly above your level - those that aren't easy for you but yo
 
 Upsolve problems you didn't solve during a contest. Not all of them, but at least one-two more. Don't try something very hard because you likely won't solve it. There will be a time when you can solve those much harder problems.
 
-The platform doesn’t matter much but it's good to practice on platforms that have editorials and it's possible to read others' codes.
+The platform doesn’t matter much but it's good to practice on platforms that have editorials and it's possible to read others' codes. That will allow you to learn faster.
 
 ## How to practice a particular topic?
 
-Use Google to find some tutorials and read them. Solve problems on that topic. After a while, go back to solving random problems. You should now be able to recognize similar problems and apply the new algorithm/technique you learnt.
+Use Google to find some tutorials and read them. Solve problems on that topic. After a while, go back to solving random problems. You should now be able to recognize similar problems and apply the new algorithm/technique you learned.
 
 How to be good in competitive programming? How to train?
 
