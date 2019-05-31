@@ -1,1 +1,3 @@
 Spend a lot of time in the GYM.
+
+Solve problems on topic X, google and read tutorials. To be good in competitive programming, practice a lot. Solve problems slightly above your level. When you can’t come up with a solution, read an editorial and make sure you understand (implement it too). Upsolve problems you didn’t solve during a contest. The platform doesn’t matter much but it’s better to solve problems with available editorials.
