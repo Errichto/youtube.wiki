@@ -3,7 +3,7 @@ Just practice. Solve problems, solve problems and solve some more problems. By d
 
 ## How to practice?
 
-Solve problems slightly above your level - those that aren't easy for you but you can usually solve them. If you are stuck for 20-30 minutes (more in case of harder problems), read an editorial and make sure you understand it. Implement a solution and if you struggled then go read other people's codes - see how they did it easier.
+Solve problems slightly above your level - those that aren't easy for you but you can usually solve them. If you are **stuck** for 20-30 minutes (an hour in case of harder problems), read an editorial and make sure you understand it. Implement a solution and if you struggled then go read other people's codes - see how they did it easier. Note the word "stuck". If you aren't out of ideas then you aren't stuck. You can give up only if you didn't do any progress for some time.
 
 Upsolve problems you didn't solve during a contest. Not all of them, but at least one-two more. Don't try something very hard because you only waste time. There will be time when you can solve those problems from the next level.
 
