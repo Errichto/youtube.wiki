@@ -1,5 +1,5 @@
 ## tl;dr
-Just practice. Solve problems, solve problems, solve some more problems. While you are doing it, you will also learn new algorithms and techniques.
+Just practice. Solve problems, solve problems, solve some more problems. By doing it, you will also learn new algorithms and techniques.
 
 ## How to practice?
 
