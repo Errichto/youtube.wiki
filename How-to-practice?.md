@@ -17,6 +17,10 @@ Use Google to find some tutorials and read them. Solve problems on that topic. A
 
 For smaller algorithms/techniques, it's enough to solve a few problems to understand it well enough. In case of big topics (categories) like dynamic programming, you should solve tens of problems. But don't spend months on that because you cheat a little bit by knowing what you should use in a problem. When you read a problem during a contest, you don't know its tags/topics. Sometimes the hard part is to come up with what you should use. Recognizing patterns is a valuable skill and that's why you need to mainly solve random problems.
 
+## What should I learn next?
+
+Just solve problems. If there is some algorithm you should know, you will eventually encounter it. Then search for some tutorials and similar problems.
+
 ## Read more
 * [A Way to Practice Competitive Programming: From rating 1000 to 2000](https://codeforces.com/blog/entry/53341)
 * [A way to Practice Competitive Programming: From Rating 1000 to 2400+](https://codeforces.com/blog/entry/66909)
