@@ -63,7 +63,7 @@ Yes. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018
 I was good in maths and a friend told about POI (Polish olympiad) so I checked the problems out and was able to solve some in a few days (the first stage lasts for a month). I was 15. I learnt from Polish websites because I didn’t know English well. My skills greatly improved by reading Cormen’s Introduction to Algo but I don’t recommend it. It’s outdated and there are better resources. If you want a book, read [Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf).
 
 ## How to practice topic X? How to be good in competitive programming? How to train?
-See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How-to-practice).
+See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
 
 ## Do you personally know Radewoosh, mnbvmar, tourist, etc.?
 Yes. I know all competitive programmers from Poland and many from abroad.
