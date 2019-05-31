@@ -42,7 +42,7 @@ C++. It is very efficient and thus most popular in competitive programming. I al
 I’m 24. I was 13 when I wrote my first code, and 15 when I started doing competitive programming.
 
 ## Where do you live? Where are you from?
-Warsaw, Poland.
+I live in Warsaw, Poland. I'm originally from Przerośl/Suwałki.
 
 ## Computer configuration (OS, IDE, keyboard, etc.)
 I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, plus random mouse, keyboard and two monitors. The best keyboard ever is Logitech UltraX Premium.
@@ -63,7 +63,7 @@ Yes. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018
 I was good in maths and a friend told about POI (Polish olympiad) so I checked the problems out and was able to solve some in a few days (the first stage lasts for a month). I was 15. I learnt from Polish websites because I didn’t know English well. My skills greatly improved by reading Cormen’s Introduction to Algo but I don’t recommend it. It’s outdated and there are better resources. If you want a book, read [Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf).
 
 ## How to practice topic X? How to be good in competitive programming? How to train?
-Solve problems on topic X, google and read tutorials. To be good in competitive programming, practice a lot. Solve problems slightly above your level. When you can’t come up with a solution, read an editorial and make sure you understand (implement it too). Upsolve problems you didn’t solve during a contest. The platform doesn’t matter much but it’s better to solve problems with available editorials.
+See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How-to-practice).
 
 ## Do you personally know Radewoosh, mnbvmar, tourist, etc.?
 Yes. I know all competitive programmers from Poland and many from abroad.
