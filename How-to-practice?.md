@@ -3,17 +3,19 @@ Just practice. Solve problems, solve problems and solve some more problems. By d
 
 ## How to practice?
 
+Everything below is written with competitive programming in mind, but practicing for coding interviews is similar. Your goal should be to be better in algorithms and data structures.
+
 Solve problems slightly above your level - those that aren't easy for you but you can usually solve them. If you are **stuck** for 20-30 minutes (an hour in case of harder problems), read an editorial and make sure you understand it. Implement a solution and if you struggled then go read other people's codes - see how they did it easier. Note the word "stuck". If you aren't out of ideas then you aren't stuck. You can give up only if you didn't do any progress for some time.
 
 Upsolve problems you didn't solve during a contest. Not all of them, but at least one-two more. Don't try something very hard because you likely won't solve it. There will be a time when you can solve those much harder problems.
 
-The platform doesn’t matter much but it's good to practice on platforms that have editorials and it's possible to read others' codes. That will allow you to learn faster.
+The platform doesn't matter much but it's good to practice on platforms that have editorials and it's possible to read others' codes. That will allow you to learn faster.
 
 ## How to practice a particular topic?
 
 Use Google to find some tutorials and read them. Solve problems on that topic. After a while, go back to solving random problems. You should now be able to recognize similar problems and apply the new algorithm/technique you learned.
 
-How to be good in competitive programming? How to train?
+For smaller algorithms/techniques, it's enough to solve a few problems to understand it well enough. In case of big topics like dynamic programming in general, you should solve tens of problems. Just don't spend months on that because you cheat a little bit by knowing what you should use in a problem. When you read a problem during a contest, you don't know its tags/topics. Sometimes the hard part is to come up with what you should use. Recognizing patterns is a valuable skill and that's why you need to mainly solve random problems.
 
 ## Read more
 * [A Way to Practice Competitive Programming: From rating 1000 to 2000](https://codeforces.com/blog/entry/53341)
