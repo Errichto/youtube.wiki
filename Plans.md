@@ -38,3 +38,15 @@
 * Find a mod?
 * Check out new Windows terminal.
 * Switch to the black background in OneNote? Then maybe same for IDE.
+
+### Playlists
+* Coding Problem (~div1-b, mainly recent problems)
+* Hard Coding Problem (~div1-d)
+* Coding Interview Question ← trivial
+* Hard Coding Interview Question
+* Lectures
+
+### Facebook and Twitter
+* Short/easy problems
+* Mentioning coming contests
+* One-minute solutions
