@@ -21,21 +21,7 @@
 * Mo’s algorithm on tree
 * Kickstart problems
 
-### Playlists
-* Coding Problem (~div1-b, mainly recent problems)
-* Hard Coding Problem (~div1-d)
-* Coding Interview Question ← trivial
-* Hard Coding Interview Question
-* Lectures
-
-### Facebook and Twitter
-* Short/easy problems
-* Mentioning coming contests
-* One-minute solutions
-
-### A queue of problems I want to make videos on.
-
-### Consider
+### Consider problems
 * https://codeforces.com/problemset/problem/1105/C - easy standard dp
   * Create a lecture on matrix exponentiation?
 * https://www.spoj.com/submit/ONEZERO/ - solved in BPS, surprisingly dp or BFS
