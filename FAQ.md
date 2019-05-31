@@ -92,8 +92,8 @@ If you are in school or university, it shouldn't be hard to find more than 10 ho
 ## Why do you stream? Why did you decide to start streaming?
 I like teaching and I think I'm quite good at explaining stuff. There isn't a lot of video content on algorithms and competitive programming, so I can fill the niche. I don't earn money from Youtube and Twitch currently, but maybe eventually it will be my source of income.
 
-## What is BPS?
-TODO
+## What is Boring Programming Stream (BPS)?
+My not-well-organized streams where I do random things, including reading articles on algorithms and also maintaining my Youtube channel, e.g. answering comments. Basically, boring stuff.
 
 ## What languages do you speak?
-TODO
+Only Polish and English. I know the Russian alphabet (Cyrillic) and some words - mainly those that are the same in Polish. These two languages are quite similar.
