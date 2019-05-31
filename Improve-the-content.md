@@ -4,7 +4,6 @@ I need to remember this to improve my videos and streams.
 * Don't promise. Just do something.
 
 ### Videos
-* Make the statement bigger while reading it at the beginning.
 * Avoid starting sentences with "so".
 
 ### Before a stream
