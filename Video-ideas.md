@@ -35,7 +35,7 @@
 * https://leetcode.com/problems/maximum-gap/ - hard problem
   * similar: Gap from http://apio-olympiad.org/2016/
 
-### Facebook
+### Facebook easy problems
 * https://codeforces.com/contest/574/problem/B - count triangles, N, M ≤ 4000
   * Youtube video in O(X * sqrt(X))
 * https://leetcode.com/problems/maximum-product-subarray/ - max product subarray
