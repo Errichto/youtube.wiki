@@ -21,9 +21,11 @@ For smaller algorithms/techniques, it's enough to solve a few problems to unders
 
 Just solve problems. If there is some algorithm you should know, you will eventually encounter it. Then search for some tutorials and similar problems.
 
-## How to train for a particular competition (IOI, ICPC, GCJ, ...)?
+## How to train for a particular competition (IOI, ICPC, GCJ, etc.)?
 
-Focus on solving old problems from this competition. For excelling in IOI, make sure you know everything from the syllabus.
+Focus on solving old problems from this competition. Don't worry too much about it though. It's still just about being good in algorithms. You don't waste time by solving problems from random platforms.
+
+For excelling in IOI, make sure you know everything from the syllabus.
 
 ## Read more
 * [A Way to Practice Competitive Programming: From rating 1000 to 2000](https://codeforces.com/blog/entry/53341)
