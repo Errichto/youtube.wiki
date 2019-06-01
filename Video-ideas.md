@@ -4,6 +4,7 @@
 * What is competitive programming?
 
 ### Video ideas
+* My journey in CP
 * Iterative segment trees
 * Debugging
 * How to make FFT fast
