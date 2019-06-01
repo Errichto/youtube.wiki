@@ -1,6 +1,5 @@
 ### The next few videos
-* div2-B "Pairs" (https://codeforces.com/contest/1169/problem/B) (ready and waiting for captions)
-* Binary search lecture (recorded).
+* Binary search lecture (not a stream).
 * some easy coding interview problem
 * What is competitive programming?
 
