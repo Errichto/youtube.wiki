@@ -12,3 +12,4 @@
 * "Counting the number of solutions" - explain what happens when we don't care about the order of used coins. Explain an issue of double counting.
 * Maybe change 'm' to 'mod' when explaining that sometimes we need to compute the value modulo something?
 * For LIS, you can mention an alternative solution with dp[k] - the smallest value of the last element of an increasing subsequence of length k. This is also O(N^2) but can be easily improved to O(N*log(N)).
+* It is obvious that we can't reuse elements in the following quote? Maybe it's better to say we have N items and we can choose some subset of them. "Given a list of weights [w1,w2,...,wn], determine all sums that can be constructed using the weights."
