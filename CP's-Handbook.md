@@ -11,3 +11,4 @@
 * It might be hard for some people to move from recursive to iterative dp.
 * "Counting the number of solutions" - explain what happens when we don't care about the order of used coins. Explain an issue of double counting.
 * Maybe change 'm' to 'mod' when explaining that sometimes we need to compute the value modulo something?
+* For LIS, you can mention an alternative solution with dp[k] - the smallest value of the last element of an increasing subsequence of length k. This is also O(N^2) but can be easily improved to O(N*log(N)).
