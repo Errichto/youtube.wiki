@@ -1,4 +1,4 @@
-### Notes and suggestions for [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf).
+# Notes and suggestions for [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf).
 
 ## Greedy algorithms
 * Say that if coins are divisors of each other then the greedy always works correctly.
