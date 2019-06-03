@@ -18,3 +18,6 @@
 ## Amortized analysis
 * Give some code/pseudocode for two pointers.
 * Mention that the binary search solution for 2SUM requires sorting too. Just change "In such a solution, we iterate through the array" to "... through the sorted array".
+
+## Range queries
+* 
