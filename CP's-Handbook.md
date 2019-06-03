@@ -20,4 +20,4 @@
 * Mention that the binary search solution for 2SUM requires sorting too. Just change "In such a solution, we iterate through the array" to "... through the sorted array".
 
 ## Range queries
-* 
+* Segment trees are better than BIT because they can solve more problems (minimum; intervals that are not prefixes).
