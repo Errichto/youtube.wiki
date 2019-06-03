@@ -6,5 +6,5 @@
 * Is "minimizing sums" greedy?
 
 ## Dynamic programming
-* Say that INF is something like 1e9+5 because it could overflow when we increase it by 1 here: best = min(best, solve(x-c)+1);
+* Say that INF is something like 1e9+5 because for INF=INT_MAX it overflows when we increase it by 1 here: best = min(best, solve(x-c)+1);
 * sadfas
