@@ -1,0 +1,1 @@
+### Notes and suggestions for [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf).
