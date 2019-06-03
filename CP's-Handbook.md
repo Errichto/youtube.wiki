@@ -7,4 +7,7 @@
 
 ## Dynamic programming
 * Say that INF is something like 1e9+5 because for INF=INT_MAX it overflows when we increase it by 1 here: best = min(best, solve(x-c)+1);
-* sadfas
+* "and has lower constant factors" -> "and has lower constant factor" (?)
+* It might be hard for some people to move from recursive to iterative dp.
+* "Counting the number of solutions" - explain what happens when we don't care about the order of used coins. Explain an issue of double counting.
+* Maybe change 'm' to 'mod' when explaining that sometimes we need to compute the value modulo something?
