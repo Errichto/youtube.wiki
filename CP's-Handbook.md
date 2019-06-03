@@ -23,3 +23,4 @@
 * Segment trees are better than BIT because they can solve more problems (minimum; intervals that are not prefixes). So it might be better to explain them instead of BIT first. Basically, you don't really have to know BIT.
 * I like the drawing on page 88 (98 in PDF), that shows which intervals in BIT are affected by a change.
 * Explain how to initialize BIT and a segment tree.
+* Range updates can be done not only for sums and we don't need an array of differences for that. Just do the same thing as previously but the update function will do something with interval (in the same way as previously described).
