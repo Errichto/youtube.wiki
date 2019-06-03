@@ -20,6 +20,7 @@
 * Sqrt decomposition on trees
 * Mo’s algorithm on tree
 * Kickstart problems
+* permutations and combinations
 
 ### Consider problems
 * https://codeforces.com/problemset/problem/1105/C - easy standard dp
