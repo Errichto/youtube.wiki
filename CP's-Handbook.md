@@ -27,3 +27,4 @@
 
 ## Bit manipulation
 * In "Set implementation", change `int x` to `unsigned int x`. Overflowing a signed variable is UB. (?)
+* Explain bitsets for "Counting subgrids".
