@@ -21,3 +21,4 @@
 
 ## Range queries
 * Segment trees are better than BIT because they can solve more problems (minimum; intervals that are not prefixes). So it might be better to explain them instead of BIT.
+* I like the drawing on page 88 (98 in PDF), that shows which intervals in BIT are affected by a change.
