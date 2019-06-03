@@ -26,4 +26,4 @@
 * Range updates can be done not only for sums and we don't need an array of differences for that. Just do the same thing as previously but the update function will do something with interval (in the same way as previously described).
 
 ## Bit manipulation
-* 
+* In "Set implementation", change `int x` to `unsigned int x`. Overflowing a signed variable is UB. (?)
