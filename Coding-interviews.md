@@ -21,7 +21,7 @@
 * DP
 * Math
 * Bit manipulation
-* Hashing
+* Hashing, hash table
 * DS again
   * trees
   * TRIE
