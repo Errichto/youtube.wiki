@@ -39,3 +39,6 @@
 * Get a random number from a stream. Do it in-place.
 * Simulate rand(1,5) with rand(1, 7). Simulate rand(1, 7) with rand(1, 5).
 * Simulate a fair coin with a spoiled coin.
+* How do you swap two numbers without using the third variable?
+* How do you check if two rectangles overlap with each other?
+* Huge list: https://www.geeksforgeeks.org/must-do-coding-questions-for-companies-like-amazon-microsoft-adobe/
