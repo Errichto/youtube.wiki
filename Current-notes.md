@@ -11,6 +11,7 @@
 * Find floor(sqrt(x)).
 * Find peak element in the array that first increases and then decreases (easier version of Leetcode find-peak-element problem).
 * Find Minimum in Rotated Sorted Array (https://leetcode.com/explore/learn/card/binary-search/126/template-ii/949/).
+* Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
 * Find sqrt(x) with some precision.
 
 Types of binary search:
