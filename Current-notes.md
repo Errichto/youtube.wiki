@@ -1,3 +1,8 @@
+### Garsia–Wachs algorithm
+* https://atcoder.jp/contests/dp/tasks/dp_n
+* https://atcoder.jp/contests/dp/submissions/3948843
+* https://www.lydsy.com/JudgeOnline/problem.php?id=3229
+
 ### Plans for binary search lecture.
 
 * Look for a number in a sorted array (or a word in a dictionary).
