@@ -1,3 +1,6 @@
+### Coding interview questions
+* For Two Sum, it's better to find pairs as we go, instead of putting everything into a set and then doing something. This way it's easy to forbid taking the same element twice.
+
 ### Garsia–Wachs algorithm
 * https://atcoder.jp/contests/dp/tasks/dp_n
 * https://atcoder.jp/contests/dp/submissions/3948843
