@@ -1,0 +1,14 @@
+### Coding interview questions (Leetcode, top questions)
+* For Two Sum, it's better to find pairs as we go, instead of putting everything into a set and then doing something. This way it's easy to forbid taking the same element twice.
+* For "delete a node in a linked list", give both pointer to the head and pointer to a node that should be deleted. And a bonus question is solve a problem in O(1) time.
+
+### Categories
+* Arrays
+* Strings
+* Linked list
+* Sorting and searching
+* In-place
+* DP
+* Math
+* Bit manipulation
+* Trees
