@@ -28,6 +28,7 @@
   * heap
 * Graphs
 * Divide&conquer
+* Probability, randomization
 
 ### Problems
 * N-1 distinct numbers from 1 to N, one is missing. Find it.
@@ -35,4 +36,6 @@
 * All duplicates but one. Find that single number.
 * Two missing numbers from 1 to N. Find them.
 * 2-sum, 3-sum.
-* 
+* Get a random number from a stream. Do it in-place.
+* Simulate rand(1,5) with rand(1, 7). Simulate rand(1, 7) with rand(1, 5).
+* Simulate a fair coin with a spoiled coin.
