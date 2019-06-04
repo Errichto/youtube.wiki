@@ -12,10 +12,16 @@
   * stack
   * queue
   * linked list
+  * map, set, hashset
 * Sorting and searching
 * In-place
 * Greedy
 * DP
 * Math
 * Bit manipulation
-* Trees
+* Hashing
+* DS again
+  * trees
+  * TRIE
+  * heap
+* Graphs
