@@ -6,10 +6,11 @@
 ### Plans for binary search lecture.
 
 * Look for a number in a sorted array (or a word in a dictionary).
+* Find the first number greater than or equal to X.
+  * In "Guess Number Higher or Lower" we need to minimize the number of queries. Then do `int tmp = guessNumber(i)` not to repeat the query.
 * Find floor(sqrt(x)).
-* Lower bound: find the first element not smaller than X.
+* Find peak element in the array that first increases and then decreases (easier version of Leetcode find-peak-element problem).
 * Find sqrt(x) with some precision.
-* Find peak element in the array that first increases and then decreases (easier version of Leetcode problem).
 
 Types of binary search:
 * Look for one exact element.
