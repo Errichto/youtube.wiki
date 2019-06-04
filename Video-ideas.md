@@ -21,6 +21,7 @@
 * Mo’s algorithm on tree
 * Kickstart problems
 * permutations and combinations
+* centroid decomposition
 
 ### Consider problems
 * https://codeforces.com/problemset/problem/1105/C - easy standard dp
