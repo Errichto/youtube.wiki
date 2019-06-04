@@ -7,6 +7,7 @@
 
 * Look for a number in a sorted array (or a word in a dictionary).
 * Find the first number greater than or equal to X.
+  * It's possible there is no answer!
   * In "Guess Number Higher or Lower" we need to minimize the number of queries. Then do `int tmp = guessNumber(i)` not to repeat the query.
 * Find floor(sqrt(x)).
 * Find peak element in the array that first increases and then decreases (easier version of Leetcode find-peak-element problem).
