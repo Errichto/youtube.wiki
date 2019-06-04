@@ -4,6 +4,7 @@
 
 ### Categories
 * Implement / warm-up
+  * map, set, hashset
 * Time complexity
 * Arrays
 * Strings
@@ -12,7 +13,6 @@
   * stack
   * queue
   * linked list
-  * map, set, hashset
 * Sorting and searching
 * In-place
 * Greedy
