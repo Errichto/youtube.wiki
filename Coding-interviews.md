@@ -9,7 +9,7 @@
 * Arrays
 * Strings
 * Sliding window, two pointers
-* Recursion
+* Recursion, backtracking
 * DS
   * stack
   * queue
