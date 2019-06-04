@@ -3,9 +3,15 @@
 * For "delete a node in a linked list", give both pointer to the head and pointer to a node that should be deleted. And a bonus question is solve a problem in O(1) time.
 
 ### Categories
+* Implement / warm-up
+* Time complexity
 * Arrays
 * Strings
-* Linked list
+* Sliding window, two pointers
+* DS
+  * stack
+  * queue
+  * linked list
 * Sorting and searching
 * In-place
 * Greedy
