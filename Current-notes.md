@@ -10,6 +10,7 @@
   * In "Guess Number Higher or Lower" we need to minimize the number of queries. Then do `int tmp = guessNumber(i)` not to repeat the query.
 * Find floor(sqrt(x)).
 * Find peak element in the array that first increases and then decreases (easier version of Leetcode find-peak-element problem).
+* Find Minimum in Rotated Sorted Array (https://leetcode.com/explore/learn/card/binary-search/126/template-ii/949/).
 * Find sqrt(x) with some precision.
 
 Types of binary search:
