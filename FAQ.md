@@ -110,3 +110,6 @@ I like teaching and I think I'm quite good at explaining stuff. There isn't a lo
 
 ## What languages do you speak?
 Only Polish and English. I know the Russian alphabet (Cyrillic) and some words - mainly those that are the same in Polish. These two languages are quite similar.
+
+## What are your hobbies?
+Other than programming, I'm a quite casual person. I watch movies and tv series. I read a book from time to time. I used to play volleyball and also poker. I like board games, e.g. Splendor and 7 Wonders. I have a PS4. Witcher 3 rules, and so does Witcher book saga.
