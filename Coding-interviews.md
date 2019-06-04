@@ -8,6 +8,7 @@
 * Linked list
 * Sorting and searching
 * In-place
+* Greedy
 * DP
 * Math
 * Bit manipulation
