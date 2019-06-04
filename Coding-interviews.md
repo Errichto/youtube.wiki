@@ -5,7 +5,7 @@
 ### Categories
 * Implement / warm-up
   * map, set, hashset
-* Time complexity
+* Time and memory complexity
 * Arrays
 * Strings
 * Sliding window, two pointers
