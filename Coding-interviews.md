@@ -27,3 +27,12 @@
   * TRIE
   * heap
 * Graphs
+* Divide&conquer
+
+### Problems
+* N-1 distinct numbers from 1 to N, one is missing. Find it.
+  * XOR or rearranging the numbers.
+* All duplicates but one. Find that single number.
+* Two missing numbers from 1 to N. Find them.
+* 2-sum, 3-sum.
+* 
