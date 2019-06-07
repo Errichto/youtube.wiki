@@ -4,6 +4,7 @@
 * What is competitive programming?
 
 ### Video ideas
+* Binary searching the answer, e.g. finding median in O(1) space.
 * My journey in CP
 * Iterative segment trees
 * Debugging
