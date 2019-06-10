@@ -17,6 +17,7 @@ For example: In our famous Knapsack problem, we define our state by two paramete
   * When it's hard to figure out the order, e.g. in graphs. For DAG's, you can do topo-sort first.
 * Wikipedia says: "The word dynamic was chosen by Bellman to capture the time-varying aspect of the problems, and because it sounded impressive."
 * Why shortest path (in a graph with positive edges) works and the longest path doesn't. We would have to keep track of all visited vertices so far.
+* Forward vs. pull-from-previous dp.
 
 * Edit the pinned comment on Facebook/Errichto.
 
