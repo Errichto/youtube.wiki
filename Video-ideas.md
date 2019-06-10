@@ -1,6 +1,9 @@
 ### The next few videos
-* some easy coding interview problem
+* How I cheated in Google Kickstart?
+* Some easy coding interview problem.
 * What is competitive programming?
+* Reply Code Challenge
+* Hashcode
 
 ### Video ideas
 * BS follow-up, binary searching the answer
@@ -12,9 +15,6 @@
 * How to make FFT fast
 * Segment tree beats (lecture)
 * Aliens from IOI 2016 (lecture?)
-* Reply Code Challenge
-* How I cheated in Google Kickstart?
-* Hashcode
 * Randomized algorithms (lecture)
 * 5 simplest/main mistakes in competitive programming
 * Convex hull of lines
