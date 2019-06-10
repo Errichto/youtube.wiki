@@ -16,6 +16,7 @@
   * the number of ways
 * Min path from top-left to bottom-right corner in a grid.
 * A line of N wines, i-th with price p[i]. You can sell leftmost or rightmost. The j-th sell gives j*p[i] money. Find the optimal order.
+  * We can either define dp[L][R] as the best score so far or the best score for the remaining interval [L, R].
   * Think what is important after making some decisions.
 * Knapsack
   * A state can be defined as the set of parameters that can uniquely identify a certain position or standing in the given problem. This set of parameters should be as small as possible to reduce state space.
