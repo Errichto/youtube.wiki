@@ -31,8 +31,9 @@ For example: In our famous Knapsack problem, we define our state by two paramete
 * Why shortest path (in a graph with positive edges) works and the longest path doesn't. We would have to keep track of all visited vertices so far.
 * Forward vs. pull-from-previous dp.
 * First six problems from atcoder dp contest.
+* https://codeforces.com/problemset/problem/166/E
 
-* Edit the pinned comment on Facebook/Errichto.
+* **Edit the pinned comment on Facebook/Errichto.**
 
 ### Garsia–Wachs algorithm
 * https://atcoder.jp/contests/dp/tasks/dp_n
