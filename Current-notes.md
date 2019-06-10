@@ -5,7 +5,9 @@
 * Coin exchange
   * the minimum number of coins used
   * the number of ways
-* Sometimes recursion is better. Example: given N, you can repeatedly divide it by 2 or 3. Count something? Recursion will get to some states only.
+* Sometimes recursion is better
+  * Visiting too many states. Given N, you can repeatedly divide it by 2 or 3. Count something? Recursion will get to some states only.
+  * When it's hard to figure out the order, e.g. in graphs. For DAG's, you can do topo-sort first.
 * Wikipedia says: "The word dynamic was chosen by Bellman to capture the time-varying aspect of the problems, and because it sounded impressive."
 
 * Edit the pinned comment on Facebook/Errichto.
