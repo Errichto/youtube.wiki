@@ -28,6 +28,7 @@ For example: In our famous Knapsack problem, we define our state by two paramete
 * Wikipedia says: "The word dynamic was chosen by Bellman to capture the time-varying aspect of the problems, and because it sounded impressive."
 * Why shortest path (in a graph with positive edges) works and the longest path doesn't. We would have to keep track of all visited vertices so far.
 * Forward vs. pull-from-previous dp.
+* First six problems from atcoder dp contest.
 
 * Edit the pinned comment on Facebook/Errichto.
 
