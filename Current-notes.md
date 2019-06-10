@@ -2,7 +2,7 @@
 * Typically, all the problems that require to maximize or minimize certain quantity or counting problems that say to count the arrangements under certain condition or certain probability problems can be solved by using Dynamic Programming.
 * First maybe try greedy?
 * Fibonacci
-* Factorial
+  * Mention factorial.
 * Stairs: count ways to get from step 1 to N, if you can jump to one of next 2/3 steps.
 * Given 3 numbers {1, 3, 5}, we need to tell the total number of ways we can form a number 'N' using the sum of the given three numbers, allowing repetitions and different arrangements.
 * Coin exchange
