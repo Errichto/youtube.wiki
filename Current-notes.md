@@ -1,4 +1,6 @@
 ### Dynamic programming lecture - how to approach a problem?
+* Typically, all the problems that require to maximize or minimize certain quantity or counting problems that say to count the arrangements under certain condition or certain probability problems can be solved by using Dynamic Programming.
+* First maybe try greedy?
 * Fibonacci
 * Factorial
 * Stairs: count ways to get from step 1 to N, if you can jump to one of next 2/3 steps.
