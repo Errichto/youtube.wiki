@@ -1,3 +1,5 @@
+* **Edit the pinned comment on Facebook/Errichto.**
+
 ### Dynamic programming lecture - how to approach a problem?
 * Typically, all the problems that require to maximize or minimize certain quantity or counting problems that say to count the arrangements under certain condition or certain probability problems can be solved by using Dynamic Programming.
   * In short, those are optimization or combinatorial problems. Sometimes it's "count the number of ways/paths" or just "check if getting exactly that value is possible".
@@ -32,8 +34,6 @@ For example: In our famous Knapsack problem, we define our state by two paramete
 * Forward vs. pull-from-previous dp.
 * First six problems from atcoder dp contest.
 * https://codeforces.com/problemset/problem/166/E
-
-* **Edit the pinned comment on Facebook/Errichto.**
 
 ### Garsia–Wachs algorithm
 * https://atcoder.jp/contests/dp/tasks/dp_n
