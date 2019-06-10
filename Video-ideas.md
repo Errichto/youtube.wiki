@@ -3,7 +3,9 @@
 * What is competitive programming?
 
 ### Video ideas
-* Binary searching the answer, e.g. finding median in O(1) space.
+* BS follow-up, binary searching the answer
+  * Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
+  * Finding median in O(1) space.
 * My journey in CP
 * Iterative segment trees
 * Debugging
