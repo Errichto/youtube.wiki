@@ -1,5 +1,3 @@
-* Read and answer comments under BS lecture.
-
 ### Dynamic programming lecture - how to approach a problem?
 * todo
 
