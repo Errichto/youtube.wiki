@@ -1,5 +1,4 @@
 ### The next few videos
-* Binary search lecture (not a stream).
 * some easy coding interview problem
 * What is competitive programming?
 
