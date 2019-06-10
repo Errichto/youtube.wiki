@@ -1,5 +1,6 @@
 ### The next few videos
 * How I cheated in Google Kickstart?
+* Dynamic programming lecture - how to approach a problem?
 * Some easy coding interview problem.
 * What is competitive programming?
 * Reply Code Challenge
