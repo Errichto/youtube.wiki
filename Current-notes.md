@@ -1,9 +1,11 @@
 ### Dynamic programming lecture - how to approach a problem?
 * Fibonacci
+* Factorial
 * Stairs: count ways to get from step 1 to N, if you can jump to one of next 2/3 steps.
 * Coin exchange
   * the minimum number of coins used
   * the number of ways
+* Wikipedia says: "The word dynamic was chosen by Bellman to capture the time-varying aspect of the problems, and because it sounded impressive."
 
 * Edit the pinned comment on Facebook/Errichto.
 
