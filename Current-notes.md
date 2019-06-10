@@ -1,5 +1,11 @@
 ### Dynamic programming lecture - how to approach a problem?
-* todo
+* Fibonacci
+* Stairs: count ways to get from step 1 to N, if you can jump to one of next 2/3 steps.
+* Coin exchange
+  * the minimum number of coins used
+  * the number of ways
+
+* Edit the pinned comment on Facebook/Errichto.
 
 ### Garsia–Wachs algorithm
 * https://atcoder.jp/contests/dp/tasks/dp_n
