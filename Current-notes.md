@@ -8,6 +8,7 @@
 * Coin exchange
   * the minimum number of coins used
   * the number of ways
+* Min path from top-left to bottom-right corner in a grid.
 * Knapsack
   * A state can be defined as the set of parameters that can uniquely identify a certain position or standing in the given problem. This set of parameters should be as small as possible to reduce state space.
 For example: In our famous Knapsack problem, we define our state by two parameters index and weight i.e DP[index][weight]. Here DP[index][weight] tells us the maximum profit it can make by taking items from range 0 to index having the capacity of sack to be weight. Therefore, here the parameters index and weight together can uniquely identify a subproblem for the knapsack problem.
