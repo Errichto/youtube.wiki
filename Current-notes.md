@@ -1,3 +1,5 @@
+* Read and answer comments under BS lecture.
+
 ### Garsia–Wachs algorithm
 * https://atcoder.jp/contests/dp/tasks/dp_n
 * https://atcoder.jp/contests/dp/submissions/3948843
