@@ -4,6 +4,7 @@
 * Fibonacci
   * Mention factorial.
 * Stairs: count ways to get from step 1 to N, if you can jump to one of next 2/3 steps.
+  * What if we can make at most K jumps? K is given, K <= N.
 * Given 3 numbers {1, 3, 5}, we need to tell the total number of ways we can form a number 'N' using the sum of the given three numbers, allowing repetitions and different arrangements.
 * Coin exchange
   * the minimum number of coins used
