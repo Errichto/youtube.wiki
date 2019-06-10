@@ -1,5 +1,10 @@
 ### Dynamic programming lecture - how to approach a problem?
 * Typically, all the problems that require to maximize or minimize certain quantity or counting problems that say to count the arrangements under certain condition or certain probability problems can be solved by using Dynamic Programming.
+  * In short, those are optimization or combinatorial problems. Sometimes it's "count the number of ways/paths" or just "check if getting exactly that value is possible".
+* Why iterative over recursion? (https://www.quora.com/Are-there-any-good-resources-or-tutorials-for-dynamic-programming-DP-besides-the-TopCoder-tutorial/answer/Michal-Danil%C3%A1k?share=1&srid=3OBi)
+  * iteration is much faster than recursion
+  * one can easily see time and space complexity of the algorithm
+  * source code is short and clean
 * First maybe try greedy?
 * Fibonacci
   * Mention factorial.
@@ -10,6 +15,8 @@
   * the minimum number of coins used
   * the number of ways
 * Min path from top-left to bottom-right corner in a grid.
+* A line of N wines, i-th with price p[i]. You can sell leftmost or rightmost. The j-th sell gives j*p[i] money. Find the optimal order.
+  * Think what is important after making some decisions.
 * Knapsack
   * A state can be defined as the set of parameters that can uniquely identify a certain position or standing in the given problem. This set of parameters should be as small as possible to reduce state space.
 For example: In our famous Knapsack problem, we define our state by two parameters index and weight i.e DP[index][weight]. Here DP[index][weight] tells us the maximum profit it can make by taking items from range 0 to index having the capacity of sack to be weight. Therefore, here the parameters index and weight together can uniquely identify a subproblem for the knapsack problem.
