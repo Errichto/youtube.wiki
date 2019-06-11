@@ -2,11 +2,11 @@
 * How I cheated in Google Kickstart?
 * Dynamic programming lecture - how to approach a problem?
 * Some easy coding interview problem.
-* What is competitive programming?
 * Reply Code Challenge
 * Hashcode
 
 ### Video ideas
+* What is competitive programming?
 * BS follow-up, binary searching the answer
   * Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
   * Finding median in O(1) space.
