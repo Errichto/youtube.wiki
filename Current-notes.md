@@ -17,6 +17,7 @@
   * Visiting too many states. Given N, you can repeatedly divide it by 2 or 3. Count something? Recursion will get to some states only.
   * When it's hard to figure out the order, e.g. in graphs. For DAG's, you can do topo-sort first.
 * First maybe try greedy?
+  * Some problems are a mix of two. The example is max-subarray sum (Kadane's algorithm).
 * Fibonacci (https://leetcode.com/problems/fibonacci-number/)
   * Make a drawing (tree).
   * Mention factorial.
