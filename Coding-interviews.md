@@ -19,6 +19,12 @@
 * In-place
 * Greedy
 * DP
+  * Fibonacci, Stairs (1 or 2 steps; 1,2,3 steps; 1-K steps, also in O(N) instead of O(N*K))
+  * min-path in a grid
+  * coin change
+  * knapsack
+  * splitting a sequence into parts
+  * dp on DAG's
 * Math
 * Bit manipulation
 * Hashing, hash table
