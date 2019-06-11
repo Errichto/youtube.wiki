@@ -6,6 +6,7 @@
 * Hashcode
 
 ### Video ideas
+* LIS
 * What is competitive programming?
 * BS follow-up, binary searching the answer
   * Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
