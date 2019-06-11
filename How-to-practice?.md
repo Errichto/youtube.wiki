@@ -28,7 +28,6 @@ Focus on solving old problems from this competition. Don't worry too much about 
 For excelling in IOI, make sure you know everything from the syllabus.
 
 ## Read more
-* [A Way to Practice Competitive Programming: From rating 1000 to 2000](https://codeforces.com/blog/entry/53341)
 * [A way to Practice Competitive Programming: From Rating 1000 to 2400+](https://codeforces.com/blog/entry/66909)
 * [The 'science' of training in competitive programming](https://codeforces.com/blog/entry/17842)
 * [Topcoder tutorials](https://www.topcoder.com/community/competitive-programming/tutorials/) - a few first articles are about approaching a problem, like "How To Dissect a Topcoder Problem Statement".
