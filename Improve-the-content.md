@@ -21,5 +21,7 @@ I need to remember this to improve my videos and streams.
 * Remember about removing "BRB".
 * Outsource creating captions and timestamps.
 
+* Maybe use "Windows Subsystem for Linux".
+
 ### GitHub wiki
 * Use [this](https://pandao.github.io/editor.md/) online editor (or [something else](https://www.google.com/search?q=online+github+readme+editor)).
