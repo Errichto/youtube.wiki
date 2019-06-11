@@ -22,7 +22,9 @@
   * Mention factorial.
 * Stairs: count ways to get from step 1 to N, if you can jump to one of next 2/3 steps (https://leetcode.com/problems/climbing-stairs/).
   * What if we can make at most K jumps? K is given, K <= N.
-* Min path from top-left to bottom-right corner in a grid (counting version: https://leetcode.com/problems/unique-paths/).
+* Min path from top-left to bottom-right corner in a grid
+  * link: https://leetcode.com/problems/minimum-path-sum/
+  * counting version: https://leetcode.com/problems/unique-paths/
 
 ### DP 2
 
