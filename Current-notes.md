@@ -4,10 +4,10 @@
 
 ### DP 1
 
-* Say that this lecture we'll solve Fibonacci, stairs and min-path in a grid. Then harder problems in next lectures. Each lecture is some theory and some problems.
-* Typically, all the problems that require to maximize or minimize certain quantity or counting problems that say to count the arrangements under certain condition or certain probability problems can be solved by using Dynamic Programming.
-  * In short, those are optimization or combinatorial problems. Sometimes it's "count the number of ways/paths" or just "check if getting exactly that value is possible".
-* Wikipedia says: "The word dynamic was chosen by Bellman to capture the time-varying aspect of the problems, and because it sounded impressive."
+* Say that this lecture we'll solve Fibonacci, stairs and min-path in a grid. We'll think which method is better to learn: iterative or resursive. Then harder problems in next lectures. Each lecture is some theory and some problems.
+* Most DP problems are about optimizing (min or max) certain value/quantity or about counting ways to do something: maybe getting from one vertex to the other, maybe writing N as a sum of smaller values. We can also use it to check if something is possible and report YES/NO.
+  * In case of optimization or YES/NO problems, you should often consider a greedy approach first. It might give you a much easier solution but it's viable only in some problems and the correctness is often hard to prove. Some problems are a mix of two. The example is max-subarray sum (Kadane’s algorithm).
+* Wikipedia says that one of the reasons the word "dynamic" was used is that "it sounded impressive".
 * Why iterative over recursion? (https://www.quora.com/Are-there-any-good-resources-or-tutorials-for-dynamic-programming-DP-besides-the-TopCoder-tutorial/answer/Michal-Danil%C3%A1k?share=1&srid=3OBi)
   * iteration is much faster than recursion
   * one can easily see time and space complexity of the algorithm
@@ -16,8 +16,6 @@
 * Sometimes recursion is better
   * Visiting too many states. Given N, you can repeatedly divide it by 2 or 3. Count something? Recursion will get to some states only.
   * When it's hard to figure out the order, e.g. in graphs. For DAG's, you can do topo-sort first.
-* First maybe try greedy?
-  * Some problems are a mix of two. The example is max-subarray sum (Kadane's algorithm).
 * Fibonacci (https://leetcode.com/problems/fibonacci-number/)
   * Make a drawing (tree).
   * Mention factorial.
