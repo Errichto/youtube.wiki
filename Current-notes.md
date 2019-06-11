@@ -29,7 +29,7 @@
 
 ### DP 2
 
-* Given 3 numbers {1, 3, 5}, we need to tell the total number of ways we can form a number 'N' using the sum of the given three numbers, allowing repetitions and different arrangements. https://leetcode.com/problems/combination-sum-iv/
+* Given some numbers like {1, 3, 5} or {1, 2, 3}, we need to tell the total number of ways we can form a number 'N' using the sum of the given three numbers, allowing repetitions and different arrangements. https://leetcode.com/problems/combination-sum-iv/
 * Coin change
   * the minimum number of coins used (https://leetcode.com/problems/coin-change/)
   * the number of ways (https://leetcode.com/problems/coin-change-2/)
