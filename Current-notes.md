@@ -17,12 +17,12 @@
   * Visiting too many states. Given N, you can repeatedly divide it by 2 or 3. Count something? Recursion will get to some states only.
   * When it's hard to figure out the order, e.g. in graphs. For DAG's, you can do topo-sort first.
 * First maybe try greedy?
-* Fibonacci
+* Fibonacci (https://leetcode.com/problems/fibonacci-number/)
   * Make a drawing (tree).
   * Mention factorial.
-* Stairs: count ways to get from step 1 to N, if you can jump to one of next 2/3 steps.
+* Stairs: count ways to get from step 1 to N, if you can jump to one of next 2/3 steps (https://leetcode.com/problems/climbing-stairs/).
   * What if we can make at most K jumps? K is given, K <= N.
-* Min path from top-left to bottom-right corner in a grid.
+* Min path from top-left to bottom-right corner in a grid (counting version: https://leetcode.com/problems/unique-paths/).
 
 ### DP 2
 
