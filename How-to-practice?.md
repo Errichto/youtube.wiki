@@ -34,6 +34,9 @@ Focus on solving old problems from this competition. Don't worry too much about 
 
 For excelling in IOI, make sure you know everything from the syllabus.
 
+To get better in ICPC, you should obviously solve some old team contests with a team.
+Read more [here](https://lukipuki.github.io/contest-wiki/team-strategy.html).
+
 ## Read more
 * [A way to Practice Competitive Programming: From Rating 1000 to 2400+](https://codeforces.com/blog/entry/66909)
 * [The 'science' of training in competitive programming](https://codeforces.com/blog/entry/17842)
