@@ -23,7 +23,7 @@ Just solve problems. If there is some algorithm you should know, you will eventu
 
 The platform doesn't matter much but it's good to solve problems with editorials (and public codes of other people). That will allow you to learn faster.
 
-For beginners, I recommend CF educational rounds and Atcoder Beginner Contests (ABC).
+For beginners, I recommend Codeforces educational rounds and Atcoder Beginner Contests (ABC).
 You will find a lot of standard problems and thus you will learn important techniques.
 The statements are not convoluted and that's another plus.
 There are no English editorials for ABC but you can use google translate from Japanese, or you can read submissions by people from the top.
