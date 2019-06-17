@@ -9,8 +9,6 @@ Solve problems slightly above your level - those that aren't easy for you but yo
 
 Upsolve problems you didn't solve during a contest. Not all of them, just one-two more. Don't try something very hard because you likely won't solve it. There will be a time when you can solve those much harder problems.
 
-The platform doesn't matter much but it's good to solve problems with editorials (and public codes of other people). That will allow you to learn faster.
-
 ## How to practice a particular topic?
 
 Use Google to find some tutorials and read them. Solve problems on that topic. After a while, go back to solving random problems. You should now be able to recognize similar problems and apply the new algorithm/technique you learned.
@@ -20,6 +18,15 @@ For smaller algorithms/techniques, it's enough to solve a few problems to unders
 ## What should I learn next?
 
 Just solve problems. If there is some algorithm you should know, you will eventually encounter it. Then search for some tutorials and similar problems.
+
+## What platform should I use?
+
+The platform doesn't matter much but it's good to solve problems with editorials (and public codes of other people). That will allow you to learn faster.
+
+For beginners, I recommend CF educational rounds and Atcoder Beginner Contests (ABC).
+You will find a lot of standard problems and thus you will learn important techniques.
+The statements are not convoluted and that's another plus.
+There are no English editorials for ABC but you can use google translate from Japanese, or you can read submissions by people from the top.
 
 ## How to train for a particular competition (IOI, ICPC, GCJ, etc.)?
 
