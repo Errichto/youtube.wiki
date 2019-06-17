@@ -28,6 +28,7 @@
 * [Are you still at the university? Do you have a degree?](#are-you-still-at-the-university-do-you-have-a-degree)
 * [Have you participated in ICPC?](#have-you-participated-in-icpc)
 * [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
+* [What algorithms or topics do you like most?](#what-algorithms-or-topics-do-you-like-most)
 * [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
 * [Why do you stream? Why did you decide to start streaming?](#why-do-you-stream-why-did-you-decide-to-start-streaming)
 * [What languages do you speak?](#what-languages-do-you-speak)
