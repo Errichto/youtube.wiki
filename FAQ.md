@@ -40,7 +40,7 @@ It’s a mind sport (just like chess) about quickly solving programming/algorith
 It’s a sport that some people are very passionate about and devote a lot of time for.
 Best competitive programmers (or sport programmers) are often good in maths, chess and board games - just analytical thinking in general.
 
-It will never be as popular as e-sports or standards sports like football because it isn't interesting to watch.
+CP will never be as popular as e-sports or standards sports like football because it isn't interesting to watch.
 Since coding interviews are often about algorihtms, a lot of people do some CP just to pass an interview.
 
 Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming).
