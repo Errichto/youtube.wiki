@@ -35,7 +35,10 @@
 * [What are your hobbies?](#what-are-your-hobbies)
 
 ## What is competitive programming (CP)?
-It’s a mind sport about coming up with solutions to programming problems and doing it faster than others. Easy example: find the second biggest number in the given array. It’s a sport that some people devote a lot of time to, and usually best competitors are good in maths and board games too. Read more [here](https://en.wikipedia.org/wiki/Competitive_programming).
+It’s a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with a solution (an algorithm that is efficient enough for the given constraints) and then implement it your language of choice. Some examples are finding the second biggest number in an array or solving Sudoku board. There is some input specified (like an array of size at most $10^6$) and your function should return or print the answer.
+
+It’s a sport that some people devote a lot of time to, and usually
+Best competitive programmers (or sport programmers) are often good in maths, chess and board games too - just analytical thinking in general. Read more [here](https://en.wikipedia.org/wiki/Competitive_programming).
 
 ## Why two Youtube channels, Errichto and Errichto 2?
 The first channel has short well-prepared educational videos for casual programmers. The second one has streams, problem solving, and is mainly for the competitive programming community. Not everybody would enjoy a 5-hour boring stream where I write editorials.
