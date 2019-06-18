@@ -35,13 +35,14 @@
 * [What are your hobbies?](#what-are-your-hobbies)
 
 ## What is competitive programming (CP)?
-It’s a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with a solution (an algorithm that is efficient enough for the given constraints) and then implement it your language of choice. Some examples are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
+Competitive programming, also called sports programming, is a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with an efficient enough algorithm and then implement it in your language of choice. Some examples are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
 
 It’s a sport that some people are very passionate about and devote a lot of time for.
-Best competitive programmers (or sport programmers) are often good in maths, chess and board games - just analytical thinking in general.
+Best competitive programmers are often good in maths, chess and board games - just analytical thinking in general.
 
-CP will never be as popular as e-sports or standards sports like football because it isn't interesting to watch.
-Since coding interviews are often about algorihtms, a lot of people do some CP just to pass an interview.
+Big competitions are organized or sponsored by companies that try to find and hire talented programmers.
+Since coding interviews are often about algorithms, a lot of people do some CP just to pass an interview.
+This creates demand and supply for CP but it will never be as popular as e-sports or standards sports like football because it isn't interesting to watch.
 
 Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming).
 
