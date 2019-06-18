@@ -34,7 +34,13 @@
   * the number of ways (https://leetcode.com/problems/coin-change-2/)
 * Forward vs. pull-from-previous dp (TODO: what's the proper name?)
 
-### DP 3
+### Dp 3 - wines
+* A line of N wines, i-th with (the default/starting) price p[i]. You can sell leftmost or rightmost. The j-th sell gives j*p[i] money. Find the optimal order.
+* solution I - dp[L][R] is the best score of remaining interval [L, R]. We know which year it is already.
+* solution II - dp[L][R] is the best score so far, outside of interval [L, R].
+* solution III - dp[L][R] is the best score for interval [L, R] as if it was the whole sequence.
+
+### DP 3.2
 
 * A line of N wines, i-th with (the default/starting) price p[i]. You can sell leftmost or rightmost. The j-th sell gives j*p[i] money. Find the optimal order.
   * We can either define dp[L][R] as the best score so far or the best score for the remaining interval [L, R].
