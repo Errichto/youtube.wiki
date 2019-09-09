@@ -1,3 +1,4 @@
+* Check out https://www.codechef.com/ZCOPRAC because it should have interesting problems.
 * **Edit the pinned comment on Facebook/Errichto.**
 
 ### Garsia–Wachs algorithm
