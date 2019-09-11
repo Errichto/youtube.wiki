@@ -6,6 +6,7 @@
 * Hashcode
 
 ### Video ideas
+* UW templates
 * LIS
 * What is competitive programming?
 * BS follow-up, binary searching the answer
