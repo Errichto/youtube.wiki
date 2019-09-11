@@ -16,6 +16,10 @@
 * [How much time do you spend on programming? How much should I practice?](#how-much-time-do-you-spend-on-programming-how-much-should-i-practice)
 * [What is Boring Programming Stream (BPS)?](#what-is-boring-programming-stream-bps)
 * [Can you help me with a problem? How to solve this?](#can-you-help-me-with-a-problem-how-to-solve-this)
+* [Do you participate in Project Euler?](#do-you-participate-in-project-euler)
+* [Will you write a book on algorithms or CP?](#will-you-write-a-book-on-algorithms-or-cp)
+* [Will you make a course on Udemy (free or paid)?](#will-you-make-a-course-on-udemy-free-or-paid)
+* [What platforms do you recommend?](#what-platforms-do-you-recommend)
 
 ## 2) About me
 
