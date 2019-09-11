@@ -3,6 +3,8 @@ I care about several things when choosing what to do in my career:
 * money
 * how interesting it is
 
+### current todo
+
 * Check out https://www.codechef.com/ZCOPRAC because it should have interesting problems.
 * **Edit the pinned comment on Facebook/Errichto.**
 
