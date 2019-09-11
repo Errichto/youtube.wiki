@@ -7,6 +7,7 @@ I care about several things when choosing what to do in my career:
 
 ### current todo
 
+* work on chatbot, possibly switch to cloudbot that is built in streamlabs OBS
 * Check out https://www.codechef.com/ZCOPRAC because it should have interesting problems.
 * **Edit the pinned comment on Facebook/Errichto.**
 
