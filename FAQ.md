@@ -25,7 +25,7 @@
 * [Where do you live? Where are you from?](#where-do-you-live-where-are-you-from)
 * [What is your job?](#what-is-your-job)
 * [Why not Google, Facebook, etc.? Why don’t you work for big companies?](#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
-* [Have you had some coding interviews? Did you apply for a job in a company?](...)
+* [Have you had some coding interviews? Did you apply for a job in a company?](#have-you-had-some-coding-interviews-did-you-apply-for-a-job-in-a-company)
 * [Are you still at the university? Do you have a degree?](#are-you-still-at-the-university-do-you-have-a-degree)
 * [Have you participated in ICPC?](#have-you-participated-in-icpc)
 * [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
