@@ -7,7 +7,9 @@ I care about several things when choosing what to do in my career:
 
 ### current todo
 
+* abandon Twitch?
 * work on chatbot, possibly switch to cloudbot that is built in streamlabs OBS
+* if chatbot isn't enough, think about 25min-work-5min-questions.
 * Check out https://www.codechef.com/ZCOPRAC because it should have interesting problems.
 * **Edit the pinned comment on Facebook/Errichto.**
 
