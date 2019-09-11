@@ -1,4 +1,3 @@
-* Make playlists, including one for dp lectures.
 * Check out https://www.codechef.com/ZCOPRAC because it should have interesting problems.
 * **Edit the pinned comment on Facebook/Errichto.**
 
