@@ -155,3 +155,5 @@ Other than programming, I'm a quite casual person. I watch movies and tv series.
 
 
 TODO, how to practice maths for CP? (I don't know now xd)
+
+TODO, what books do you recommend (for different levels)?
