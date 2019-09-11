@@ -31,6 +31,7 @@
 * [What algorithms or topics do you like most?](#what-algorithms-or-topics-do-you-like-most)
 * [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
 * [Why do you stream? Why did you decide to start streaming?](#why-do-you-stream-why-did-you-decide-to-start-streaming)
+* [Have you contributed to any open source projects?](...)
 * [What languages do you speak?](#what-languages-do-you-speak)
 * [What are your hobbies?](#what-are-your-hobbies)
 
@@ -86,6 +87,9 @@ In particular, BPS is not meant to be a lecture. If I read or talk about some to
 ## Can you help me with a problem? How to solve this?
 Read [Asking for help FAQ](https://codeforces.com/blog/entry/64993).
 
+## Do you participate in Project Euler?
+No, I don't. They have hard math problems and I'm not that good in them. I enjoy standard algorithms more. I also don't recommend it that much unless you are experienced in math and want to improve even more.
+
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
 
@@ -98,6 +102,9 @@ I’m 24. I was 13 when I wrote my first code, and 15 when I started doing compe
 ## Where do you live? Where are you from?
 I live in Warsaw, Poland. I'm originally from Przerośl/Suwałki.
 
+## Have you had some coding interviews? Did you apply for a job in a company?
+Yes, I did and I actually have 100% acceptance so far (5 out of 5, I think), which surprises me because I didn't know some basic stuff a few years ago like unit testing or language-specific details. I did some short part-time working or an internship, and also rejected some offers. I was also offered normal full-time jobs. I didn't try in any big company so far though.
+
 ## What is your job?
 I teach programming. I’m interested in competitive programming, camps and workshops. I give lessons to high school in Warsaw. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
 
@@ -107,8 +114,8 @@ Why should I? I do something I like and I’m happy with that. Working for Googl
 ## Are you still at the university? Do you have a degree?
 No, but I tried a few fields: maths, CS and economics. Each time I hated some subjects. I eventually decided to just pursue a career without graduating. I still visit maths&informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
 
-## Have you participated in ICPC?
-Yes. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
+## Have you participated in ICPC or in IOI?
+I started doing CP quite late so in high school I wasn't good enough to get to IOI. I did participate in ICPC though. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
 
 ## How did you start with competitive programming? How old were you?
 I was good in maths and a friend told about POI (Polish olympiad) so I checked the problems out and was able to solve some in a few days (the first stage lasts for a month). I was 15. I learnt from Polish websites because I didn’t know English well. My skills greatly improved by reading Cormen’s Introduction to Algo but I don’t recommend it. It’s outdated and there are better resources. If you want a book, read [Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf).
@@ -121,6 +128,9 @@ Yes. I know all competitive programmers from Poland and many from abroad.
 
 ## Why do you stream? Why did you decide to start streaming?
 I like teaching and I think I'm quite good at explaining stuff. There isn't a lot of video content on algorithms and competitive programming, so I can fill the niche. I don't earn money from Youtube and Twitch currently, but maybe eventually it will be my source of income.
+
+## Have you contributed to any open source projects?
+No, I haven't. I'm not really that good software engineer. My coding skills (like style of code and knowledge of libraries) are not better than an average programmer. Instead, I contribute by making educational content and teaching for free.
 
 ## What languages do you speak?
 Only Polish and English. I know the Russian alphabet (Cyrillic) and some words - mainly those that are the same in Polish. These two languages are quite similar.
