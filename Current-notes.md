@@ -1,3 +1,8 @@
+I care about several things when choosing what to do in my career:
+* helping others (making an impact)
+* money
+* how interesting it is
+
 * Check out https://www.codechef.com/ZCOPRAC because it should have interesting problems.
 * **Edit the pinned comment on Facebook/Errichto.**
 
