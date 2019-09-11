@@ -25,13 +25,14 @@
 * [Where do you live? Where are you from?](#where-do-you-live-where-are-you-from)
 * [What is your job?](#what-is-your-job)
 * [Why not Google, Facebook, etc.? Why don’t you work for big companies?](#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
+* [Have you had some coding interviews? Did you apply for a job in a company?](...)
 * [Are you still at the university? Do you have a degree?](#are-you-still-at-the-university-do-you-have-a-degree)
 * [Have you participated in ICPC?](#have-you-participated-in-icpc)
 * [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
 * [What algorithms or topics do you like most?](#what-algorithms-or-topics-do-you-like-most)
 * [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
 * [Why do you stream? Why did you decide to start streaming?](#why-do-you-stream-why-did-you-decide-to-start-streaming)
-* [Have you contributed to any open source projects?](...)
+* [Have you contributed to any open source projects?](#have-you-contributed-to-any-open-source-projects)
 * [What languages do you speak?](#what-languages-do-you-speak)
 * [What are your hobbies?](#what-are-your-hobbies)
 
@@ -102,14 +103,14 @@ I’m 24. I was 13 when I wrote my first code, and 15 when I started doing compe
 ## Where do you live? Where are you from?
 I live in Warsaw, Poland. I'm originally from Przerośl/Suwałki.
 
-## Have you had some coding interviews? Did you apply for a job in a company?
-Yes, I did and I actually have 100% acceptance so far (5 out of 5, I think), which surprises me because I didn't know some basic stuff a few years ago like unit testing or language-specific details. I did some short part-time working or an internship, and also rejected some offers. I was also offered normal full-time jobs. I didn't try in any big company so far though.
-
 ## What is your job?
 I teach programming. I’m interested in competitive programming, camps and workshops. I give lessons to high school in Warsaw. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
 
 ## Why not Google, Facebook, etc.? Why don’t you work for big companies?
 Why should I? I do something I like and I’m happy with that. Working for Google is a dream for some people but not for everybody. The bigger the company, smaller is the impact you have yourself (you are a tiny cog in a huge machine). You are partially limited in what you can do - especially if you are not willing to be relocated to another country. I have friends and family in Poland, so at least for now I want to stay here. There aren't a lot of possibilities in Warsaw office of Google.
+
+## Have you had some coding interviews? Did you apply for a job in a company?
+Yes, I did and I actually have 100% acceptance so far (5 out of 5, I think), which surprises me because I didn't know some basic stuff a few years ago like unit testing or language-specific details. I did some short part-time working or an internship, and also rejected some offers. I was also offered normal full-time jobs. I didn't try in any big company so far though.
 
 ## Are you still at the university? Do you have a degree?
 No, but I tried a few fields: maths, CS and economics. Each time I hated some subjects. I eventually decided to just pursue a career without graduating. I still visit maths&informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
