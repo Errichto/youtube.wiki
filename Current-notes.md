@@ -2,6 +2,7 @@ I care about several things when choosing what to do in my career:
 * helping others (making an impact)
 * money
 * how interesting it is
+* effort required
 
 ### current todo
 
