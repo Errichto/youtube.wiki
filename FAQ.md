@@ -91,6 +91,16 @@ Read [Asking for help FAQ](https://codeforces.com/blog/entry/64993).
 ## Do you participate in Project Euler?
 No, I don't. They have hard math problems and I'm not that good in them. I enjoy standard algorithms more. I also don't recommend it that much unless you are experienced in math and want to improve even more.
 
+## Will you write a book on algorithms or CP?
+Not likely. I'm not a good writer. I enjoy thinking about the best way to explain something though, so maybe I will coauthor something eventually. And it's a huge time commitment while I have a lot of things to do currently.
+
+## Will you make a course on Udemy (free or paid)?
+I don't think that it's better than what I'm currently doing on Youtube. I could make a paid course to make some money but I can reach more people on Youtube instead and I would feel that I need to spend a loooot of time to make the best possible product if somebody pays for it. I would basically need to stop doing other things now. And Udemy takes 50% of money in case of buyers that found the course on Udemy (vs. using affiliate link), that's a lot.
+
+## What platforms do you recommend?
+Atcoder and Codeforces. For more, refer to HOW_TO_PRACTICE_LINK.
+
+
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
 
