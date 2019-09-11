@@ -4,9 +4,9 @@
 * Some easy coding interview problem.
 * Reply Code Challenge
 * Hashcode
+* my geany setup & UW templates
 
 ### Video ideas
-* UW templates
 * LIS
 * What is competitive programming?
 * BS follow-up, binary searching the answer
