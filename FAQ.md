@@ -102,7 +102,7 @@ Not likely. I'm not a good writer. I enjoy thinking about the best way to explai
 I don't think that it's better than what I'm currently doing on Youtube. I could make a paid course to make some money but I can reach more people on Youtube instead and I would feel that I need to spend a loooot of time to make the best possible product if somebody pays for it. I would basically need to stop doing other things now. And Udemy takes 50% of money in case of buyers that found the course on Udemy (vs. using affiliate link), that's a lot.
 
 ## What platforms do you recommend?
-Atcoder and Codeforces. For more, refer to HOW_TO_PRACTICE_LINK.
+Atcoder and Codeforces. For more, refer to [How to practice?](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
 
 
 ## Who are you?
