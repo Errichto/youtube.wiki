@@ -1,3 +1,5 @@
+TODO: create a default response in FB
+
 I care about several things when choosing what to do in my career:
 * helping others (making an impact)
 * money
