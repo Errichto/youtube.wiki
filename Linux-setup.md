@@ -15,8 +15,8 @@ For competitive programming, I use Ubuntu (Linux) dual booted alongside Windows.
   7.3. In Terminal tab, mark `Follow path of the current file`.  
   7.4. (optional) In Editor tab, remove `Comment toggle marker` or change it to a single space.
 8. Open any C++ file in Geany, go to `Build` > `Set Build Commands` and copy my flags.  
-  Compile (F8): `g++ -O2 -std=c++17 -Wno-unused-result -Wshadow -Wall -o "%e" "%f"`  
-  Build (F9): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -fsanitize=address -fsanitize=undefined -D_GLIBCXX_DEBUG -g`
+  Compile (F8): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -O2 -Wno-unused-result`  
+  Build (F9): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -g -fsanitize=address -fsanitize=undefined -D_GLIBCXX_DEBUG`
 9. (optional) Hide Toolbar and Sidebar by unmarking them in `View`.
 
 More info and details below.
@@ -24,3 +24,4 @@ More info and details below.
 * Guake allows you to summon a fullscreen terminal by clicking the F12 button, which is more comfortable than a new window that you can open with ctrl+alt+T.
 * You can install stuff by using Software Center or typing in terminal a command like `sudo apt-get install superprogramname`. I usually google `ubuntu how to install superprogramname from terminal` and follow the instructions.
 * `Comment toggle marker` refers to a special character added to comments created with shortcut ctrl+E. The default `~ ` means that commented lines will look like `//~ int a = 2 + 2;`. It's ok to get rid of the ~ character.
+* You can switch message/terminal windows between bottom and right in the Interface tab in Prefernces.
