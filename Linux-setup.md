@@ -15,8 +15,8 @@ For competitive programming, I use Ubuntu (Linux) dual booted alongside Windows.
   7.3. In Terminal tab, mark `Follow path of the current file`.  
   7.4. (optional) In Editor tab, remove `Comment toggle marker` or change it to a single space.
 8. Open any C++ file in Geany, go to `Build` > `Set Build Commands` and you can copy my flags:  
-  Compile: `g++ -O2 blablah`  
-  Build: `g++ -DLOCAL blahblah`
+  Compile (F8): `g++ -O2 -std=c++17 -Wno-unused-result -Wshadow -Wall -o "%e" "%f"`  
+  Build (F9): ```g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -fsanitize=address -fsanitize=undefined -D_GLIBCXX_DEBUG -g```
 
 Here's some more info.
 
