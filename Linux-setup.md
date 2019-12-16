@@ -1,4 +1,4 @@
-For competitive programming, I use Ubuntu (a popular free Linux distribution) dual booted alongside Windows. My favorite IDE is Geany and it's perfect for short codes in CP, but I don't recommend it for work and big projects. Here's setup instruction.
+For competitive programming, I use Ubuntu (a popular free Linux distribution) dual booted alongside Windows. My favorite IDE is Geany and it's perfect for short codes in CP, but I don't recommend it for work and big projects. Here's setup instructions.
 
 1. Download Ubuntu from https://ubuntu.com/download.
 2. Create a bootable USB with https://rufus.ie or any other software.
