@@ -3,12 +3,23 @@ For competitive programming, I use Ubuntu (Linux) dual booted alongside Windows.
 1. Download Ubuntu from https://ubuntu.com/download.
 2. Create a bootable USB with https://rufus.ie or any other software.
 3. Install the Ubuntu from your USB, preferably alongside the current OS (like Windows).
-4. Run updates: ``sudo apt-get update``
-4. Install Guake (optional): ``sudo apt-get install Guake``
-5. Install Geany: ``sudo apt-get install geany``
-6. Configure Geany:
-  - hide a
-  - hide b
+4. Run updates:  
+  `sudo apt-get update`
+5. (optional) Install Guake:  
+  `sudo apt-get install Guake`
+6. Install Geany:  
+  `sudo apt-get install geany`
+7. Configure Geany preferences:  
+  7.1. Open preferences with ctrl+alt+P.  
+  7.2. In Keybindings tab, change `Switch to Editor` to F1 and `Switch to VTE` to F2. Confirm overriding for both. VTE is built-in terminal.  
+  7.3. In Terminal tab, mark `Follow path of the current file`.  
+  7.4. (optional) In Editor tab, remove `Comment toggle marker` or change it to a single space.
+8. Open any C++ file in Geany, go to `Build` > `Set Build Commands` and you can copy my flags:  
+  Compile: `g++ -O2 blablah`  
+  Build: `g++ -DLOCAL blahblah`
 
-1. Ubuntu is a free Linux distribution. Download it from https://ubuntu.com/download and create a bootable USB (you can use https://rufus.ie for that). Then install the new OS, preferably alongside the previous one.
-2. Install Guake if you want to be able to summon terminal with the F12 button, which is much more comfortable than a new window. You can install stuff by using Software Center or typing `sudo apt-get install softwarename` 
+Here's some more info.
+
+* Guake allows you to summon a fullscreen terminal by clicking the F12 button, which is more comfortable than a new window that you can open with ctrl+alt+T.
+* You can install stuff by using Software Center or typing in terminal a command like `sudo apt-get install superprogramname`. I usually google `ubuntu how to install superprogramname from terminal` and follow the instructions.
+* `Comment toggle marker` refers to a special character added to comments created with shortcut ctrl+E. The default `~ ` means that commented lines will look like `//~ int a = 2 + 2;`. It's ok to get rid of the ~ character.
