@@ -8,7 +8,7 @@ For competitive programming, I use Ubuntu (a popular free Linux distribution) du
 5. Configure Geany preferences:  
   5.1. Open preferences with ctrl+alt+P.  
   5.2. In Keybindings tab, set `Switch to Editor` as F1 and `Switch to VTE` as F2 (VTE is built-in terminal). Confirm overriding for both.  
-  5.3. In Terminal tab, mark `Follow path of the current file`. Terminal will now automatically change a path after you open a new file. 
+  5.3. In Terminal tab, mark `Follow path of the current file`. Terminal will now automatically change a path after you open a new file.  
   5.4. (optional) In Editor tab, change `Comment toggle marker` to an empty string or a single space.
 6. Open any C++ file in Geany, go to `Build` > `Set Build Commands` and copy my flags.  
   Compile (F8): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -O2 -Wno-unused-result`  
