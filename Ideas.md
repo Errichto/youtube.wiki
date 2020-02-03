@@ -1,9 +1,3 @@
-* amazon affiliate links in FAQ
-* different streams for different platforms/stuff
-  * BPS Monday
-  * Atcoder easy Thursday
-  * Atcoder hard next Monday
-
 ## The current state of the channel
 * Short Youtube videos on problems from contests and from coding interviews.
 * Lectures.
@@ -28,6 +22,7 @@
 
 ### not urgent todo
 
+* amazon affiliate links in FAQ
 * do very easy topics?
 * abandon responding on FB?
 * abandon Twitch?
