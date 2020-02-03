@@ -12,6 +12,7 @@
 * Shout-out to smaller coding channels "Algo/coding channels worth watching"
   * William Lin
   * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw
+* **Edit the pinned comment on Facebook/Errichto.**
 * Make more lectures.
 * Schedule regular streams: Mon 12-16, Tue 9-16, Fri 12-18.
 * Use https://ddownr.com/ to download videos (to move them between channels).
@@ -21,29 +22,23 @@
 * Make important bookmarks (chat, twitch, youtube, discord, etc.).
 * Finish CP's Handbook.
 * Answer some questions on Quora and StackOverflow to advertise the channel.
-
-### not urgent todo
-
 * amazon affiliate links in FAQ
 * do very easy topics?
 * abandon responding on FB?
 * abandon Twitch?
 * work on chatbot, possibly switch to cloudbot that is built in streamlabs OBS
 * if chatbot isn't enough, think about 25min-work-5min-questions.
-* **Edit the pinned comment on Facebook/Errichto.**
 * create a default response in FB
+* Modify old thumbnails?
+* A new account in Polygon?
+* Find a mod?
+* Check out new Windows terminal.
 
 ## Boring streams
 * Answer CF comments.
 * Find good problems for Youtube videos.
 * Reading various tutorials/materials and see what is nicely explained.
 * Read/prepare materials on coding interviews.
-
-## Consider
-* Modify old thumbnails?
-* A new account in Polygon?
-* Find a mod?
-* Check out new Windows terminal.
 
 ### Facebook and Twitter
 * Coming contests, interesting articles
