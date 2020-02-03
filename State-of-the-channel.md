@@ -1,3 +1,8 @@
+## The current state of the channel
+* Short Youtube videos on problems from contests and from coding interviews.
+* Lectures.
+* Problem-solving and boring streams.
+
 ### I care about several things when choosing what to do in my career:
 * helping others (making an impact)
 * money
