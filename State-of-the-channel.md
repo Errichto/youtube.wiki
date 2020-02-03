@@ -1,4 +1,4 @@
-## The current state of the channel
+### The current state of the channel
 * Short Youtube videos on problems from contests and from coding interviews.
 * Lectures.
 * Problem-solving and boring streams.
@@ -13,7 +13,7 @@
 ### GitHub wiki
 * Use [this](https://pandao.github.io/editor.md/) online editor (or [something else](https://www.google.com/search?q=online+github+readme+editor)).
 
-## Boring streams
+### Boring streams
 * Answer CF comments.
 * Find good problems for Youtube videos.
 * Reading various tutorials/materials and see what is nicely explained.
