@@ -1,3 +1,8 @@
+* different streams for different platforms/stuff
+  * BPS Monday
+  * Atcoder easy Thursday
+  * Atcoder hard next Monday
+
 ## The current state of the channel
 * Short Youtube videos on problems from contests and from coding interviews.
 * Lectures.
