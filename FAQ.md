@@ -2,8 +2,6 @@
 
 ***
 
-## Markdown plus h2 with a custom ID ##         {#id-goes-here}
-
 asdfasdf
 
 
@@ -183,3 +181,5 @@ TODO, how to practice maths for CP? (I don't know now xd)
 TODO, what books do you recommend (for different levels)?
 
 TODO, what's your WPM / typing speed?
+
+## Markdown plus h2 with a custom ID ##         {#id-goes-here}
