@@ -49,22 +49,19 @@ Video ideas
 
 ### The next few videos
 * How I cheated in Google Kickstart?
-* Dynamic programming lecture - how to approach a problem?
 * Some easy coding interview problem.
-* Reply Code Challenge
-* Hashcode
-* my geany setup & UW templates
+* time complexity
+* What is competitive programming?
 
 ### Video ideas
 * LIS
-* What is competitive programming?
 * BS follow-up, binary searching the answer
   * Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
   * Finding median in O(1) space.
 * My journey in CP
 * Iterative segment trees
 * Debugging
-* How to make FFT fast
+* How to make FFT fast - CF article
 * Segment tree beats (lecture)
 * Aliens from IOI 2016 (lecture?)
 * Randomized algorithms (lecture)
