@@ -24,7 +24,19 @@ Yeah
 interesting
 </details>
 
+<details>
+  <summary>Example small question?</summary>
+Yeah
 
+interesting
+</details>
+
+<details>
+  <summary>Example small question 2?</summary>
+Yeah
+
+interesting
+</details>
 
 
 
