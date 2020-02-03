@@ -24,15 +24,15 @@ Yeah
 interesting
 </details>
 
-<details>
-  <summary><small>Example small question?</small></summary>
-Yeah
+**<details>**
+  **<summary><small>Example small question?</small></summary>**
+**Yeah**
 
-interesting
-</details>
+**interesting**
+**</details>**
 
 <details>
-  <summary>Example small question 2?</summary>
+  **<summary>Example small question 2?</summary>**
 Yeah
 
 interesting
