@@ -5,6 +5,10 @@
 
 ## Plans
 * Around 3 bitwise operations lectures.
+* How I cheated in Google Kickstart?
+* Some easy coding interview problem.
+* time complexity
+* What is competitive programming?
 * Shout-out to smaller coding channels "Algo/coding channels worth watching"
   * William Lin
   * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw
@@ -48,12 +52,6 @@
 ----------------------------------------
 
 Video ideas
-
-### The next few videos
-* How I cheated in Google Kickstart?
-* Some easy coding interview problem.
-* time complexity
-* What is competitive programming?
 
 ### Video ideas
 * Persistent data structures - CF article?
