@@ -26,6 +26,16 @@
 * Finish CP's Handbook.
 * Answer some questions on Quora and StackOverflow to advertise the channel.
 
+### not urgent todo
+
+* do very easy topics?
+* abandon responding on FB?
+* abandon Twitch?
+* work on chatbot, possibly switch to cloudbot that is built in streamlabs OBS
+* if chatbot isn't enough, think about 25min-work-5min-questions.
+* **Edit the pinned comment on Facebook/Errichto.**
+* create a default response in FB
+
 ## Boring streams
 * Answer CF comments.
 * Find good problems for Youtube videos.
@@ -138,3 +148,8 @@ I need to remember this to improve my videos and streams.
 * how interesting it is
 * how cool/fun it is
 * effort required
+
+### Garsia–Wachs algorithm
+* https://atcoder.jp/contests/dp/tasks/dp_n
+* https://atcoder.jp/contests/dp/submissions/3948843
+* https://www.lydsy.com/JudgeOnline/problem.php?id=3229
