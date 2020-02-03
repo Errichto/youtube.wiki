@@ -27,7 +27,7 @@ For beginners, I recommend Codeforces educational rounds and Atcoder Beginner Co
 You will encounter a lot of standard problems and thus you will learn important techniques.
 The statements are not convoluted and that's another plus.
 There are no English editorials for ABC but you can use google translate from Japanese, or you can read submissions by people from the top.
-Nowadays, ABC has English editorials after a few days, sometimes posted here by Geothermal https://codeforces.com/blog/Geothermal.
+Nowadays, ABC has English editorials after a few days, sometimes posted by Geothermal on CF, https://codeforces.com/blog/Geothermal.
 
 ## How to train for a particular competition (IOI, ICPC, GCJ, etc.)?
 
