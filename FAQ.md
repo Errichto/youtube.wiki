@@ -5,7 +5,7 @@
 
 <details>
   <summary>What is competitive programming (CP)?</summary>
-  Competitive programming, also called sports programming, is a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with an efficient enough algorithm and then implement it in your language of choice. Some e**xample**s are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
+  Competitive programming, also called sports programming, is a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with an efficient enough algorithm and then implement it in your language of choice. Some examples are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
 
 It’s a sport that some people are very passionate about and devote a lot of time for.
 Best competitive programmers are often good in maths, chess and board games - just analytical thinking in general.
