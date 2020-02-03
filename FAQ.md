@@ -188,6 +188,7 @@ Only Polish and English. I know the Russian alphabet (Cyrillic) and some words -
 
 ## What are your hobbies?
 Other than programming, I'm a quite casual person. I watch movies and tv series. I used to play chess, poker and volleyball. I like board games, e.g. Splendor and 7 Wonders. I have a PS4 for its amazing exclusives like Uncharted and The Last of Us. I read a book from time to time. The Witcher saga rules, and so does the Witcher 3 game.
+The last game I played (as of February 2020) is Frostpunk.
 
 ## What's your WPM / typing speed?
 Around 80 WPM on average, and up to 110 WPM for very simple English words.
