@@ -125,7 +125,6 @@ Competitive Programmer's Handbook is great for beginners and it's a free PDF onl
 Generally, books aren't important and nowadays it's ok to just solve problems online, as long as they have editorials. When you can't solve a problem, read the editorial and you've just learned something new.
 
 ## How to practice math for CP? Is math important?
-
 Benq (IOI winner) answered this in detail: https://github.com/bqi343/USACO/blob/master/Resources/Competition%20Math.md
 
 My answer would be this:
@@ -133,6 +132,8 @@ I have a strong math background from school, and it helps a lot in CP.
 I don't know which books or other resources are best if you want to catch up.
 Well, you can always get a book on combinatorics and go through it.
 
+## How to handle sadness disappointment after failure in a contest?
+Feeling sad after a failure is natural and it gets better with time. If you care so much about contests and your performance, use that to motivate you to practice more. And remember that losing some CF rating makes it only easier to gain rating in the next contest.
 
 
 
