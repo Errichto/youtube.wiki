@@ -42,9 +42,8 @@
 * Check out new Windows terminal.
 
 ### Facebook and Twitter
-* Short/easy problems
-* Mentioning coming contests
-* One-minute solutions
+* Coming contests, interesting articles
+* One-minute videos, then compilation on Youtube
 
 ----------------------------------------
 
