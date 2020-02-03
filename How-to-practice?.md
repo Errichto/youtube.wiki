@@ -38,6 +38,7 @@ To get better in ICPC, you should obviously solve some old team contests with a 
 Read more [here](https://lukipuki.github.io/contest-wiki/team-strategy.html).
 
 ## Read more
+* [Detailed instructions from two-times IOI winner, Benq](https://github.com/bqi343/USACO)
 * [A way to Practice Competitive Programming: From Rating 1000 to 2400+](https://codeforces.com/blog/entry/66909)
 * [The 'science' of training in competitive programming](https://codeforces.com/blog/entry/17842)
 * [Topcoder tutorials](https://www.topcoder.com/community/competitive-programming/tutorials/) - a few first articles are about approaching a problem, like "How To Dissect a Topcoder Problem Statement".
