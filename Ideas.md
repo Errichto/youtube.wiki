@@ -79,9 +79,6 @@ Video ideas
   * Create a lecture on matrix exponentiation?
 * https://www.spoj.com/submit/ONEZERO/ - solved in BPS, surprisingly dp or BFS
   * Similar problem: https://codeforces.com/contest/1070/problem/A
-* http://www.boi2007.de/tasks/book.pdf - Sorting, maybe TODO in the future
-* Given in FB, solved in BPS #1: Given a sequence of numbers, change the minimum possible number of elements, in order to get a sequence where no two adjacent numbers are equal. New values must be positive integers. Find the lexicographically smallest answer. For {5, 5, 5, 3, 3}, you should get {5, 1, 5, 1, 3}.
-* <s>https://codeforces.com/problemset/problem/1098/B - think about it</s> (I don't like it)
 * https://cses.fi/problemset/ - check out
 
 ### Youtube
