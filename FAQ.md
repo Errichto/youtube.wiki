@@ -152,7 +152,9 @@ I was born 1995. I was 13 when I wrote my first code, and 15 when I started doin
 I live in Warsaw, Poland.
 
 ## What is your job?
-I teach programming. I’m interested in competitive programming, camps and workshops. I give lessons to high school in Warsaw. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
+I teach programming. I organize competitions and workshops and I'm interested in algo/programming education in general.
+I give private coaching but I'm not accepting new students (so don't ask me about it).
+I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
 
 ## Why not Google, Facebook, etc.? Why don’t you work for big companies?
 Why should I? I do something I like and I’m happy with that. Working for Google is a dream for some people but not for everybody. The bigger the company, smaller is the impact you have yourself (you are a tiny cog in a huge machine). You are partially limited in what you can do - especially if you are not willing to be relocated to another country. I have friends and family in Poland, so at least for now I want to stay here. There aren't a lot of possibilities in Warsaw office of Google.
