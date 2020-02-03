@@ -9,7 +9,7 @@
 * [Computer configuration (OS, IDE, keyboard, etc.)](#computer-configuration-os-ide-keyboard-etc)
 * [How to practice topic X? How to be good at competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-at-competitive-programming-how-to-train)
 * [What is your IDE setup / Geany setup?](#what-is-your-ide-setup--geany-setup)
-* [How can I support the stream?](#how-can-i-support-you--the-channel--the-stream-do-you-accept-donations)
+* [How can I support you / the channel / the stream? Do you accept donations?](#how-can-i-support-you--the-channel--the-stream-do-you-accept-donations)
 * [Social platforms? How can I contact you?](#social-platforms-how-can-i-contact-you)
 * [What is your Git / Github repository?](#what-is-your-git--github-repository)
 * [Why don't you record contest screencasts like Petr?](#why-dont-you-record-contest-screencasts-like-petr)
