@@ -12,13 +12,3 @@
 * https://atcoder.jp/contests/dp/tasks/dp_n
 * https://atcoder.jp/contests/dp/submissions/3948843
 * https://www.lydsy.com/JudgeOnline/problem.php?id=3229
-
-### How do I see my channel in a year?
-
-### I care about several things when choosing what to do in my career:
-
-* helping others (making an impact)
-* money
-* how interesting it is
-* how cool/fun it is
-* effort required
