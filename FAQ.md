@@ -2,6 +2,26 @@
 
 ***
 
+## Markdown plus h2 with a custom ID ##         {#id-goes-here}
+
+asdfasdf
+
+
+sdaf
+asd
+f
+asdf
+asdf
+sad
+f
+sdsd
+f
+
+dsafsdf
+
+
+[Link back to H2](#id-goes-here)
+
 ## 1) Programming, YT channel
 
 * [What is competitive programming (CP)?](#what-is-competitive-programming-cp)
