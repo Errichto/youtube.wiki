@@ -106,7 +106,7 @@ No, I don't. They have hard math problems and I'm not that good in them. I enjoy
 Not likely. I'm not a good writer. I enjoy thinking about the best way to explain something though, so maybe I will coauthor something eventually. And it's a huge time commitment while I have a lot of things to do currently.
 
 ## Will you make a course on Udemy (free or paid)?
-I don't think that it's better than what I'm currently doing on Youtube. I could make a paid course to make some money but I can reach more people on Youtube instead and I would feel that I need to spend a loooot of time to make the best possible product if somebody pays for it. I would basically need to stop doing other things now. And Udemy takes 50% of money in case of buyers that found the course on Udemy (vs. using affiliate link), that's a lot.
+I don't think that it's better than what I'm currently doing on Youtube. I could make a paid course to make some money but I can reach more people on Youtube instead and I would feel that I need to spend a loooot of time to make the best possible product if somebody pays for it. I would basically need to stop doing other things now. And Udemy takes a big cut of the money.
 
 ## What platforms do you recommend?
 Atcoder and Codeforces. For more info, refer to [How to practice?](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
