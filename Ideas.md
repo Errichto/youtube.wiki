@@ -131,3 +131,11 @@ I need to remember this to improve my videos and streams.
 
 ### GitHub wiki
 * Use [this](https://pandao.github.io/editor.md/) online editor (or [something else](https://www.google.com/search?q=online+github+readme+editor)).
+
+### I care about several things when choosing what to do in my career:
+
+* helping others (making an impact)
+* money
+* how interesting it is
+* how cool/fun it is
+* effort required
