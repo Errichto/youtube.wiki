@@ -2,13 +2,9 @@
 
 ***
 
-<h2 id="my-header">My header</h2>
-
-
-
 ## 1) Programming, YT channel
 
-* [What is competitive programming (CP)?](#what-is-competitive-programming-cp)
+* [What is competitive programming (CP)?](#what-is-cp)
 * [Why two Youtube channels, Errichto and Errichto 2?](#why-two-youtube-channels-errichto-and-errichto-2)
 * [Computer configuration (OS, IDE, keyboard, etc.)](#computer-configuration-os-ide-keyboard-etc)
 * [How to practice topic X? How to be good at competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-at-competitive-programming-how-to-train)
@@ -44,7 +40,7 @@
 * [What languages do you speak?](#what-languages-do-you-speak)
 * [What are your hobbies?](#what-are-your-hobbies)
 
-## What is competitive programming (CP)?
+<h2 id="what-is-cp">What is competitive programming (CP)?</h2>
 Competitive programming, also called sports programming, is a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with an efficient enough algorithm and then implement it in your language of choice. Some examples are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
 
 It’s a sport that some people are very passionate about and devote a lot of time for.
