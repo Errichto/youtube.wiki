@@ -1,1 +1,1 @@
-currently empty :)
+todo: make sure that you sent all the feedback to plik, and then remove the page about CPH
