@@ -4,7 +4,7 @@
 
 
 <details>
-  <summary>**What is competitive programming (CP)?**</summary>
+  <summary>What is competitive programming (CP)?</summary>
   Competitive programming, also called sports programming, is a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with an efficient enough algorithm and then implement it in your language of choice. Some examples are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
 
 It’s a sport that some people are very passionate about and devote a lot of time for.
@@ -18,30 +18,13 @@ Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming)
 </details>
 
 <details>
-  <summary>Example *question* ?</summary>
-Yeah
-
-interesting
-</details>
-
-**<details>**
-  **<summary><small>Example small question?</small></summary>**
-**Yeah**
-
-**interesting**
-**</details>**
-
-<details>
-  **<summary>Example small question 2?</summary>**
+  <summary>Example question?</summary>
 Yeah
 
 interesting
 </details>
 
 
-
-
-### My Great Heading {#custom-id}
 
 ## 1) Programming, YT channel
 
@@ -204,7 +187,3 @@ TODO, how to practice maths for CP? (I don't know now xd)
 TODO, what books do you recommend (for different levels)?
 
 TODO, what's your WPM / typing speed?
-
-
-
-So you can link to it simply by [My link](#custom-id)
