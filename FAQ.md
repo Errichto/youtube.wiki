@@ -20,6 +20,7 @@
 * [Will you write a book on algorithms or CP?](#will-you-write-a-book-on-algorithms-or-cp)
 * [Will you make a course on Udemy (free or paid)?](#will-you-make-a-course-on-udemy-free-or-paid)
 * [What platforms do you recommend?](#what-platforms-do-you-recommend)
+* [What to do when my rating doesn't grow? How to measure my progress?](#what-to-do-when-my-rating-doesnt-grow-how-to-measure-my-progress)
 
 ## 2) About me
 
@@ -116,6 +117,13 @@ If you learn new things and you would solve a problem that you couldn't a month 
 Rating is a bit random and it's ok to focus on solving problems.
 Make your goal to be some number of not-easy problems solved in a month, and focus on achieving that.
 
+## What books do you recommend? Is Introduction to Algorithms good?
+Competitive Programmer's Handbook is great for beginners and it's a free PDF online, https://cses.fi/book/book.pdf.
+Generally, books aren't important and nowadays it's ok to just solve problems online, as long as they have editorials. When you can't solve a problem, read the editorial and you've just learned something new.
+
+
+
+
 
 
 
@@ -172,5 +180,3 @@ Around 80 WPM on average, and up to 110 WPM for very simple English words.
 There are free tools online if you want to practice fast typing.
 
 TODO, how to practice maths for CP? (I don't know now xd)
-
-TODO, what books do you recommend (for different levels)?
