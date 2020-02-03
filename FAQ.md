@@ -2,6 +2,8 @@
 
 ***
 
+### My Great Heading {#custom-id}
+
 ## 1) Programming, YT channel
 
 * [What is competitive programming (CP)?](#what-is-cp)
@@ -166,4 +168,4 @@ TODO, what's your WPM / typing speed?
 
 
 
-So you can link to it simply by [My link](#my-header)
+So you can link to it simply by [My link](#custom-id)
