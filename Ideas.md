@@ -1,9 +1,4 @@
-## The current state of the channel
-* Short Youtube videos on problems from contests and from coding interviews.
-* Lectures.
-* Problem-solving and boring streams.
-
-## Plans
+### Video ideas
 * Around 3 bitwise operations lectures.
 * How I cheated in Google Kickstart?
 * Some easy coding interview problem.
@@ -12,6 +7,28 @@
 * Shout-out to smaller coding channels "Algo/coding channels worth watching"
   * William Lin
   * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw
+* Persistent data structures - CF article?
+* LIS
+* BS follow-up, binary searching the answer
+  * Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
+  * Finding median in O(1) space.
+* My journey in CP
+* Iterative segment trees
+* Debugging
+* How to make FFT fast - CF article
+* Segment tree beats (lecture)
+* Aliens from IOI 2016 (lecture?)
+* 5 simplest/main mistakes in competitive programming
+* Convex hull of lines
+* CHT
+* Sqrt decomposition on trees
+* Mo’s algorithm on tree
+* Kickstart problems
+* permutations and combinations
+* centroid decomposition
+* Talk about a shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
+
+### Plans
 * **Edit the pinned comment on Facebook/Errichto.**
 * Make more lectures.
 * Schedule regular streams: Mon 12-16, Tue 9-16, Fri 12-18.
@@ -34,31 +51,6 @@
 * Find a mod?
 * Check out new Windows terminal.
 
-----------------------------------------
-
-Video ideas
-
-### Video ideas
-* Persistent data structures - CF article?
-* LIS
-* BS follow-up, binary searching the answer
-  * Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
-  * Finding median in O(1) space.
-* My journey in CP
-* Iterative segment trees
-* Debugging
-* How to make FFT fast - CF article
-* Segment tree beats (lecture)
-* Aliens from IOI 2016 (lecture?)
-* 5 simplest/main mistakes in competitive programming
-* Convex hull of lines
-* CHT
-* Sqrt decomposition on trees
-* Mo’s algorithm on tree
-* Kickstart problems
-* permutations and combinations
-* centroid decomposition
-
 ### Consider problems
 * https://codeforces.com/problemset/problem/1105/C - easy standard dp
   * Create a lecture on matrix exponentiation?
@@ -77,9 +69,6 @@ Video ideas
   * Youtube video on in-place merge sort
 * https://leetcode.com/problems/arithmetic-slices/ - mention “two pointers” but solve by changing to the array of differences
 * https://codeforces.com/contest/1088/problem/B
-
-### Shitty problem
-* https://leetcode.com/problems/magical-string/ - so hard to understand the statement
 
 ### Garsia–Wachs algorithm
 * https://atcoder.jp/contests/dp/tasks/dp_n
