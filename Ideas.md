@@ -12,7 +12,6 @@
 * AI and marathon contests.
 
 ## Plans
-* work on github FAQ
 * Around 3 bitwise operations lectures.
 * Shout-out to smaller coding channels "Algo/coding channels worth watching"
   * William Lin
