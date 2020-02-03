@@ -159,6 +159,10 @@ I make videos and streams for Youtube and Twitch. Maybe it will be a source of i
 ## Why not Google, Facebook, etc.? Why don’t you work for big companies?
 Why should I? I do something I like and I’m happy with that. Working for Google is a dream for some people but not for everybody. The bigger the company, smaller is the impact you have yourself (you are a tiny cog in a huge machine). You are partially limited in what you can do - especially if you are not willing to relocate to another country. I have friends and family in Poland, so at least for now I want to stay here. There aren't a lot of possibilities in Warsaw office of Google.
 
+## Have you ever thought of starting a business or a startup?
+Yes, it's something very exciting to me.
+My strength is algorithms knowledge so it will likely be something related to programming camps or online courses.
+
 ## Have you had some coding interviews? Did you apply for a job in a company?
 Yes, I did and I actually have 100% acceptance so far (5 out of 5, I think), which surprises me because I didn't know some basic stuff a few years ago like unit testing or language-specific details. I did some short part-time working or an internship, and also rejected some offers. I was also offered normal full-time jobs. I didn't try any big company so far though.
 
