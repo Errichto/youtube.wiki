@@ -1,3 +1,4 @@
+* Add problems to bitwise operations blogs on CF.
 * different streams for different platforms/stuff
   * BPS Monday
   * Atcoder easy Thursday
