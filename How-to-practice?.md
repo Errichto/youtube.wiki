@@ -3,11 +3,11 @@ Just practice. Solve problems, solve problems and solve some more problems. By d
 
 ## How to practice?
 
-Everything below is written with competitive programming in mind, but practicing for coding interviews is similar. Your goal should be to get better in algorithms and data structures.
+Everything below is written with competitive programming in mind, but practicing for coding interviews is similar. Your goal should be to get better at algorithms and data structures.
 
 Solve problems slightly above your level - those that aren't easy for you but you can usually solve them. If you are **stuck** for 20-30 minutes (an hour in case of harder problems), read an editorial and make sure you understand it. Implement a solution and if you struggled then go read other people's codes - see how they did it easier. Note the word "stuck" in bold. If you aren't out of ideas then you aren't stuck. You can give up only if you didn't do any progress for some time.
 
-Upsolve problems you didn't solve during a contest. Not all of them, just one-two more. Don't try something very hard because you likely won't solve it. There will be a time when you can solve those much harder problems.
+Upsolve problems you didn't solve during a contest. Not all of them, just one-two more. Don't try something very hard because you likely won't solve it. You will eventually learn enough to tackle those hard problems.
 
 ## How to practice a particular topic?
 
@@ -21,7 +21,7 @@ Just solve problems. If there is some algorithm you should know, you will eventu
 
 ## What platform should I use?
 
-The platform doesn't matter much but it's good to solve problems with editorials (and public codes of other people). That will allow you to learn faster.
+The platform doesn't matter much but it's good to solve problems with editorials (and public codes of other people). That will make you learn faster.
 
 For beginners, I recommend Codeforces educational rounds and Atcoder Beginner Contests (ABC).
 You will encounter a lot of standard problems and thus you will learn important techniques.
@@ -30,7 +30,7 @@ There are no English editorials for ABC but you can use google translate from Ja
 
 ## How to train for a particular competition (IOI, ICPC, GCJ, etc.)?
 
-Focus on solving old problems from this competition. Don't worry too much about it though. It's still just about being good in algorithms. You don't waste time by solving problems from random platforms.
+Focus on solving old problems from this competition. Don't worry too much about it though. It's still just about being good at algorithms. Solving problems from other contests isn't a waste of time.
 
 For excelling in IOI, make sure you know everything from the syllabus.
 
