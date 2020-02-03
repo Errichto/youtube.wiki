@@ -7,7 +7,7 @@
 * [What is competitive programming (CP)?](#what-is-competitive-programming-cp)
 * [Why two Youtube channels, Errichto and Errichto 2?](#why-two-youtube-channels-errichto-and-errichto-2)
 * [Computer configuration (OS, IDE, keyboard, etc.)](#computer-configuration-os-ide-keyboard-etc)
-* [How to practice topic X? How to be good in competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-in-competitive-programming-how-to-train)
+* [How to practice topic X? How to be good at competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-at-competitive-programming-how-to-train)
 * [What is your IDE setup / Geany setup?](#what-is-your-ide-setup--geany-setup)
 * [How can I support the stream?](#how-can-i-support-the-stream)
 * [Social platforms? How can I contact you?](#social-platforms-how-can-i-contact-you)
@@ -56,13 +56,13 @@ Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming)
 The first channel has short well-prepared educational videos for casual programmers. The second one has streams, problem solving, and is mainly for the competitive programming community. Not everybody would enjoy a 5-hour boring stream where I write editorials.
 
 ## Computer configuration (OS, IDE, keyboard, etc.)
-I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, Logitech UltraX Premium (old but amazing keyboard), M330 Silent Plus wireless mouse, and two "iiyama ProLite XUB2492HSU-B1" monitors on a combined movable stand.
+I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, Logitech UltraX Premium (old but amazing keyboard), M330 Silent Plus wireless mouse, and two [iiyama ProLite XUB2492HSU-B1](https://www.amazon.com/1920x1080-XUB2492HSU-B1-IPS-panel-Speakers-DisplayPort/dp/B01M0LVI5D) monitors on a combined movable stand.
 
-## How to practice topic X? How to be good in competitive programming? How to train?
+## How to practice topic X? How to be good at competitive programming? How to train?
 See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
 
 ## What is your IDE setup / Geany setup?
-TODO later, when I’m on Linux.
+See "Linux setup" page, [link](https://github.com/Errichto/youtube/wiki/Linux-setup).
 
 ## How can I support the stream?
 Tell your friends (other programmers) about it. Also, please do give me suggestions about videos, streams, or generally how I should do something better. I read all the comments under my Youtube videos (or you can write to me on Facebook or Discord).
