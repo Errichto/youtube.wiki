@@ -24,7 +24,7 @@
 * [What books do you recommend? Is Introduction to Algorithms good?](#what-books-do-you-recommend-is-introduction-to-algorithms-good)
 * [How to practice math for CP? Is math important?](#how-to-practice-math-for-cp-is-math-important)
 
-## 2) About me
+## 2) Personal
 
 * [Who are you?](#who-are-you)
 * [What language do you prefer?](#what-language-do-you-prefer)
