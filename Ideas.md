@@ -27,6 +27,7 @@
 * Read/prepare materials on coding interviews.
 
 ## Consider
+* Modify old thumbnails?
 * A new account in Polygon?
 * Find a mod?
 * Check out new Windows terminal.
