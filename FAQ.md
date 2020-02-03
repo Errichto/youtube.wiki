@@ -140,16 +140,16 @@ Well, you can always get a book on combinatorics and go through it.
 
 
 ## Who are you?
-I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
+My name is Kamil Dębowski (or Errichto) and I'm quite good at competitive programming. I'm a finalist of multiple big programming competitions like ICPC, Facebook Hacker Cup and Google Code Jam (even got 2nd place in 2018). I also organize competitions, which means inventing and preparing problems.
 
 ## What language do you prefer?
 C++. It is very efficient and thus most popular in competitive programming. I also know some Java and Python.
 
 ## How old are you? What’s your age? When did you start coding?
-I’m 24. I was 13 when I wrote my first code, and 15 when I started doing competitive programming.
+I was born 1995. I was 13 when I wrote my first code, and 15 when I started doing competitive programming.
 
 ## Where do you live? Where are you from?
-I live in Warsaw, Poland. I'm originally from Przerośl/Suwałki.
+I live in Warsaw, Poland.
 
 ## What is your job?
 I teach programming. I’m interested in competitive programming, camps and workshops. I give lessons to high school in Warsaw. I make videos and streams for Youtube and Twitch. Maybe it will be a source of income for me one day.
