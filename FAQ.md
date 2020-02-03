@@ -160,9 +160,10 @@ Only Polish and English. I know the Russian alphabet (Cyrillic) and some words -
 ## What are your hobbies?
 Other than programming, I'm a quite casual person. I watch movies and tv series. I used to play chess, poker and volleyball. I like board games, e.g. Splendor and 7 Wonders. I have a PS4 for its amazing exclusives like Uncharted and The Last of Us. I read a book from time to time. The Witcher saga rules, and so does the Witcher 3 game.
 
+## What's your WPM / typing speed?
+Around 80 WPM, and up to 110 for very simple English words.
+There are free tools online if you want to practice fast typing.
 
 TODO, how to practice maths for CP? (I don't know now xd)
 
 TODO, what books do you recommend (for different levels)?
-
-TODO, what's your WPM / typing speed?
