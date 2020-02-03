@@ -2,30 +2,6 @@
 
 ***
 
-
-<details>
-  <summary>What is competitive programming (CP)?</summary>
-  Competitive programming, also called sports programming, is a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with an efficient enough algorithm and then implement it in your language of choice. Some examples are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
-
-It’s a sport that some people are very passionate about and devote a lot of time for.
-Best competitive programmers are often good in maths, chess and board games - just analytical thinking in general.
-
-Big competitions are organized or sponsored by companies that try to find and hire talented programmers.
-Since coding interviews are often about algorithms, a lot of people do some CP just to pass an interview.
-This creates demand and supply for CP but it will never be as popular as e-sports or standards sports like football because it isn't interesting to watch.
-
-Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming).
-</details>
-
-<details>
-  <summary>Example question?</summary>
-Yeah
-
-interesting
-</details>
-
-
-
 ## 1) Programming, YT channel
 
 * [What is competitive programming (CP)?](#what-is-cp)
@@ -64,7 +40,10 @@ interesting
 * [What languages do you speak?](#what-languages-do-you-speak)
 * [What are your hobbies?](#what-are-your-hobbies)
 
-<h2 id="what-is-cp">What is competitive programming (CP)?</h2>
+
+
+
+** What is competitive programming (CP)?
 Competitive programming, also called sports programming, is a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with an efficient enough algorithm and then implement it in your language of choice. Some examples are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
 
 It’s a sport that some people are very passionate about and devote a lot of time for.
