@@ -23,6 +23,7 @@
 * [What to do when my rating doesn't grow? How to measure my progress?](#what-to-do-when-my-rating-doesnt-grow-how-to-measure-my-progress)
 * [What books do you recommend? Is Introduction to Algorithms good?](#what-books-do-you-recommend-is-introduction-to-algorithms-good)
 * [How to practice math for CP? Is math important?](#how-to-practice-math-for-cp-is-math-important)
+* [How to handle sadness after failure in a contest?](#how-to-handle-sadness-after-failure-in-a-contest)
 
 ## 2) Personal
 
