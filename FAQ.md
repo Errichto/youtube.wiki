@@ -33,7 +33,7 @@
 * [What is your job?](#what-is-your-job)
 * [Why not Google, Facebook, etc.? Why don’t you work for big companies?](#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
 * [Have you had some coding interviews? Did you apply for a job in a company?](#have-you-had-some-coding-interviews-did-you-apply-for-a-job-in-a-company)
-* [Are you still at the university? Do you have a degree?](#are-you-still-at-the-university-do-you-have-a-degree)
+* [Are you still in the university? Do you have a degree?](#are-you-still-in-the-university-do-you-have-a-degree)
 * [Have you participated in ICPC?](#have-you-participated-in-icpc)
 * [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
 * [What algorithms or topics do you like most?](#what-algorithms-or-topics-do-you-like-most)
@@ -162,8 +162,8 @@ Why should I? I do something I like and I’m happy with that. Working for Googl
 ## Have you had some coding interviews? Did you apply for a job in a company?
 Yes, I did and I actually have 100% acceptance so far (5 out of 5, I think), which surprises me because I didn't know some basic stuff a few years ago like unit testing or language-specific details. I did some short part-time working or an internship, and also rejected some offers. I was also offered normal full-time jobs. I didn't try any big company so far though.
 
-## Are you still at the university? Do you have a degree?
-No, but I tried a few fields: maths, CS and economics. Each time I hated some subjects. I eventually decided to just pursue a career without graduating. I still visit maths&informatics faculty of the University of Warsaw to attend some extra lectures or ICPC training/contests.
+## Are you still in the university? Do you have a degree?
+No, but I tried a few fields: maths, CS and economics. Each time I hated some subjects. I eventually decided to just pursue a career without graduating. ~~I still visit maths&informatics faculty of the University of Warsaw to attend some extra lectures or ICPC trainings/contests.~~ I still hang out most with people from maths&informatics faculty of the University of Warsaw.
 
 ## Have you participated in ICPC or in IOI?
 I started doing CP quite late so in high school I wasn't good enough to get to IOI. I did participate in ICPC though. I got a bronze medal (12th place) in 2015, and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
