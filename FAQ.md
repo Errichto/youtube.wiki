@@ -34,7 +34,7 @@
 * [Why not Google, Facebook, etc.? Why don’t you work for big companies?](#why-not-google-facebook-etc-why-dont-you-work-for-big-companies)
 * [Have you had some coding interviews? Did you apply for a job in a company?](#have-you-had-some-coding-interviews-did-you-apply-for-a-job-in-a-company)
 * [Are you still in the university? Do you have a degree?](#are-you-still-in-the-university-do-you-have-a-degree)
-* [Have you participated in ICPC?](#have-you-participated-in-icpc)
+* [Have you participated in ICPC or IOI?](#have-you-participated-in-icpc-or-ioi)
 * [How did you start with competitive programming? How old were you?](#how-did-you-start-with-competitive-programming-how-old-were-you)
 * [What algorithms or topics do you like most?](#what-algorithms-or-topics-do-you-like-most)
 * [Do you personally know Radewoosh, mnbvmar, tourist, etc.?](#do-you-personally-know-radewoosh-mnbvmar-tourist-etc)
