@@ -64,8 +64,12 @@ See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How
 ## What is your IDE setup / Geany setup?
 See "Linux setup" page, [link](https://github.com/Errichto/youtube/wiki/Linux-setup).
 
-## How can I support the stream?
-Tell your friends (other programmers) about it. Also, please do give me suggestions about videos, streams, or generally how I should do something better. I read all the comments under my Youtube videos (or you can write to me on Facebook or Discord).
+## How can I support you / the channel / the stream? Do you accept donations?
+Help me grow by telling your programmer friends about the channel.
+And you can give me suggestions for videos, streams or general ways to improve.
+
+I don't need donations.
+Feel free to support a charity of your choice instead.
 
 ## Social platforms? How can I contact you?
 Youtube: https://www.youtube.com/errichto  
@@ -73,7 +77,7 @@ Youtube 2: https://www.youtube.com/errichto2
 Twitch: https://www.twitch.tv/errichto  
 Discord: https://discordapp.com/invite/UzaURu7  
 Facebook: https://www.facebook.com/errichto  
-Twitter: https://twitter.com/errichto
+Twitter: https://twitter.com/errichto (I don't reply to messages on Twitter, sorry about that, just announcements there)
 
 ## What is your Git / Github repository?
 https://github.com/Errichto/youtube
