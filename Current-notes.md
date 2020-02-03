@@ -6,6 +6,7 @@
 
 ### not urgent todo
 
+* do very easy topics?
 * abandon responding on FB?
 * abandon Twitch?
 * work on chatbot, possibly switch to cloudbot that is built in streamlabs OBS
