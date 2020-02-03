@@ -1,9 +1,3 @@
-* Add problems to bitwise operations blogs on CF.
-* different streams for different platforms/stuff
-  * BPS Monday
-  * Atcoder easy Thursday
-  * Atcoder hard next Monday
-
 ### not urgent todo
 
 * do very easy topics?
