@@ -111,6 +111,13 @@ I don't think that it's better than what I'm currently doing on Youtube. I could
 ## What platforms do you recommend?
 Atcoder and Codeforces. For more info, refer to [How to practice?](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
 
+## What to do when my rating doesn't grow? How to measure my progress?
+If you learn new things and you would solve a problem that you couldn't a month ago, you're fine.
+Rating is a bit random and it's ok to focus on solving problems.
+Make your goal to be some number of not-easy problems solved in a month, and focus on achieving that.
+
+
+
 
 ## Who are you?
 I’m Kamil Dębowski, better known as Errichto. I compete in and organize programming competitions. I make educational streams on Youtube and Twitch. I'm a finalist of ACM-ICPC, Topcoder Open, Facebook Hacker Cup and Google Code Jam. I got a second place in Google Code Jam 2018. I am/was nutella in Codeforces and target in Topcoder.
