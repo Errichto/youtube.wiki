@@ -17,6 +17,13 @@ This creates demand and supply for CP but it will never be as popular as e-sport
 Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming).
 </details>
 
+<details>
+  <summary><h2>Example question?</h2></summary>
+Yeah
+
+interesting
+</details>
+
 
 
 
