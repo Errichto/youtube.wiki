@@ -134,7 +134,7 @@ I don't know which books or other resources are best if you want to catch up.
 Well, you can always get a book on combinatorics and go through it.
 
 ## How to handle sadness after failure in a contest?
-Feeling sad after a failure is natural and it gets better with time. If you care so much about contests and your performance, use that to motivate you to practice more. And remember that losing some CF rating makes it only easier to gain rating in the next contest.
+Feeling sad after a failure is natural and it gets better with time. If you care so much about contests and your performance, use that to motivate you to practice more. And remember that losing CF rating makes it only easier to gain rating in the next contest.
 
 
 
