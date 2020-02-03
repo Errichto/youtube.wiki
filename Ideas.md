@@ -1,3 +1,4 @@
+* amazon affiliate links in FAQ
 * different streams for different platforms/stuff
   * BPS Monday
   * Atcoder easy Thursday
