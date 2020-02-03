@@ -15,10 +15,12 @@ f
 sdsd
 f
 
+
+## Markdown plus h2 with a custom ID ##         {#id-goes-here}
+
 dsafsdf
 
 
-[Link back to H2](#id-goes-here)
 
 ## 1) Programming, YT channel
 
@@ -182,4 +184,6 @@ TODO, what books do you recommend (for different levels)?
 
 TODO, what's your WPM / typing speed?
 
-## Markdown plus h2 with a custom ID ##         {#id-goes-here}
+
+
+[Link back to H2](#id-goes-here)
