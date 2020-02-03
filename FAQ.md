@@ -56,7 +56,7 @@ Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming)
 The first channel has short well-prepared educational videos for casual programmers. The second one has streams, problem solving, and is mainly for the competitive programming community. Not everybody would enjoy a 5-hour boring stream where I write editorials.
 
 ## Computer configuration (OS, IDE, keyboard, etc.)
-I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, plus random mouse, keyboard and two monitors. The best keyboard ever is Logitech UltraX Premium.
+I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, Logitech UltraX Premium (old but amazing keyboard), M330 Silent Plus wireless mouse, and two "iiyama ProLite XUB2492HSU-B1" monitors on a combined movable stand.
 
 ## How to practice topic X? How to be good in competitive programming? How to train?
 See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
