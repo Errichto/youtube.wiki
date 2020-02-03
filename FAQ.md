@@ -80,7 +80,7 @@ Youtube 2: https://www.youtube.com/errichto2
 Twitch: https://www.twitch.tv/errichto  
 Discord: https://discordapp.com/invite/UzaURu7  
 Facebook: https://www.facebook.com/errichto  
-Twitter: https://twitter.com/errichto (I don't reply to messages on Twitter, sorry about that, just announcements there)
+Twitter: https://twitter.com/errichto (I don't reply to messages on Twitter, sorry about that)
 
 ## What is your Git / Github repository?
 https://github.com/Errichto/youtube
