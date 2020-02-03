@@ -16,7 +16,7 @@ sdsd
 f
 
 
-## Markdown plus h2 with a custom ID ##         {#id-goes-here}
+## Markdown plus h2 with a custom ID        {#id-goes-here}
 
 dsafsdf
 
