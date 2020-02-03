@@ -34,16 +34,6 @@
 * Find a mod?
 * Check out new Windows terminal.
 
-## Boring streams
-* Answer CF comments.
-* Find good problems for Youtube videos.
-* Reading various tutorials/materials and see what is nicely explained.
-* Read/prepare materials on coding interviews.
-
-### Facebook and Twitter
-* Coming contests, interesting articles
-* One-minute videos, then compilation on Youtube
-
 ----------------------------------------
 
 Video ideas
@@ -75,8 +65,6 @@ Video ideas
 * https://www.spoj.com/submit/ONEZERO/ - solved in BPS, surprisingly dp or BFS
   * Similar problem: https://codeforces.com/contest/1070/problem/A
 * https://cses.fi/problemset/ - check out
-
-### Youtube
 * https://leetcode.com/problems/maximum-gap/ - hard problem
   * similar: Gap from http://apio-olympiad.org/2016/
 
@@ -92,44 +80,6 @@ Video ideas
 
 ### Shitty problem
 * https://leetcode.com/problems/magical-string/ - so hard to understand the statement
-
---------------------------------------------------------
-
-Improve the content
-
-I need to remember this to improve my videos and streams.
-
-### General
-* Don't promise. Just do something.
-
-### Videos
-* Avoid starting sentences with "so".
-
-### Before a stream
-* Make sure the Yeti microphone is on.
-* Change Twitch description.
-* Log out from Facebook.
-* CF/TW/FB ping about a stream.
-* Stop or remove Youtube history?
-* Linux: Mute desktop audio to avoid echo.
-* Linux: Disable flipping in OpenGL to avoid glitches.
-
-### During a stream
-* Talk with chat during a stream.
-* Keep problem name on the screen while solving a problem, or put a small text box at the bottom.
-* Remember about removing "BRB".
-* Outsource creating captions and timestamps.
-
-### GitHub wiki
-* Use [this](https://pandao.github.io/editor.md/) online editor (or [something else](https://www.google.com/search?q=online+github+readme+editor)).
-
-### I care about several things when choosing what to do in my career:
-
-* helping others (making an impact)
-* money
-* how interesting it is
-* how cool/fun it is
-* effort required
 
 ### Garsia–Wachs algorithm
 * https://atcoder.jp/contests/dp/tasks/dp_n
