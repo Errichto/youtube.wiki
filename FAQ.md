@@ -4,7 +4,7 @@
 
 ## 1) Programming, YT channel
 
-* [What is competitive programming (CP)?](#what-is-cp)
+* [What is competitive programming (CP)?](#what-is-competitive-programming-cp)
 * [Why two Youtube channels, Errichto and Errichto 2?](#why-two-youtube-channels-errichto-and-errichto-2)
 * [Computer configuration (OS, IDE, keyboard, etc.)](#computer-configuration-os-ide-keyboard-etc)
 * [How to practice topic X? How to be good at competitive programming? How to train?](#how-to-practice-topic-x-how-to-be-good-at-competitive-programming-how-to-train)
