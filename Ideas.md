@@ -11,6 +11,7 @@
 * AI and marathon contests.
 
 ## Plans
+* work on github FAQ
 * Around 3 bitwise operations lectures.
 * Shout-out to smaller coding channels "Algo/coding channels worth watching"
   * William Lin
@@ -53,6 +54,7 @@ Video ideas
 * What is competitive programming?
 
 ### Video ideas
+* Persistent data structures - CF article?
 * LIS
 * BS follow-up, binary searching the answer
   * Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
@@ -63,7 +65,6 @@ Video ideas
 * How to make FFT fast - CF article
 * Segment tree beats (lecture)
 * Aliens from IOI 2016 (lecture?)
-* Randomized algorithms (lecture)
 * 5 simplest/main mistakes in competitive programming
 * Convex hull of lines
 * CHT
