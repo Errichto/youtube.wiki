@@ -21,6 +21,7 @@
 * [Will you make a course on Udemy (free or paid)?](#will-you-make-a-course-on-udemy-free-or-paid)
 * [What platforms do you recommend?](#what-platforms-do-you-recommend)
 * [What to do when my rating doesn't grow? How to measure my progress?](#what-to-do-when-my-rating-doesnt-grow-how-to-measure-my-progress)
+* [What books do you recommend? Is Introduction to Algorithms good?](#what-books-do-you-recommend-is-introduction-to-algorithms-good)
 
 ## 2) About me
 
@@ -121,6 +122,10 @@ Make your goal to be some number of not-easy problems solved in a month, and foc
 Competitive Programmer's Handbook is great for beginners and it's a free PDF online, https://cses.fi/book/book.pdf.
 Generally, books aren't important and nowadays it's ok to just solve problems online, as long as they have editorials. When you can't solve a problem, read the editorial and you've just learned something new.
 
+## How to practice math for CP? Is math important?
+I have a strong math background from school, and it helps a lot in CP.
+I don't know which books or other resources are best if you want to catch up.
+Well, you can always get a book on combinatorics and go through it.
 
 
 
@@ -178,5 +183,3 @@ Other than programming, I'm a quite casual person. I watch movies and tv series.
 ## What's your WPM / typing speed?
 Around 80 WPM on average, and up to 110 WPM for very simple English words.
 There are free tools online if you want to practice fast typing.
-
-TODO, how to practice maths for CP? (I don't know now xd)
