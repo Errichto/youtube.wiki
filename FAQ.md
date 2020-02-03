@@ -18,14 +18,14 @@ Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming)
 </details>
 
 <details>
-  <summary><h2>Example question?</h2></summary>
+  <summary>Example *question* ?</summary>
 Yeah
 
 interesting
 </details>
 
 <details>
-  <summary>Example small question?</summary>
+  <summary><small>Example small question?</small></summary>
 Yeah
 
 interesting
