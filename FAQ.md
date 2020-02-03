@@ -2,24 +2,7 @@
 
 ***
 
-asdfasdf
-
-
-sdaf
-asd
-f
-asdf
-asdf
-sad
-f
-sdsd
-f
-
-
-## Header 2 ##      {#header2}
-
-
-dsafsdf
+<h2 id="my-header">My header</h2>
 
 
 
@@ -187,4 +170,4 @@ TODO, what's your WPM / typing speed?
 
 
 
-[Link back to header 2](#header2)
+So you can link to it simply by [My link](#my-header)
