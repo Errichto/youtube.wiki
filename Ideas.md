@@ -1,9 +1,7 @@
 ## The current state of the channel
 * Short Youtube videos on problems from contests and from coding interviews.
 * Lectures.
-* Problem solving streams.
-* Boring streams.
-* AI and marathon contests.
+* Problem-solving and boring streams.
 
 ## Plans
 * Around 3 bitwise operations lectures.
