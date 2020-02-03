@@ -2,16 +2,25 @@
 
 ***
 
+
 <details>
-  <summary>Spoiler warning</summary>
-  
-  Spoiler text. Note that it's important to have a space after the summary tag. You should be able to write any markdown you want inside the `<details>` tag... just make sure you close `<details>` afterward.
-  
-  ```javascript
-  console.log("I'm a code block!");
-  ```
-  
+  <summary>What is competitive programming (CP)?</summary>
+  Competitive programming, also called sports programming, is a mind sport (just like chess) about quickly solving programming/algorithmic problems. You need to come up with an efficient enough algorithm and then implement it in your language of choice. Some examples are solving Sudoku grid or maybe finding the shortest way to get from one city to the other. There is some input specified (like an array of size at most 500000) and your function should return or print the answer.
+
+It’s a sport that some people are very passionate about and devote a lot of time for.
+Best competitive programmers are often good in maths, chess and board games - just analytical thinking in general.
+
+Big competitions are organized or sponsored by companies that try to find and hire talented programmers.
+Since coding interviews are often about algorithms, a lot of people do some CP just to pass an interview.
+This creates demand and supply for CP but it will never be as popular as e-sports or standards sports like football because it isn't interesting to watch.
+
+Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming).
 </details>
+
+
+
+
+
 
 ### My Great Heading {#custom-id}
 
