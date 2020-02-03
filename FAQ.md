@@ -16,7 +16,8 @@ sdsd
 f
 
 
-## Markdown plus h2 with a custom ID        {#id-goes-here}
+## Header 2 ##      {#header2}
+
 
 dsafsdf
 
@@ -186,4 +187,4 @@ TODO, what's your WPM / typing speed?
 
 
 
-[Link back to H2](#id-goes-here)
+[Link back to header 2](#header2)
