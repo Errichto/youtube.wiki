@@ -14,7 +14,8 @@ For competitive programming, I use Ubuntu (a popular free Linux distribution) du
   5.4. (optional) In Editor tab, change `Comment toggle marker` to an empty string or a single space.
 6. Open any C++ file in Geany, go to `Build` > `Set Build Commands` and copy my flags.  
   Compile (F8): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -O2 -Wno-unused-result`  
-  Build (F9): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -g -fsanitize=address -fsanitize=undefined -D_GLIBCXX_DEBUG`
+  Build (F9): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -g -fsanitize=address -fsanitize=undefined -D_GLIBCXX_DEBUG`  
+  If you get compilation errors, try changing from c++17 to c++14 and/or removing sanitizers (two fsanitize flags).
 7. If your computer beeps after compilation, unmark `Beep on errors` in Preferences > General > Miscellaneous.
 8. Open a file `~/.bashrc` and uncomment a line `#force_color_prompt=yes` in order to get colorful terminal in Geany. Restart geany or run `source ~/.bashrc` to trigger the change.
 
