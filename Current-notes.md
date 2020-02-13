@@ -6,4 +6,4 @@ polls / betting
 
 https://leetcode.com/problems/super-egg-drop/ with real video of breaking eggs
 
-https://leetcode.com/problems/rank-transform-of-an-array/
+https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/
