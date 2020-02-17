@@ -7,3 +7,5 @@ polls / betting
 https://leetcode.com/problems/super-egg-drop/ with real video of breaking eggs
 
 https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/
+
+TODO: figure out some "technical difficulties" screen if I'm offline for a moment
