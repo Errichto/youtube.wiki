@@ -1,5 +1,6 @@
 ### Video ideas
 * Around 3 bitwise operations lectures.
+* https://leetcode.com/problems/longest-univalue-path/
 * How I cheated in Google Kickstart?
 * Some easy coding interview problem.
 * time complexity
