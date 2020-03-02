@@ -13,3 +13,5 @@ TODO: figure out some "technical difficulties" screen if I'm offline for a momen
 TODO: in faq, add question "what drawing software do you use?", and "explain your templates / what are your templates / prewritten code"
 
 TODO: figure out live annotations (youtube promoting a stream going live)
+
+TODO: keep improving streamelements chatbot
