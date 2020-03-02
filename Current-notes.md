@@ -11,3 +11,5 @@ https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/
 TODO: figure out some "technical difficulties" screen if I'm offline for a moment
 
 TODO: in faq, add question "what drawing software do you use?", and "explain your templates / what are your templates / prewritten code"
+
+TODO: figure out live annotations (youtube promoting a stream going live)
