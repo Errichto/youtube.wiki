@@ -42,4 +42,5 @@ Read more [here](https://lukipuki.github.io/contest-wiki/team-strategy.html).
 * [Whole directory with detailed instructions from two-times IOI winner, Benq](https://github.com/bqi343/USACO)
 * [A way to Practice Competitive Programming: From Rating 1000 to 2400+](https://codeforces.com/blog/entry/66909)
 * [The 'science' of training in competitive programming](https://codeforces.com/blog/entry/17842)
+* [Yet another similar blog](https://codeforces.com/blog/entry/16599)
 * [Topcoder tutorials](https://www.topcoder.com/community/competitive-programming/tutorials/) - a few first articles are about approaching a problem, like "How To Dissect a Topcoder Problem Statement".
