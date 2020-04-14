@@ -8,4 +8,6 @@ P3: Code Jam 1A p1, https://codingcompetitions.withgoogle.com/codejam/round/0000
 
 P4: Code Jam 1A p3, https://codingcompetitions.withgoogle.com/codejam/round/000000000019fd74/00000000002b1355
 
+codingame: https://www.codingame.com/clashofcode/clash/11857175699c47fc2c86f16b9e86a4afd5791ae
+
 voting: https://poll.ly/#/P7Rg6znK
