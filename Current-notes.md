@@ -17,3 +17,5 @@ new new private link: https://www.codingame.com/clashofcode/clash/1185729ad970ee
 newest: https://www.codingame.com/clashofcode/clash/1185737a73a1ed6225514317c20247cec7c02c8
 
 voting: https://poll.ly/#/P7Rg6znK
+
+new voting: https://poll.ly/#/G4kWK0yL
