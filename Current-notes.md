@@ -23,3 +23,5 @@ new voting: https://poll.ly/#/G4kWK0yL
 last clash: https://www.codingame.com/clashofcode/clash/11857574520cafff72eb3006288a885acf45d95
 
 clash with guests: https://www.codingame.com/clashofcode/clash/11857649a0f28ee7aceb73baad1319088c3695a
+
+clash with guests 2: https://www.codingame.com/clashofcode/clash/11857713a344321e5148c4bd9f8d34355be6abf
