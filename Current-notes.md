@@ -10,4 +10,6 @@ P4: Code Jam 1A p3, https://codingcompetitions.withgoogle.com/codejam/round/0000
 
 codingame: https://www.codingame.com/clashofcode/clash/11857175699c47fc2c86f16b9e86a4afd5791ae
 
+new private link: https://www.codingame.com/clashofcode/clash/11857228415adbe5463375fbb0bdd07af422e05
+
 voting: https://poll.ly/#/P7Rg6znK
