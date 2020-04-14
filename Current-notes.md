@@ -19,3 +19,5 @@ newest: https://www.codingame.com/clashofcode/clash/1185737a73a1ed6225514317c202
 voting: https://poll.ly/#/P7Rg6znK
 
 new voting: https://poll.ly/#/G4kWK0yL
+
+last clash: https://www.codingame.com/clashofcode/clash/11857574520cafff72eb3006288a885acf45d95
