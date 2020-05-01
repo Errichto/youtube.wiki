@@ -30,6 +30,8 @@
 * centroid decomposition
 * Talk about a shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
 
+* check out https://binarysearch.io/ during a stream
+
 ### Plans
 * **Edit the pinned comment on Facebook/Errichto.**
 * Make more lectures.
