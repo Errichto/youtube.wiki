@@ -56,6 +56,7 @@
 * Check out new Windows terminal.
 
 ### Consider problems
+* https://leetcode.com/problems/increasing-triplet-subsequence/ NEW
 * https://codeforces.com/problemset/problem/1105/C - easy standard dp
   * Create a lecture on matrix exponentiation?
 * https://www.spoj.com/submit/ONEZERO/ - solved in BPS, surprisingly dp or BFS
