@@ -10,11 +10,12 @@
 
 ### Lectures
 * DP with bitmasks
+* Computational geometry
+* Trees, graphs
 * Time complexity
 * Iterative segment trees
 * Debugging
 * How to make FFT fast - CF article
-* Computational geometry
 * Combinatorics: permutations and combinations
 * centroid decomposition
 
