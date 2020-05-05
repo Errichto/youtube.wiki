@@ -28,6 +28,7 @@
   * William Lin
   * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw
   * algopedia
+  * stefdasca 
 * Good statements
   * shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
 * DP on digits
