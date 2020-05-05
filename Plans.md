@@ -29,6 +29,9 @@
   * algopedia
 * Good statements
   * shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
+* DP on digits
+  * harder: https://www.spoj.com/problems/ONEZERO/ - solved in BPS, surprisingly dp or BFS
+  * medium-hard: https://codeforces.com/contest/1070/problem/A
 
 ### Not in next 3 months
 * My journey in CP
@@ -42,7 +45,11 @@
 * Sqrt decomposition on trees
 * Mo’s algorithm on tree
 * Kickstart problems
-
+* https://leetcode.com/problems/increasing-triplet-subsequence/
+* Matrix exponentiation
+* DP problems from https://cses.fi/problemset/
+* https://leetcode.com/problems/maximum-gap/ - hard problem
+  * similar: Gap from http://apio-olympiad.org/2016/
 
 ### Streams todo
 * check out https://binarysearch.io/ during a stream
@@ -69,16 +76,6 @@
 * A new account in Polygon?
 * Find a mod?
 * Check out new Windows terminal.
-
-### Consider problems
-* https://leetcode.com/problems/increasing-triplet-subsequence/ NEW
-* https://codeforces.com/problemset/problem/1105/C - easy standard dp
-  * Create a lecture on matrix exponentiation?
-* https://www.spoj.com/submit/ONEZERO/ - solved in BPS, surprisingly dp or BFS
-  * Similar problem: https://codeforces.com/contest/1070/problem/A
-* https://cses.fi/problemset/ - check out
-* https://leetcode.com/problems/maximum-gap/ - hard problem
-  * similar: Gap from http://apio-olympiad.org/2016/
 
 ### Facebook easy problems
 * https://codeforces.com/contest/574/problem/B - count triangles, N, M ≤ 4000
