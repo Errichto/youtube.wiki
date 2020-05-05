@@ -90,8 +90,8 @@ Twitter: https://twitter.com/errichto (I don't reply to messages on Twitter, sor
 ## What is your Git / Github repository?
 https://github.com/Errichto/youtube
 
-## Why don't you record contest screencasts like Petr?
-I'm not that good and my performance would tank if I did commentary in English during the contest. I would often be stuck for a long time. And I don't think it makes much sense to record anything without the commentary unless you are extremely good and it's just cool to watch it. I will keep making some problem-solving streams where I don't have time pressure, and let's leave screencasts to the very top competitors like Petr and Um_nik.
+## Can you record screencasts with commentary?
+I can't talk and focus at the same time. I sometimes add commentary afterward. I think that screencasts without sound are quite boring but I sometimes do them and upload on https://youtube.com/errichto2. Generally, I will keep making some problem-solving streams where I don't have time pressure, and let's leave screencasts to the very top competitors like Petr and Um_nik.
 
 ## How much time do you spend on programming? How much should I practice?
 If you are in school or university, it shouldn't be hard to find at least 10 hours per week to practice competitive programming. Perfectly, you should do 20 hours per week IMO. It's much harder when you have a job and/or a family. Then you are simply limited by your free time and that's fine - you don't have to hit some numbers. I currently spend a lot of time on competitive programming because it's my job, so maybe 30 hours a week, but I don't solve problems that much anymore. It used to be maybe 10 hours a week when I started.
