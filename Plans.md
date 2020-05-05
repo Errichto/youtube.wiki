@@ -2,8 +2,7 @@
 1b) Edit previous videos description
 2) Fixing chatbot - IMPOSSIBLE
 3) Create a page so people could make suggestions (maybe subreddit?)  
-3b) Find a person to handle Linkedin, Subreddit, Facebook, Twitter, Discord
-4) Working on video ideas
+4) Working on video ideas - PARTIALLY DONE
 5) Working on FAQ
 6) Learning Massey algorithm
 7) figure out some stream layout to display what I'm doing (every 2-3 minutes it should show some info)
@@ -103,3 +102,5 @@ TODO: figure out live annotations (youtube promoting a stream going live)
 TODO: keep improving streamelements chatbot
 
 TODO: change names of April Leetcode videos
+
+TODO: Find a person to handle Linkedin, Subreddit, Facebook, Twitter, Discord
