@@ -23,6 +23,9 @@
 * https://leetcode.com/problems/super-egg-drop/ with real video of breaking eggs
 
 ### Other
+* Nick White collab
+* William collab
+* Clement collab
 * How I cheated in Google Kickstart?
 * Shout-out to smaller coding channels "Algo/coding channels worth watching"
   * William Lin https://www.youtube.com/channel/UCKuDLsO0Wwef53qdHPjbU2Q
@@ -36,6 +39,8 @@
   * code_report https://www.youtube.com/channel/UC1kBxkk2bcG78YBX7LMl9pQ
   * takeUForward https://www.youtube.com/channel/UCJskGeByzRRSvmOyZOz61ig (todo: check out this channel)
   * Tozan Southerpacks https://www.youtube.com/channel/UCwsapfci2p1oDVO4Q2sJOQw
+  * Rachit Jain https://www.youtube.com/channel/UC9fDC_eBh9e_bogw87DbGKQ
+  * Gaurav Sen https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw
 * Good statements
   * shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
 * DP on digits
