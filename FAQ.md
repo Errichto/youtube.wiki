@@ -24,6 +24,9 @@
 * [What books do you recommend? Is Introduction to Algorithms good?](#what-books-do-you-recommend-is-introduction-to-algorithms-good)
 * [How to practice math for CP? Is math important?](#how-to-practice-math-for-cp-is-math-important)
 * [How to handle sadness after failure in a contest?](#how-to-handle-sadness-after-failure-in-a-contest)
+* [Hardware](#hardware)
+* [Software, OS, IDE](#software-os-ide)
+* [Can you explain your templates (debug functions in C++)?](#can-you-explain-your-templates-debug-functions-in-c)
 
 ## 2) Personal
 
@@ -141,7 +144,7 @@ PC's specs: i9-9900K, RTX 2070, 4TB HDD, 1TB SSD, 32GB RAM
 in detail: Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, SSD Samsung 970 EVO Plus 1TB, mobo Gigabyte Z390 AORUS MASTER, be quiet Pure Base 600, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15
 
 ## Software, OS, IDE
-I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is good IDE for simple things like Competitive Programming (why not Vim? I don’t know how to use it), VS Code is fine too.  
+I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is a good editor for simple things like Competitive Programming (why not Vim? I don’t know how to use it), VS Code is fine too.  
 On Windows, I use OBS Studio for streaming and recording, OneNote for drawing (but it has flaws and I don't recommend it), Adobe Premiere Elements and Photoshop Elements for editing.
 
 ## Can you explain your templates (debug functions in C++)?
