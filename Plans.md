@@ -1,8 +1,9 @@
 1) Educative giveaway winners
 2) Fixing chatbot
-3) Working on video ideas
-4) ?
-5) Learning Massey algorithm
+3) Create a page so people could make suggestions
+4) Working on video ideas
+5) Working on FAQ
+6) Learning Massey algorithm
 
 ### Video ideas
 * https://atcoder.jp/contests/abc164/tasks/abc164_d
