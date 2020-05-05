@@ -1,3 +1,9 @@
+1) Educative giveaway winners
+2) Fixing chatbot
+3) Working on video ideas
+4) ?
+5) Learning Massey algorithm
+
 ### Video ideas
 * https://atcoder.jp/contests/abc164/tasks/abc164_d
 * Around 3 bitwise operations lectures.
