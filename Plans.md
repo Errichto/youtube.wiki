@@ -1,4 +1,5 @@
 1) Educative giveaway winners - DONE
+1b) Edit previous videos description
 2) Fixing chatbot
 3) Create a page so people could make suggestions
 4) Working on video ideas
