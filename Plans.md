@@ -10,7 +10,7 @@
 
 ### Video ideas
 * https://atcoder.jp/contests/abc164/tasks/abc164_d
-* Around 3 bitwise operations lectures.
+* DP with bitmasks.
 * https://leetcode.com/problems/longest-univalue-path/
 * How I cheated in Google Kickstart?
 * Some easy coding interview problem.
