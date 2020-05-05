@@ -69,7 +69,6 @@
 * create a default response in FB
 * Modify old thumbnails?
 * A new account in Polygon?
-* Find a mod?
 * Check out new Windows terminal.
 
 ### Facebook easy problems
@@ -103,4 +102,4 @@ TODO: keep improving streamelements chatbot
 
 TODO: change names of April Leetcode videos
 
-TODO: Find a person to handle Linkedin, Subreddit, Facebook, Twitter, Discord
+TODO: Find a person to handle Linkedin, Subreddit, Facebook, Twitter, Discord, or a mod in general, or an editor (stream highlights!)
