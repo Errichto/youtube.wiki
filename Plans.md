@@ -8,27 +8,33 @@
 6) Learning Massey algorithm
 7) figure out some stream layout to display what I'm doing (every 2-3 minutes it should show some info)
 
-### Video ideas
-* https://atcoder.jp/contests/abc164/tasks/abc164_d
-* DP with bitmasks.
-* https://leetcode.com/problems/longest-univalue-path/
-* How I cheated in Google Kickstart?
-* Some easy coding interview problem.
-* time complexity
-* What is competitive programming?
-* Shout-out to smaller coding channels "Algo/coding channels worth watching"
-  * William Lin
-  * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw
-* Persistent data structures - CF article?
-* LIS
-* BS follow-up, binary searching the answer
-  * Find the Duplicate Number (https://leetcode.com/explore/learn/card/binary-search/146/more-practices-ii/1039/).
-  * Finding median in O(1) space.
-* My journey in CP
+### Lectures
+* DP with bitmasks
+* Time complexity
 * Iterative segment trees
 * Debugging
 * How to make FFT fast - CF article
-* Segment tree beats (lecture)
+* Computational geometry
+* Combinatorics: permutations and combinations
+* centroid decomposition
+
+### Problems
+* https://atcoder.jp/contests/abc164/tasks/abc164_d
+
+### Other
+* How I cheated in Google Kickstart?
+* Shout-out to smaller coding channels "Algo/coding channels worth watching"
+  * William Lin
+  * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw
+  * algopedia
+* Good statements
+  * shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
+
+### Not in next 3 months
+* My journey in CP
+* What is competitive programming?
+* LIS
+* Persistent data structures - CF article?
 * Aliens from IOI 2016 (lecture?)
 * 5 simplest/main mistakes in competitive programming
 * Convex hull of lines
@@ -36,10 +42,9 @@
 * Sqrt decomposition on trees
 * Mo’s algorithm on tree
 * Kickstart problems
-* permutations and combinations
-* centroid decomposition
-* Talk about a shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
 
+
+### Streams todo
 * check out https://binarysearch.io/ during a stream
 
 ### Plans
