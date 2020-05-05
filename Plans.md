@@ -52,6 +52,7 @@
 * DP problems from https://cses.fi/problemset/
 * https://leetcode.com/problems/maximum-gap/ - hard problem
   * similar: Gap from http://apio-olympiad.org/2016/
+* Finish CP's Handbook
 
 ### Streams todo
 * check out https://binarysearch.io/ during a stream
@@ -59,19 +60,12 @@
 ### Plans
 * **Edit the pinned comment on Facebook/Errichto.**
 * Make more lectures.
-* Schedule regular streams: Mon 12-16, Tue 9-16, Fri 12-18.
-* Use https://ddownr.com/ to download videos (to move them between channels).
-* Ask in Discord for timestamps in lectures (1 and 2 are done). Or combine that with subtitles subchannel?
 * Make a CF round and record making it.
 * Write a Codeforces FAQ.
-* Make important bookmarks (chat, twitch, youtube, discord, etc.).
-* Finish CP's Handbook.
-* Answer some questions on Quora and StackOverflow to advertise the channel.
 * amazon affiliate links in FAQ
-* do very easy topics?
 * abandon responding on FB?
 * abandon Twitch?
-* work on chatbot, possibly switch to cloudbot that is built in streamlabs OBS
+* work on chatbot
 * if chatbot isn't enough, think about 25min-work-5min-questions.
 * create a default response in FB
 * Modify old thumbnails?
