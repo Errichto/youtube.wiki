@@ -203,16 +203,16 @@ There are free tools online if you want to practice fast typing.
 
 =====================================
 
-## Hardware, PC Specs, drawing tablet
+## Hardware
 My setup is Blue Yeti microphone, Logitech StreamCam, Wacom Intuos drawing tablet, Logitech UltraX Premium (old but amazing keyboard), a random wireless mouse (M330 Silent Plus), and two [iiyama ProLite XUB2492HSU-B1](https://www.amazon.com/1920x1080-XUB2492HSU-B1-IPS-panel-Speakers-DisplayPort/dp/B01M0LVI5D) monitors on a combined movable stand. I use a small lamp YN600 Air for better video quality.
-
-PC specs: i9-9900K, RTX 2070, 4TB HDD, 1TB SSD, 32GB RAM  
-in detail: Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, SSD Samsung 970 EVO Plus 1TB, mobo Gigabyte Z390 AORUS MASTER, be quiet Pure Base 600, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15
-
 I also own Playstation 4 and Oculus Rift S.
 
-## Software, OS, IDE, drawing software
+PC's specs: i9-9900K, RTX 2070, 4TB HDD, 1TB SSD, 32GB RAM  
+in detail: Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, SSD Samsung 970 EVO Plus 1TB, mobo Gigabyte Z390 AORUS MASTER, be quiet Pure Base 600, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15
+
+## Software, OS, IDE
 I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is good IDE for simple things like Competitive Programming (why not Vim? I don’t know how to use it), VS Code is fine too.  
 On Windows, I use OBS Studio for streaming and recording, OneNote for drawing (but it has flaws and I don't recommend it), Adobe Premiere Elements and Photoshop Elements for editing.
 
-TODO: explain your templates / what are your templates / prewritten code"
+## Can you explain your templates (debug functions in C++)?
+Maybe I will make such a video one day. They are very hacky and ugly though, don't use them.
