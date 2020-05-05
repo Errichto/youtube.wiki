@@ -205,7 +205,9 @@ There are free tools online if you want to practice fast typing.
 
 ## Hardware, PC Specs, drawing tablet
 My setup is Blue Yeti microphone, Logitech StreamCam, Wacom Intuos drawing tablet, Logitech UltraX Premium (old but amazing keyboard), a random wireless mouse (M330 Silent Plus), and two [iiyama ProLite XUB2492HSU-B1](https://www.amazon.com/1920x1080-XUB2492HSU-B1-IPS-panel-Speakers-DisplayPort/dp/B01M0LVI5D) monitors on a combined movable stand. I use a small lamp YN600 Air for better video quality.
-PC specs: i9-9900K, Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, be quiet Pure Base 600, 4TB HDD, SSD Samsung 970 EVO Plus 1TB, Mobo Gigabyte Z390 AORUS MASTER, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15
+
+PC specs: i9-9900K, RTX 2070, 4TB HDD, 1TB SSD, 32GB RAM  
+in detail: Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, 4TB HDD, SSD Samsung 970 EVO Plus 1TB, mobo Gigabyte Z390 AORUS MASTER, be quiet Pure Base 600, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15
 
 ## Software, OS, IDE, drawing software
 I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is good IDE for simple things like Competitive Programming (why not Vim? I don’t know how to use it), VS Code is fine too.  
