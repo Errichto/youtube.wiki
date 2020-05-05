@@ -25,10 +25,17 @@
 ### Other
 * How I cheated in Google Kickstart?
 * Shout-out to smaller coding channels "Algo/coding channels worth watching"
-  * William Lin
+  * William Lin https://www.youtube.com/channel/UCKuDLsO0Wwef53qdHPjbU2Q
   * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw
-  * algopedia
-  * stefdasca 
+  * algopedia https://www.youtube.com/channel/UC4LyqX6MVkg7NU2qBbvrkSg
+  * Stefan Dascalescu https://www.youtube.com/channel/UCyTPeByJ_FvAJljtc0svt-Q
+  * VPlanet https://www.youtube.com/channel/UCdNNY8Y8meG3z9Wy6MTzcLg
+  * Algorithms Live! https://www.youtube.com/channel/UCBLr7ISa_YDy5qeATupf26w
+  * umnik_team https://www.youtube.com/channel/UC3-pkjZ8-D4aW8QfaExuMjw
+  * Petr Mitrichev https://www.youtube.com/user/petrmitrichev
+  * code_report https://www.youtube.com/channel/UC1kBxkk2bcG78YBX7LMl9pQ
+  * takeUForward https://www.youtube.com/channel/UCJskGeByzRRSvmOyZOz61ig (todo: check out this channel)
+  * Tozan Southerpacks https://www.youtube.com/channel/UCwsapfci2p1oDVO4Q2sJOQw
 * Good statements
   * shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
 * DP on digits
