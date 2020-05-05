@@ -45,6 +45,7 @@
   * WilliamFiset https://www.youtube.com/channel/UCD8yeTczadqdARzQUp29PJw
   * Programming Live with Larry https://www.youtube.com/channel/UCl3tJFKsFrw2p_Wxf1YDSow
   * Scott Wu https://www.youtube.com/channel/UCEDv0kTQ4W52mPQkX_F9gug
+  * Radoslav Dimitrov https://www.youtube.com/channel/UCYlll_x8crK5AMMQQ9D575w
 * Good statements
   * shitty statement of https://leetcode.com/problems/magical-string/ and my https://codeforces.com/contest/790/problem/A
 * DP on digits
