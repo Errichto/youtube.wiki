@@ -63,9 +63,6 @@ Read more about CP [here](https://en.wikipedia.org/wiki/Competitive_programming)
 ## Why two Youtube channels, Errichto and Errichto 2?
 The first channel has short well-prepared educational videos for casual programmers. The second one has streams, problem solving, and is mainly for the competitive programming community. Not everybody would enjoy a 5-hour boring stream where I write editorials.
 
-## Computer configuration (OS, IDE, keyboard, etc.)
-I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is my favorite IDE (why not Vim? I don’t know how to use it). My setup is Blue Yeti microphone, camera Logitech C922, Wacom Intuos drawing tablet, Logitech UltraX Premium (old but amazing keyboard), M330 Silent Plus wireless mouse, and two [iiyama ProLite XUB2492HSU-B1](https://www.amazon.com/1920x1080-XUB2492HSU-B1-IPS-panel-Speakers-DisplayPort/dp/B01M0LVI5D) monitors on a combined movable stand.
-
 ## How to practice topic X? How to be good at competitive programming? How to train?
 See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
 
@@ -136,6 +133,20 @@ Well, you can always get a book on combinatorics and go through it.
 ## How to handle sadness after failure in a contest?
 Feeling sad after a failure is natural and it gets better with time. If you care so much about contests and your performance, use that to motivate you to practice more. And remember that losing CF rating makes it only easier to gain rating in the next contest.
 
+## Hardware
+My setup is Blue Yeti microphone, Logitech StreamCam, Wacom Intuos drawing tablet, Logitech UltraX Premium (old but amazing keyboard), a random wireless mouse (M330 Silent Plus), and two [iiyama ProLite XUB2492HSU-B1](https://www.amazon.com/1920x1080-XUB2492HSU-B1-IPS-panel-Speakers-DisplayPort/dp/B01M0LVI5D) monitors on a combined movable stand. I use a small lamp YN600 Air for better video quality.
+I also own Playstation 4 and Oculus Rift S.
+
+PC's specs: i9-9900K, RTX 2070, 4TB HDD, 1TB SSD, 32GB RAM  
+in detail: Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, SSD Samsung 970 EVO Plus 1TB, mobo Gigabyte Z390 AORUS MASTER, be quiet Pure Base 600, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15
+
+## Software, OS, IDE
+I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is good IDE for simple things like Competitive Programming (why not Vim? I don’t know how to use it), VS Code is fine too.  
+On Windows, I use OBS Studio for streaming and recording, OneNote for drawing (but it has flaws and I don't recommend it), Adobe Premiere Elements and Photoshop Elements for editing.
+
+## Can you explain your templates (debug functions in C++)?
+Maybe I will make such a video one day. They are very hacky and ugly though, don't use them.
+
 
 
 
@@ -200,19 +211,3 @@ The last game I played (as of February 2020) is Frostpunk.
 ## What's your WPM / typing speed?
 Around 80 WPM on average, and up to 110 WPM for very simple English words.
 There are free tools online if you want to practice fast typing.
-
-=====================================
-
-## Hardware
-My setup is Blue Yeti microphone, Logitech StreamCam, Wacom Intuos drawing tablet, Logitech UltraX Premium (old but amazing keyboard), a random wireless mouse (M330 Silent Plus), and two [iiyama ProLite XUB2492HSU-B1](https://www.amazon.com/1920x1080-XUB2492HSU-B1-IPS-panel-Speakers-DisplayPort/dp/B01M0LVI5D) monitors on a combined movable stand. I use a small lamp YN600 Air for better video quality.
-I also own Playstation 4 and Oculus Rift S.
-
-PC's specs: i9-9900K, RTX 2070, 4TB HDD, 1TB SSD, 32GB RAM  
-in detail: Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, SSD Samsung 970 EVO Plus 1TB, mobo Gigabyte Z390 AORUS MASTER, be quiet Pure Base 600, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15
-
-## Software, OS, IDE
-I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is good IDE for simple things like Competitive Programming (why not Vim? I don’t know how to use it), VS Code is fine too.  
-On Windows, I use OBS Studio for streaming and recording, OneNote for drawing (but it has flaws and I don't recommend it), Adobe Premiere Elements and Photoshop Elements for editing.
-
-## Can you explain your templates (debug functions in C++)?
-Maybe I will make such a video one day. They are very hacky and ugly though, don't use them.
