@@ -12,7 +12,7 @@
 * [How can I support you / the channel / the stream? Do you accept donations?](#how-can-i-support-you--the-channel--the-stream-do-you-accept-donations)
 * [Social platforms? How can I contact you?](#social-platforms-how-can-i-contact-you)
 * [What is your Git / Github repository?](#what-is-your-git--github-repository)
-* [Why don't you record contest screencasts like Petr?](#why-dont-you-record-contest-screencasts-like-petr)
+* [Can you record screencasts with commentary?](#can-you-record-screencasts-with-commentary)
 * [How much time do you spend on programming? How much should I practice?](#how-much-time-do-you-spend-on-programming-how-much-should-i-practice)
 * [What is Boring Programming Stream (BPS)?](#what-is-boring-programming-stream-bps)
 * [Can you help me with a problem? How to solve this?](#can-you-help-me-with-a-problem-how-to-solve-this)
