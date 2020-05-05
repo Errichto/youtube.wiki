@@ -1,9 +1,10 @@
-1) Educative giveaway winners
+1) Educative giveaway winners - DONE
 2) Fixing chatbot
 3) Create a page so people could make suggestions
 4) Working on video ideas
 5) Working on FAQ
 6) Learning Massey algorithm
+7) figure out some stream layout to display what I'm doing (every 2-3 minutes it should show some info)
 
 ### Video ideas
 * https://atcoder.jp/contests/abc164/tasks/abc164_d
