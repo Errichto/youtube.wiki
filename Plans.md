@@ -4,7 +4,7 @@
 3) Create a page so people could make suggestions (maybe subreddit?)  
 4) Working on video ideas - PARTIALLY DONE
 5) Working on FAQ - PARTIALLY DONE
-6) Learning Massey algorithm
+6) Learning Massey algorithm - DONE
 7) figure out some stream layout to display what I'm doing (every 2-3 minutes it should show some info)
 
 ### Lectures
