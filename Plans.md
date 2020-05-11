@@ -19,7 +19,8 @@
 * centroid decomposition
 
 ### Problems
-* https://atcoder.jp/contests/abc164/tasks/abc164_d
+* https://atcoder.jp/contests/abc164/tasks/abc164_d - DONE
+* https://www.codechef.com/MAY20A/problems/CHANDF
 * https://leetcode.com/problems/super-egg-drop/ with real video of breaking eggs
 
 ### Other
@@ -28,8 +29,8 @@
 * Clement collab
 * How I cheated in Google Kickstart?
 * Shout-out to smaller coding channels "Algo/coding channels worth watching"
-  * William Lin https://www.youtube.com/channel/UCKuDLsO0Wwef53qdHPjbU2Q
-  * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw
+  * William Lin https://www.youtube.com/channel/UCKuDLsO0Wwef53qdHPjbU2Q - NOT NEEDED, WILL DO A COLLAB
+  * retrograd https://www.youtube.com/channel/UCI-n1rZ2qMCz6h53EoEAYlw - DONE
   * algopedia https://www.youtube.com/channel/UC4LyqX6MVkg7NU2qBbvrkSg
   * Stefan Dascalescu https://www.youtube.com/channel/UCyTPeByJ_FvAJljtc0svt-Q
   * VPlanet https://www.youtube.com/channel/UCdNNY8Y8meG3z9Wy6MTzcLg
@@ -41,7 +42,7 @@
   * Tozan Southerpacks https://www.youtube.com/channel/UCwsapfci2p1oDVO4Q2sJOQw
   * Rachit Jain https://www.youtube.com/channel/UC9fDC_eBh9e_bogw87DbGKQ
   * Gaurav Sen https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw
-  * Code NCode https://www.youtube.com/channel/UC0zvY3yIBQTrSutsV-4yscQ
+  * Code NCode https://www.youtube.com/channel/UC0zvY3yIBQTrSutsV-4yscQ - DONE
   * WilliamFiset https://www.youtube.com/channel/UCD8yeTczadqdARzQUp29PJw
   * Programming Live with Larry https://www.youtube.com/channel/UCl3tJFKsFrw2p_Wxf1YDSow
   * Scott Wu https://www.youtube.com/channel/UCEDv0kTQ4W52mPQkX_F9gug
