@@ -10,6 +10,9 @@ I want to read various resources on the Internet and compare them. The goal is t
 * https://en.wikipedia.org/wiki/Gaussian_elimination (example explained)
 * https://cp-algorithms.com/linear_algebra/linear-system-gauss.html (programming, precision, modulo 2 version)
 
+### Math for CP
+* https://codeforces.com/blog/entry/77137 (youtube tutorial series)
+
 ### General advice for authors
 * Drawings
 * Starting from the most basic examples and versions
