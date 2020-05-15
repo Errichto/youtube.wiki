@@ -75,6 +75,7 @@
 ### Streams todo
 * check out https://binarysearch.io/ during a stream
 * try https://play.elevatorsaga.com/ and put highlights on the main channel?
+* Try to manually dock Crew Dragon to the ISS https://iss-sim.spacex.com/
 
 ### Plans
 * **Edit the pinned comment on Facebook/Errichto.**
