@@ -17,6 +17,7 @@
 * How to make FFT fast - CF article
 * Combinatorics: permutations and combinations
 * centroid decomposition
+* segment trees (iterative, recursive with lazy, merging Left and Right, bool single=(L==R))
 
 ### Problems
 * https://atcoder.jp/contests/abc164/tasks/abc164_d - DONE
