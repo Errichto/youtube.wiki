@@ -24,6 +24,7 @@ Lectures in next two weeks:
 
 ## Gaussian Elimination
 
+* pronounce with 's', not 'sh'
 * solve a system of two equations
 * solve a system of three equations
 * talk about matrix representation
