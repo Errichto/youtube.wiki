@@ -36,6 +36,7 @@ Lectures in next two weeks:
 * example explained here https://en.wikipedia.org/wiki/Gaussian_elimination
 * practical programming use https://cp-algorithms.com/linear_algebra/linear-system-gauss.html
 * think: does the answer always exist modulo P?
+  * x \* 1000000007 = 5 has a solution for real values, doesn't for P=1e9+7
 
 ## Gaussian Elimination problems
 
