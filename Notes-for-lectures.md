@@ -9,7 +9,7 @@ Lectures in next two weeks:
 ## Computations modulo P
 
 * How to compute 2^N for huge N? It's slow and some languages don't support so big numbers.
-* What about just asking about the last digit of the answer? 2345125235+2394592135*23411111 actually, looking at last digits is enough  517*28 = ....6
+* What about just asking about the last digit of the answer? 2345125235+2394592135\*23411111 actually, looking at last digits is enough  517*28 = ....6
 * How to compute 10^18 * 10^18 modulo P=10^9 + 7 (maybe mention a need for long long?)
 * Today, we will work only with prime modulo, usually, it's P = 10^9 + 7.
 * Show code for factorial, including an incorrect one (modulo only at the end)
