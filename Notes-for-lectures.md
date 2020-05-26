@@ -39,5 +39,5 @@ Lectures in next two weeks:
 ## Gaussian Elimination problems
 
 * translate to English https://www.overleaf.com/project/5c7692c919fec4365291d45d
-* https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/
+* https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/ and this is another reason why organizers shouldn't require real values (modulo would prevent my stupid solution)
 * prepare "directed graph, random walk" on Polygon
