@@ -215,3 +215,7 @@ The last game I played (as of February 2020) is Frostpunk.
 ## What's your WPM / typing speed?
 Around 80 WPM on average, and up to 110 WPM for very simple English words.
 There are free tools online if you want to practice fast typing.
+
+## What's the black background with formulas?
+
+I didn't want to bother with a green screen and instead a bought a so called wind screen with science formulas (physics, maths, biology, chemistry, etc.).
