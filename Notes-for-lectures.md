@@ -39,4 +39,5 @@ Lectures in next two weeks:
 ## Gaussian Elimination problems
 
 * translate to English https://www.overleaf.com/project/5c7692c919fec4365291d45d
+* https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/
 * prepare "directed graph, random walk" on Polygon
