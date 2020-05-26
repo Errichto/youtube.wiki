@@ -21,3 +21,20 @@ Lectures in next two weeks:
 * Say about division and probabilities, maybe mention binomial coefficients
 * at the end, mention CSES problem set: 2^N https://cses.fi/problemset/task/1617 and trailing zeros in N! https://cses.fi/problemset/task/1618 (the latter requires thinking instead of computing things modulo P)
 * idea: maybe make a second video about modular inverse
+
+## Gaussian Elimination
+
+* solve a system of two equations
+* solve a system of three equations
+* talk about matrix representation
+* show a general algorithm
+* simulate on the same system of three equations
+* example explained here https://en.wikipedia.org/wiki/Gaussian_elimination
+* practical programming use https://cp-algorithms.com/linear_algebra/linear-system-gauss.html
+  * precision issues, usually computed modulo P
+* important - binary values
+
+## Gaussian Elimination problems
+
+* translate to English https://www.overleaf.com/project/5c7692c919fec4365291d45d
+* prepare "directed graph, random walk" on Polygon
