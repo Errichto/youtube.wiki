@@ -72,6 +72,8 @@
 * https://leetcode.com/problems/maximum-gap/ - hard problem
   * similar: Gap from http://apio-olympiad.org/2016/
 * Finish CP's Handbook
+* CRT lecture
+* Binomial Coefficients modulo prime and an arbitrary number https://cp-algorithms.com/combinatorics/binomial-coefficients.html
 
 ### Streams todo
 * check out https://binarysearch.io/ during a stream
