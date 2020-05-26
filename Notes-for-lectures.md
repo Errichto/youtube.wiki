@@ -35,6 +35,7 @@ Lectures in next two weeks:
 * binary version
 * example explained here https://en.wikipedia.org/wiki/Gaussian_elimination
 * practical programming use https://cp-algorithms.com/linear_algebra/linear-system-gauss.html
+* think: does the answer always exist?
 
 ## Gaussian Elimination problems
 
