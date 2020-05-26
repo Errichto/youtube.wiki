@@ -30,10 +30,11 @@ Lectures in next two weeks:
 * talk about matrix representation
 * show a general algorithm
 * simulate on the same system of three equations
+* precision issues, pivot
+* usually computed modulo P, same but with modular inverse
+* binary version
 * example explained here https://en.wikipedia.org/wiki/Gaussian_elimination
 * practical programming use https://cp-algorithms.com/linear_algebra/linear-system-gauss.html
-  * precision issues, usually computed modulo P
-* important - binary values
 
 ## Gaussian Elimination problems
 
