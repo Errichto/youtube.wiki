@@ -142,7 +142,7 @@ My setup is Blue Yeti microphone, Logitech StreamCam, Wacom Intuos drawing table
 I also own Playstation 4 and Oculus Rift S.
 
 PC's specs: i9-9900K, RTX 2070, 4TB HDD, 1TB SSD, 32GB RAM  
-in detail: Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, SSD Samsung 970 EVO Plus 1TB, mobo Gigabyte Z390 AORUS MASTER, be quiet Pure Base 600, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15
+in detail: Asus Rog Strix GeForce RTX 2070 Super A8G Gaming 8GB, SSD Samsung 970 EVO Plus 1TB, mobo Gigabyte Z390 AORUS MASTER, be quiet Pure Base 600, RAM Corsair Vengeance LPX, DDR4, 32 GB,3000MHz, CL15 https://www.userbenchmark.com/UserRun/28953221
 
 ## Software, OS, IDE
 I mainly use Linux (Ubuntu) and sometimes Windows because it has better software for streaming. Geany is a good editor for simple things like Competitive Programming (why not Vim? I don’t know how to use it), VS Code is fine too.  
