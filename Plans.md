@@ -1,3 +1,5 @@
+Checkout out USACO guide https://codeforces.com/blog/entry/80438
+
 1) Educative giveaway winners - DONE  
 1b) Edit previous videos description - DONE
 2) Fixing chatbot - IMPOSSIBLE
