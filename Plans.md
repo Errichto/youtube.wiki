@@ -1,32 +1,22 @@
-Checkout out USACO guide https://codeforces.com/blog/entry/80438
-
-1) Educative giveaway winners - DONE  
-1b) Edit previous videos description - DONE
-2) Fixing chatbot - IMPOSSIBLE
 3) Create a page so people could make suggestions (maybe subreddit?)  
-4) Working on video ideas - PARTIALLY DONE
-5) Working on FAQ - PARTIALLY DONE
-6) Learning Massey algorithm - DONE
 7) figure out some stream layout to display what I'm doing (every 2-3 minutes it should show some info)
 
 ### Lectures
-* DP with bitmasks
+* DP with bitmasks, digit DP
 * Computational geometry
 * Trees, graphs
 * Time complexity
-* Iterative segment trees
 * Debugging
 * How to make FFT fast - CF article
 * Combinatorics: permutations and combinations
 * centroid decomposition
-* segment trees (iterative, recursive with lazy, merging Left and Right, bool single=(L==R))
 
 ### Problems
-* https://atcoder.jp/contests/abc164/tasks/abc164_d - DONE
-* https://www.codechef.com/MAY20A/problems/CHANDF
 * https://leetcode.com/problems/super-egg-drop/ with real video of breaking eggs
+* ONTAK prime problem
 
 ### Other
+* Why FHC has a stupid name.
 * Nick White collab
 * William collab
 * Clement collab
@@ -57,6 +47,7 @@ Checkout out USACO guide https://codeforces.com/blog/entry/80438
   * medium-hard: https://codeforces.com/contest/1070/problem/A
 
 ### Not in next 3 months
+* segment trees (iterative, recursive with lazy, merging Left and Right, bool single=(L==R))
 * My journey in CP
 * What is competitive programming?
 * LIS
