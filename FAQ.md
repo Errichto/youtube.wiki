@@ -191,7 +191,7 @@ No, but I tried a few fields: maths, CS and economics. Each time I hated some su
 I started doing CP quite late, so in high school I wasn't good enough to get to IOI. I did participate in ICPC though. I got a bronze medal (12th place) in 2015 and didn’t get a medal in 2018 (14th place), which was a disaster for me because we were one of the best teams and we fought for the win.
 
 ## How did you start with competitive programming? How old were you?
-I was good in maths and a friend told about POI (Polish olympiad) so I checked the problems out and was able to solve some in a few days (the first stage lasts for a month). I was 15. I learnt from Polish websites because I didn’t know English well. My skills greatly improved by reading Cormen’s Introduction to Algo but I don’t recommend it. It’s outdated and there are better resources. If you want a book, read [Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf).
+I was good in maths and a friend told me about POI (Polish olympiad) so I checked the problems out and was able to solve some in a few days (the first stage lasts for a month). I was 15. I learnt from Polish websites because I didn’t know English well. My skills greatly improved by reading Cormen’s Introduction to Algo but I don’t recommend it. It’s outdated and there are better resources. If you want a book, read [Competitive Programmer’s Handbook](https://cses.fi/book/book.pdf).
 
 ## What algorithms or topics do you like most?
 Ad-hoc, dp, geometry, combinatorics and probability. I don't like graphs, strings and number theory.
