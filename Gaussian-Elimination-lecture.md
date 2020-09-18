@@ -3,7 +3,8 @@
 * https://cp-algorithms.com/linear_algebra/linear-system-gauss.html (programming, precision, modulo 2 version)
 
 # Problems
-* Given 
+* Solve a system of N equations and N variables (N <= 50, a[i][j] <= 50). It's guaranteed that there is exactly one solution. Answer accepted if abs/rel error at most 1e-6.
+* Solve a system of N equations and M variables. Say if are 0, 1 or INF solutions.
 * XOR Maximization https://www.spoj.com/problems/XMAX/
 * CHARLIE - Charlie and the Chocolate Factory https://www.spoj.com/problems/CHARLIE/
 * Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
