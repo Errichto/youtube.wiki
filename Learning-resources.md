@@ -9,6 +9,7 @@ I want to read various resources on the Internet and compare them. The goal is t
 ### Gaussian elimination
 * https://en.wikipedia.org/wiki/Gaussian_elimination (example explained)
 * https://cp-algorithms.com/linear_algebra/linear-system-gauss.html (programming, precision, modulo 2 version)
+* https://codeforces.com/blog/entry/68953 (detailed explanation on algebra behind bitwise Gaussian Elimination)
 
 ### Math for CP
 * https://codeforces.com/blog/entry/77137 (youtube tutorial series)
