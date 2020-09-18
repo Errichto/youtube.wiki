@@ -26,3 +26,5 @@ This time Alice pays for removing numbers and needs to minimize the total cost.
 <details><summary>complexity</summary>O(Q*log^3) with a segment tree</details>
 
 * hard problem suggested by SnapDragon https://judge.icpc.global/problems/pachinko
+
+* todo, check-out this list of problems: https://a2oj.pratikdaigavane.me/category59
