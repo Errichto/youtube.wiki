@@ -1,3 +1,8 @@
+# Existing resources
+* https://en.wikipedia.org/wiki/Gaussian_elimination (example explained)
+* https://cp-algorithms.com/linear_algebra/linear-system-gauss.html (programming, precision, modulo 2 version)
+
+# Problems
 * XOR Maximization https://www.spoj.com/problems/XMAX/
 * CHARLIE - Charlie and the Chocolate Factory https://www.spoj.com/problems/CHARLIE/
 * Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
