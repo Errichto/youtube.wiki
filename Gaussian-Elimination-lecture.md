@@ -1,6 +1,7 @@
 # Existing resources
 * https://en.wikipedia.org/wiki/Gaussian_elimination (example explained)
 * https://cp-algorithms.com/linear_algebra/linear-system-gauss.html (programming, precision, modulo 2 version)
+* https://codeforces.com/blog/entry/68953 (detailed explanation on algebra behind bitwise Gaussian Elimination)
 
 # Problems
 * Solve a system of N equations and N variables (N <= 50, a[i][j] <= 50). It's guaranteed that there is exactly one solution. Answer accepted if abs/rel error at most 1e-6.
