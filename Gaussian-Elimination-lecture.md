@@ -19,8 +19,8 @@ This is a very simplified problem Magic Matches Game https://community.topcoder.
 This time Alice pays for removing numbers and needs to minimize the total cost.
 * Ivan and Burgers https://codeforces.com/contest/1100/problem/F
 * SumOfXor (non-trivial!) https://community.topcoder.com/stat?c=problem_statement&pm=14348
-* Process updates of two types: insert and remove element x (x <= 10^6). Print basis size after every update. 
+* Process Q <= 100,000 updates of two types: insert and remove element x (x <= 10^6). Print basis size after every update. 
 
-<details>O(Q*log^3) with a segment tree</details>
+<details><summary>complexity</summary>O(Q*log^3) with a segment tree</details>
 
 * hard problem suggested by SnapDragon https://judge.icpc.global/problems/pachinko
