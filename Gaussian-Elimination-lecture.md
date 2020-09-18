@@ -1,7 +1,7 @@
 * XOR Maximization https://www.spoj.com/problems/XMAX/
 * CHARLIE - Charlie and the Chocolate Factory https://www.spoj.com/problems/CHARLIE/
 * Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
-* You are given a small directed graph ($N, M \leq 100$). We start at vertex $1$. In every move we use a random edge going out of the current vertex. Find the expected value of number of moves before we get to vertex $N$. (This couldn't be a competition problems before of precision issues.)
+* You are given a small directed graph ($N, M \leq 100$). We start at vertex $1$. In every move we use a random edge going out of the current vertex. Find the expected value of number of moves before we get to vertex $N$. (This couldn't be a competition problems because of precision issues.)
 * Zero XOR Subset https://codeforces.com/contest/1101/problem/G
 * You are given a sequence of integers ($N \leq 10^5$, $a_i \leq 10^9$) and there are two players.
 First Alice removes some numbers and then Bob removes some of the remaining numbers but can't remove everything.
