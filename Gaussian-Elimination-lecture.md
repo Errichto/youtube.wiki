@@ -11,6 +11,7 @@
 * XOR Maximization https://www.spoj.com/problems/XMAX/
 * You are given a small directed graph (N, M <= 50). We start at vertex 1. In every move we use a random edge going out of the current vertex. Find the expected value of number of moves before we get to vertex N. (These constraints are already dangerous for precision.)
   * bonus, Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
+  * If the graph has special structure, we can do this faster. Examples: moving forward by 1 or getting back; or the Japanese (?) problem
 * Zero XOR Subset https://codeforces.com/contest/1101/problem/G
 * You are given a sequence of integers (N <= 10^5, a[i] <= 10^9) and there are two players.
 First Alice removes some numbers and then Bob removes some of the remaining numbers but can't remove everything.
