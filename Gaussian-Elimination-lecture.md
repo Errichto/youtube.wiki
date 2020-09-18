@@ -10,6 +10,7 @@
 
 * XOR Maximization https://www.spoj.com/problems/XMAX/
 * You are given a small directed graph (N, M <= 50). We start at vertex 1. In every move we use a random edge going out of the current vertex. Find the expected value of number of moves before we get to vertex N. (These constraints are already dangerous for precision.)
+  * Say something like: _You can safely assume that the average number of spaces visited by a ball before hitting a target will not exceed 109. It would not make for a very enjoyable game if the ball just bounces forever!_
   * bonus, Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
   * If the graph has special structure, we can do this faster. Examples: moving forward by 1 or getting back; or the Japanese (?) problem
 * Zero XOR Subset https://codeforces.com/contest/1101/problem/G
