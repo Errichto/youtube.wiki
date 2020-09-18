@@ -5,8 +5,9 @@
 
 # Problems
 * Solve a system of N equations and N variables (N <= 50, a[i][j] <= 50). It's guaranteed that there is exactly one solution. Answer accepted if abs/rel error at most 1e-6.
-* Solve a system of N equations and M variables. Say if are 0, 1 or INF solutions.
-* Solve a system of N equations and M variables modulo P. Find any solution? Or again say 0, 1 or INF? Or guaranteed that 1?
+* Solve a system of N equations and M variables modulo P. Say if there are 0, 1 or many solutions.
+* Compute the number of possible XOR's of subsets of given N numbers (N <= 10^6, a[i] <= 10^18) hmm, Python might be too slow...
+
 * XOR Maximization https://www.spoj.com/problems/XMAX/
 * You are given a small directed graph (N, M <= 50). We start at vertex 1. In every move we use a random edge going out of the current vertex. Find the expected value of number of moves before we get to vertex N. (These constraints are already dangerous for precision.)
   * bonus, Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
