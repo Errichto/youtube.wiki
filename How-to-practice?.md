@@ -1,6 +1,8 @@
 ## tl;dr
 Just practice. Solve problems, solve problems and solve some more problems. By doing it, you will also learn new algorithms and techniques.
 
+If you're a beginner in CP, read [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf).
+
 ## How to practice?
 
 Everything below is written with competitive programming in mind, but practicing for coding interviews is similar. Your goal should be to get better at algorithms and data structures.
