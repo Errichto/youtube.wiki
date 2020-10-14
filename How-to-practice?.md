@@ -1,7 +1,7 @@
 ## tl;dr
 Just practice. Solve problems, solve problems and solve some more problems. By doing it, you will also learn new algorithms and techniques.
 
-If you're a beginner in CP, read [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf).
+If you're a beginner, read [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf).
 
 ## How to practice?
 
