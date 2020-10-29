@@ -5,19 +5,21 @@ For competitive programming, I use Ubuntu (a popular free Linux distribution) du
 1. Download Ubuntu from https://ubuntu.com/download.
 2. Create a bootable USB with https://rufus.ie or any other software.
 3. Install Ubuntu from your USB, preferably alongside the current OS (like Windows).
-4. Install Geany:  
-  `sudo apt install geany`
-5. Configure Geany preferences:  
-  5.1. Open preferences with ctrl+alt+P.  
-  5.2. In Keybindings tab, set `Switch to Editor` as F1 and confirm overriding, then `Switch to VTE` as F2 (VTE is built-in terminal).  
-  5.3. In Terminal tab, mark `Follow path of the current file`. Terminal will now automatically change a path after you open a new file.  
-  5.4. (optional) In General -> Miscellaneous, unmark `Beep on errors`.  
-  5.5. (optional) In Editor tab, change `Comment toggle marker` to an empty string or a single space.
-6. Open any C++ file in Geany, go to `Build` -> `Set Build Commands` and copy my flags.  
+4. Open terminal in Activities or with ctrl+alt+T.
+5. Install Geany and g++:  
+  `sudo apt install geany`  
+  `sudo apt install g++`
+6. Configure Geany preferences:  
+  6.1. Open preferences with ctrl+alt+P.  
+  6.2. In Keybindings tab, set `Switch to Editor` as F1 and confirm overriding, then `Switch to VTE` as F2 (VTE is built-in terminal).  
+  6.3. In Terminal tab, mark `Follow path of the current file`. Terminal will now automatically change a path after you open a new file.  
+  6.4. (optional) In General -> Miscellaneous, unmark `Beep on errors`.  
+  6.5. (optional) In Editor tab, change `Comment toggle marker` to an empty string or a single space.
+7. Open any C++ file in Geany, go to `Build` -> `Set Build Commands` and copy my flags.  
   Compile (F8): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -O2 -Wno-unused-result`  
   Build (F9): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -g -fsanitize=address -fsanitize=undefined -D_GLIBCXX_DEBUG`  
   If you get compilation errors, try changing from c++17 to c++14 and/or removing sanitizers (two fsanitize flags).
-7. Open a file `~/.bashrc` and uncomment a line `#force_color_prompt=yes` in order to get colorful terminal in Geany. Restart geany or run `source ~/.bashrc` to trigger the change.
+8. Open a file `~/.bashrc` and uncomment a line `#force_color_prompt=yes` in order to get colorful terminal in Geany. Restart geany or run `source ~/.bashrc` to trigger the change.
 
 Optional steps that I use:
 
