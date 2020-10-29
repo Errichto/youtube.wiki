@@ -21,7 +21,7 @@ For competitive programming, I use Ubuntu (a popular free Linux distribution) du
   If you get compilation errors, try changing from c++17 to c++14 and/or removing sanitizers (two fsanitize flags).
 8. Open a file `~/.bashrc` and uncomment a line `#force_color_prompt=yes` in order to get colorful terminal in Geany. Restart geany or run `source ~/.bashrc` to trigger the change.
 
-Optional steps that I use:
+Optional steps which I use:
 
 9. Hide Toolbar and Sidebar by unmarking them in `View`.
 10. Install Guake and make it run on start-up:  
