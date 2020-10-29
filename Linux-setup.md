@@ -30,6 +30,7 @@ Optional steps which I use:
   Activities (top-left corner) -> Startup Applications Preferences -> Add -> set name and command as `guake`
 11. Open system settings (top-right corner of the screen) and mark `Auto-hide the Dock` in Dock tab.
 12. Download Monokai theme from https://www.geany.org/download/themes/, change comment color to `comment=#FF00FF` and apply it in View > Change Color Scheme.
+13. If underscores are not visible for some font sizes, use `[styling]\nline_height=0;2;` as (https://github.com/geany/geany/issues/1387).
 
 More info and details below.
 
