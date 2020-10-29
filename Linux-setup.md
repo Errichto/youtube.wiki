@@ -29,7 +29,7 @@ Optional steps which I use:
   `sudo apt install guake`   
   Activities (top-left corner) -> Startup Applications Preferences -> Add -> set name and command as `guake`
 11. Open system settings (top-right corner of the screen) and mark `Auto-hide the Dock` in Dock tab.
-12. Download Monokai theme from https://www.geany.org/download/themes/ and apply it in View > Change Color Scheme.
+12. Download Monokai theme from https://www.geany.org/download/themes/, change comment color to `comment=#FF00FF` and apply it in View > Change Color Scheme.
 
 More info and details below.
 
