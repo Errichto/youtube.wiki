@@ -41,3 +41,5 @@ More info and details below.
 * In Preferences -> Interface, you can switch the position of Geany terminal (and message window) between bottom and right.
 * `python3` is likely already installed, consider defining `python` as the same command ([more info](https://stackoverflow.com/questions/41986507/unable-to-set-default-python-version-to-python3-in-ubuntu)) in terminal:  
   `update-alternatives --install /usr/bin/python python /usr/bin/python3 10`
+
+Update: At the end of 2020, I decided to switch from dual boot to VM. The setup takes more effort but then I can code in Ubuntu while recording and drawing with Windows software.
