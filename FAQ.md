@@ -69,7 +69,7 @@ The first channel has short well-prepared educational videos for casual programm
 See "How to practice?" page, [link](https://github.com/Errichto/youtube/wiki/How-to-practice%3F).
 
 ## What is your IDE setup / Geany setup?
-See "Linux setup" page, [link](https://github.com/Errichto/youtube/wiki/Linux-setup).
+See "Linux setup" page, [link](https://github.com/Errichto/youtube/wiki/Linux-&-Geany-Setup).
 
 ## How can I support you / the channel / the stream? Do you accept donations?
 Help me grow by telling your programmer friends about the channel.
