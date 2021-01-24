@@ -20,7 +20,7 @@ For competitive programming, I use Ubuntu (a popular free Linux distribution) du
   Compile (F8): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -O2 -Wno-unused-result`  
   Build (F9): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -g -fsanitize=address -fsanitize=undefined -D_GLIBCXX_DEBUG`  
   If you get compilation errors, try changing from c++17 to c++14 and/or removing sanitizers (two fsanitize flags).
-8. Open a file `~/.bashrc` and uncomment a line `#force_color_prompt=yes` in order to get colorful terminal in Geany. Restart geany or run `source ~/.bashrc` to trigger the change.
+8. Open a file `~/.bashrc` and uncomment a line `#force_color_prompt=yes` in order to get colorful terminal in Geany. In the same file, add a line `ulimit -s 2000123` to set the stack limit to around 2GB. Restart geany (or your PC) or run `source ~/.bashrc` to trigger the change.
 
 Optional steps which I use:
 
