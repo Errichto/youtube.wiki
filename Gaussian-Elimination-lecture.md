@@ -19,7 +19,7 @@ This is a very simplified problem Magic Matches Game https://community.topcoder.
 * Same problem but every number has a price of removing b[i].
 This time Alice pays for removing numbers and needs to minimize the total cost.
 
-# Extra
+# Binary Extra
 * Ivan and Burgers https://codeforces.com/contest/1100/problem/F
 * SumOfXor (non-trivial!) https://community.topcoder.com/stat?c=problem_statement&pm=14348
 * Process Q <= 100,000 updates of two types: insert and remove element x (x <= 10^6). Print basis size after every update.
@@ -27,11 +27,11 @@ This time Alice pays for removing numbers and needs to minimize the total cost.
 <details><summary>complexity</summary>O(Q*log^3) with a segment tree</details>
 
 # Random Walk general
-* You are given a small directed graph (N, M <= 50). We start at vertex 1. In every move we use a random edge going out of the current vertex. Find the expected value of number of moves before we get to vertex N. (These constraints are already dangerous for precision.)
-  * Say something like: _You can safely assume that the average number of spaces visited by a ball before hitting a target will not exceed 10^9. It would not make for a very enjoyable game if the ball just bounces forever!_ (this is from ICPC hard problem, not really enough)
-  * bonus, Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
+* You are given a small directed graph (N, M <= 15). We start at vertex 1. In every move we use a random edge going out of the current vertex. Find the expected value of number of moves before we get to vertex N. You can get from 1 to all vertices and from all to vertex N.
+  * Consider switching to probability: some vertices kill you, compute probability of not-dying.
 * https://open.kattis.com/problems/lostinthewoods
-* https://www.hackerrank.com/challenges/frog-in-maze/problem (probability instead of EV)
+* Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
+* probability, Frog in grid https://www.hackerrank.com/challenges/frog-in-maze/problem
 * https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/ and this is another reason why organizers shouldn't require real values (modulo would prevent my stupid solution BUT maybe the answer wouldn't exist?)
 
 # Random Walk By One
