@@ -49,3 +49,4 @@ Lectures in next two weeks:
 * https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/ and this is another reason why organizers shouldn't require real values (modulo would prevent my stupid solution BUT maybe the answer wouldn't exist?)
 * prepare "directed graph, random walk" on Polygon
   * https://open.kattis.com/problems/lostinthewoods
+  * https://www.hackerrank.com/challenges/frog-in-maze/problem (probability instead of EV)
