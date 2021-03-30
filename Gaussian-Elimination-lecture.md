@@ -31,14 +31,16 @@ This time Alice pays for removing numbers and needs to minimize the total cost.
   * Say something like: _You can safely assume that the average number of spaces visited by a ball before hitting a target will not exceed 10^9. It would not make for a very enjoyable game if the ball just bounces forever!_ (this is from ICPC hard problem, not really enough)
   * bonus, Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
   * If the graph has special structure, we can do this faster. Examples: moving forward by 1 or getting back; or the Japanese (?) problem
+* KMP https://acm.timus.ru/problem.aspx?space=1&num=1677
 * https://open.kattis.com/problems/lostinthewoods
 * https://www.hackerrank.com/challenges/frog-in-maze/problem (probability instead of EV)
 * https://codeforces.com/problemset/problem/1265/E
 * https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/ and this is another reason why organizers shouldn't require real values (modulo would prevent my stupid solution BUT maybe the answer wouldn't exist?)
+* https://codeforces.com/problemset/problem/1265/E & https://codeforces.com/contest/1264/problem/C
 
 # Maybe
 
+* quite easy: stupid sequence, powers of x, https://onlinejudge.org/external/113/11319.pdf
 * hard problem suggested by SnapDragon https://judge.icpc.global/problems/pachinko
 * todo, check-out this list of problems: https://a2oj.pratikdaigavane.me/category59
 * translate to English https://www.overleaf.com/project/5c7692c919fec4365291d45d
-* https://onlinejudge.org/external/113/11319.pdf
