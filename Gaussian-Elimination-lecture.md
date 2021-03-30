@@ -26,16 +26,17 @@ This time Alice pays for removing numbers and needs to minimize the total cost.
 
 <details><summary>complexity</summary>O(Q*log^3) with a segment tree</details>
 
-# Random Walk
+# Random Walk general
 * You are given a small directed graph (N, M <= 50). We start at vertex 1. In every move we use a random edge going out of the current vertex. Find the expected value of number of moves before we get to vertex N. (These constraints are already dangerous for precision.)
   * Say something like: _You can safely assume that the average number of spaces visited by a ball before hitting a target will not exceed 10^9. It would not make for a very enjoyable game if the ball just bounces forever!_ (this is from ICPC hard problem, not really enough)
   * bonus, Snakes and Ladders https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=4775
-  * If the graph has special structure, we can do this faster. Examples: moving forward by 1 or getting back; or the Japanese (?) problem
-* KMP https://acm.timus.ru/problem.aspx?space=1&num=1677
 * https://open.kattis.com/problems/lostinthewoods
 * https://www.hackerrank.com/challenges/frog-in-maze/problem (probability instead of EV)
-* https://codeforces.com/problemset/problem/1265/E
 * https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/ and this is another reason why organizers shouldn't require real values (modulo would prevent my stupid solution BUT maybe the answer wouldn't exist?)
+
+# Random Walk By One
+* N levels in a video game, always probability 1/3 of moving forward by 1, backwards by 1 or to level 1. Compute EV of finishing the last level.
+* KMP https://acm.timus.ru/problem.aspx?space=1&num=1677
 * https://codeforces.com/problemset/problem/1265/E & https://codeforces.com/contest/1264/problem/C
 
 # Maybe
