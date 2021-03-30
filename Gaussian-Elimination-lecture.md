@@ -35,7 +35,22 @@ This time Alice pays for removing numbers and needs to minimize the total cost.
 * https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/ and this is another reason why organizers shouldn't require real values (modulo would prevent my stupid solution BUT maybe the answer wouldn't exist?)
 
 # Random Walk By One
-* N levels in a video game, always probability 1/3 of moving forward by 1, backwards by 1 or to level 1. Compute EV of finishing the last level.
+
+ev[1] = x
+
+ev[1] = ... * ev[2] + ... * ev[1] -> ev[2] = a * x + b
+
+0.6 forward, else backward by 1
+
+ev[1] = x
+ev[2] = 5 * x + 10
+...
+
+ev[5] = p1 * ev[6] + p2 * ev[4] + p3 * ev[3] + const
+ev[6] = (p2 * ev[4] + p3 * ev[3] - ev[5]) / p1 + const
+why SUM can't be 0?
+
+* N levels in a video game, always probability 1/3 of moving forward by 1, backward by 1 or to level 1. Compute EV of finishing the last level.
 * KMP https://acm.timus.ru/problem.aspx?space=1&num=1677
 * https://codeforces.com/problemset/problem/1265/E & https://codeforces.com/contest/1264/problem/C
 
