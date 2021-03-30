@@ -40,15 +40,6 @@ Lectures in next two weeks:
 
 ## Gaussian Elimination problems
 
-* real values, single solution guaranteed, N, |a[i][j]| <= 5 or just very small
-* modulo P, count solutions (0, 1, or a lot?)
-* binary version (find max xor?), N <= 500'000 and a[i] <= 10^18
-* real values, count solutions (0, 1 or more?) and print any solution where no variable is zero. It's guaranteed that such a solution exists.
-
 * translate to English https://www.overleaf.com/project/5c7692c919fec4365291d45d
 * https://csacademy.com/contest/round-52/task/an-unstable-graph/statement/ and this is another reason why organizers shouldn't require real values (modulo would prevent my stupid solution BUT maybe the answer wouldn't exist?)
 * https://onlinejudge.org/external/113/11319.pdf
-* prepare "directed graph, random walk" on Polygon
-  * https://open.kattis.com/problems/lostinthewoods
-  * https://www.hackerrank.com/challenges/frog-in-maze/problem (probability instead of EV)
-  * https://codeforces.com/problemset/problem/1265/E
