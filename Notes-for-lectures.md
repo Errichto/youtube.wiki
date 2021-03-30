@@ -51,3 +51,4 @@ Lectures in next two weeks:
 * prepare "directed graph, random walk" on Polygon
   * https://open.kattis.com/problems/lostinthewoods
   * https://www.hackerrank.com/challenges/frog-in-maze/problem (probability instead of EV)
+  * https://codeforces.com/problemset/problem/1265/E
