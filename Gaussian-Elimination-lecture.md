@@ -1,3 +1,19 @@
+## Gaussian Elimination
+
+* pronounce with 's', not 'sh'
+* solve a system of two equations
+* solve a system of three equations
+* talk about matrix representation
+* show a general algorithm
+* simulate on the same system of three equations
+* precision issues, pivot
+* usually computed modulo P, same but with modular inverse
+* binary version
+* example explained here https://en.wikipedia.org/wiki/Gaussian_elimination
+* practical programming use https://cp-algorithms.com/linear_algebra/linear-system-gauss.html
+* think: does the answer always exist modulo P?
+  * x \* 1000000007 = 5 has a solution for real values, doesn't for P=1e9+7
+
 # Existing resources
 * https://en.wikipedia.org/wiki/Gaussian_elimination (example explained)
 * https://cp-algorithms.com/linear_algebra/linear-system-gauss.html (programming, precision, modulo 2 version)
