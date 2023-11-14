@@ -23,6 +23,6 @@ Advent of Code?
 
 TODO: after the stream, check if Youtube VOD is ok
 
-consider: Twitch affiliate
+consider: Twitch affiliate (polls & resolution options; are ads obligatory?)
 
 check the Discord server
