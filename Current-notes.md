@@ -25,3 +25,7 @@ TODO: after the stream, check if Youtube VOD is ok
 decision: I'm not a Twitch affiliate because there would be ads
 
 check the Discord server
+
+Go through Plans
+
+Get mods
