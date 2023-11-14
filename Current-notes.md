@@ -19,4 +19,4 @@ What I do nowadays:
 Advent of Code?
 
 
-TODO
+TODO: after the stream, check if Youtube VOD is ok
