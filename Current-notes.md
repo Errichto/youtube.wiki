@@ -22,3 +22,5 @@ Advent of Code?
 
 
 TODO: after the stream, check if Youtube VOD is ok
+
+consider: Twitch affiliate
