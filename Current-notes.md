@@ -29,3 +29,5 @@ check the Discord server
 Go through Plans
 
 Get mods
+
+Use https://featured.chat/featured-chat/errichto
