@@ -1,7 +1,9 @@
 disable Restream bot?
+
 remove the old bot?
 
 DONE msg highlight
+
 DONE remove Twitch follow notifications
 
 > revive github wiki
