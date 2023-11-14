@@ -1,5 +1,0 @@
-
-
-
-
-## Gaussian Elimination problems
