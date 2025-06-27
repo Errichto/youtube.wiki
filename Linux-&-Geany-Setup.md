@@ -20,7 +20,7 @@ For competitive programming, I use Ubuntu (a popular free Linux distribution) du
   Compile (F8): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -O2 -Wno-unused-result`  
   Build (F9): `g++ -std=c++17 -Wshadow -Wall -o "%e" "%f" -g -fsanitize=address -fsanitize=undefined -D_GLIBCXX_DEBUG`  
   If you get compilation errors, try changing from c++17 to c++14 and/or removing sanitizers (two fsanitize flags).
-8. Open a file `~/.bashrc` and uncomment a line `#force_color_prompt=yes` in order to get colorful terminal in Geany. In the same file, add a line `ulimit -s 2000123` to set the stack limit to around 2GB. Restart geany (or your PC) or run `source ~/.bashrc` to trigger the change.
+8. Open a file `~/.bashrc` and uncomment a line `#force_color_prompt=yes` in order to get colorful terminal in Geany. In the same file, add a line `ulimit -s 2000123` to set the stack limit to around 2GB. Optionally, add a line `alias python=python3`. Restart geany (or your PC) or run `source ~/.bashrc` to trigger the change.
 
 Optional steps which I use:
 
@@ -40,7 +40,5 @@ More info and details below.
 * Guake allows you to summon a fullscreen terminal by clicking the F12 button, which is more comfortable than a new terminal window that you can open with ctrl+alt+T. It isn't important if you use Geany built-in terminal though.
 * `Comment toggle marker` refers to a special character added to comments created with shortcut ctrl+E in Geany. The default `~ ` means that commented lines will look like `//~ int a = 2 + 2;`. It's ok to get rid of the ~ character.
 * In Preferences -> Interface, you can switch the position of Geany terminal (and message window) between bottom and right.
-* `python3` is likely already installed, consider defining `python` as the same command ([more info](https://stackoverflow.com/questions/41986507/unable-to-set-default-python-version-to-python3-in-ubuntu)) in terminal:  
-  `update-alternatives --install /usr/bin/python python /usr/bin/python3 10`
 
 Update: At the end of 2020, I decided to switch from dual boot to VM. The setup takes more effort but then I can code in Ubuntu while recording and drawing with Windows software.
